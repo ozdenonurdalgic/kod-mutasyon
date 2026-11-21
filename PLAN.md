@@ -144,7 +144,7 @@ Kısaltma araştırması: 3 alt ajan alfabeyi bölüşür (A–H, I–P, R–Z).
 - [x] Bölge bazlı gezinme (aynalı kamera x'i): <0,22 sol araçlar · <0,68 tuval · <0,82 şifreler · sağ panel; histerezis 0,03; bölgeye girince ele en yakın düğmeye atlar, sonra dikey 0,045'lik hareket = bir düğme. Etkin olmayan (disabled) düğmeler atlanır; select = sıradaki seçenek.
 - [x] Çimdik (başparmak–işaret / el boyu: <0,33 kapan, >0,5 aç) = tık; tuvalde mutlak eşleme, basılı çimdik = sürükleme (kement, kutu taşıma), iki hızlı çimdik = çift tık (kutu ekler). One Euro filtresi; el 0,5 sn görünmezse mod kapanır.
 - [x] Sınandı (headless, sahte el noktalarıyla `kameraBesle`): bölgeye atlama, adımlama, + Metin tık, çift çimdik → kutu, sınırda titreme mod değiştirmiyor, el kaybı. Gerçek kamerayla kullanıcı denemedi.
-- Sonra (dokümandaki sıradaki adımlar, istenirse): eşikleri ince ayar, Photoshop gibi başka programlar için yerel macOS uygulaması, iPhone ikinci kamera.
+- Bekleyen (kullanıcı 2026-11-21: "kamerayla kontrole ilerde devam edeceğiz"): gerçek kamerayla deneme, ardından ince ayar. Sonra (dokümandaki sıradaki adımlar, istenirse): eşikleri ince ayar, Photoshop gibi başka programlar için yerel macOS uygulaması, iPhone ikinci kamera.
 
 ## Sonra yapılabilir
 - 5'ten az geçen 809 kök (ham sayılar: research/kok-sayilari-tum.json)
@@ -153,3 +153,6 @@ Kısaltma araştırması: 3 alt ajan alfabeyi bölüşür (A–H, I–P, R–Z).
 ### Kütüphane doğrulaması (2026-11-20)
 - edebiyat.json: aruzda 14 kayıt doğrulandı, imâle ve azl kayıtları eklendi; 88 şair TDVİA ile doğrulandı. Ayrıntılar research/edebiyat-notlar.md'de.
 - Sırada: sanat (31), nazım (58), terim (105), 19 şair, 16 aruz kaydı; kilim motifleri ve tarihcog işaretlileri.
+
+## Git
+- Depo: github.com/ozdenonurdalgic/kod-mutasyon (özel), dal main. `data/tablolar.js` .gitignore'da (46 MB, emlak verisi; `python3 research/csv-derle.py` üretir).
