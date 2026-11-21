@@ -141,6 +141,7 @@ helpEl.querySelector(".help").innerHTML = `<h3>Kısayollar <small style="font-we
 <tr><td><kbd>Delete</kbd></td><td>Seçili kutu(ları) sil (geçmişten geri alınabilir)</td></tr>
 <tr><td><kbd>⌘C</kbd></td><td>Seçili kutunun metnini kopyala (kutunun içinde değilken)</td></tr>
 <tr><td><kbd>Tab</kbd></td><td>Sıradaki kutuyu seç</td></tr>
+<tr><td><kbd>Ctrl G</kbd></td><td>Seçili kutunun metnini (ya da içindeki seçili kısmı) Google'da yandaki pencerede ara</td></tr>
 <tr><td><kbd>G</kbd> · <kbd>Ç</kbd></td><td>Sağ panelde Geçmiş · Çağrışım sekmesi</td></tr>
 <tr><td><kbd>Esc</kbd></td><td>Kutudan çık / seçimi kaldır / menüyü kapat</td></tr>
 <tr><td><kbd>?</kbd></td><td>Bu yardım</td></tr>
@@ -183,8 +184,23 @@ function closeAll() {
   for (const o of drawers) { o.btn.classList.remove("on"); o.el.classList.remove("open"); }
 }
 
+// Ctrl+G: seçili kutunun metni (ya da içindeki seçili kısım) sağdaki tek pencerede Google'da aranır
+function googleAra() {
+  const b = boxes.get(selected);
+  if (!b || !visible(b)) return;
+  const ta = b.ta, secim = ta.selectionStart !== ta.selectionEnd && document.activeElement === ta;
+  const q = (secim ? ta.value.slice(ta.selectionStart, ta.selectionEnd) : ta.value).replace(/\s+/g, " ").trim();
+  if (!q) return;
+  const w = Math.round(screen.availWidth * 0.4), h = screen.availHeight;
+  const l = (screen.availLeft || 0) + screen.availWidth - w, t = screen.availTop || 0;
+  const pen = window.open("https://www.google.com/search?q=" + encodeURIComponent(q), "km-google",
+    `popup,width=${w},height=${h},left=${l},top=${t}`);
+  if (pen) pen.focus();
+}
+
 addEventListener("keydown", e => {
   const mod = e.metaKey || e.ctrlKey, k = e.key.toLowerCase();
+  if (e.ctrlKey && !e.metaKey && !e.altKey && (k === "g" || e.code === "KeyG")) { e.preventDefault(); googleAra(); return; }
   if (mod && k === "k") { e.preventDefault(); palEl.classList.contains("open") ? closePalette() : openPalette(); return; }
   const t = e.target, typing = t.tagName === "TEXTAREA" || t.tagName === "INPUT" || t.tagName === "SELECT";
   if (e.key === "Escape") {
