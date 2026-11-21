@@ -1,0 +1,442 @@
+[
+ {
+  "k": "And",
+  "a": "Andromeda (Andromeda)",
+  "n": "takımyıldız · Andromeda"
+ },
+ {
+  "k": "Ant",
+  "a": "Hava Tulumbası (Antlia)",
+  "n": "takımyıldız · Antlia"
+ },
+ {
+  "k": "Aps",
+  "a": "Cennet Kuşu (Apus)",
+  "n": "takımyıldız · Apus"
+ },
+ {
+  "k": "Aqr",
+  "a": "Kova (Aquarius)",
+  "n": "takımyıldız · Aquarius"
+ },
+ {
+  "k": "Aql",
+  "a": "Kartal (Aquila)",
+  "n": "takımyıldız · Aquila"
+ },
+ {
+  "k": "Ara",
+  "a": "Sunak (Ara)",
+  "n": "takımyıldız · Ara"
+ },
+ {
+  "k": "Ari",
+  "a": "Koç (Aries)",
+  "n": "takımyıldız · Aries"
+ },
+ {
+  "k": "Aur",
+  "a": "Arabacı (Auriga)",
+  "n": "takımyıldız · Auriga"
+ },
+ {
+  "k": "Boo",
+  "a": "Çoban (Boötes)",
+  "n": "takımyıldız · Boötes"
+ },
+ {
+  "k": "Cae",
+  "a": "Oyma Kalemi (Caelum)",
+  "n": "takımyıldız · Caelum"
+ },
+ {
+  "k": "Cam",
+  "a": "Zürafa (Camelopardalis)",
+  "n": "takımyıldız · Camelopardalis"
+ },
+ {
+  "k": "Cnc",
+  "a": "Yengeç (Cancer)",
+  "n": "takımyıldız · Cancer"
+ },
+ {
+  "k": "CVn",
+  "a": "Av Köpekleri (Canes Venatici)",
+  "n": "takımyıldız · Canes Venatici"
+ },
+ {
+  "k": "CMa",
+  "a": "Büyük Köpek (Canis Major)",
+  "n": "takımyıldız · Canis Major"
+ },
+ {
+  "k": "CMi",
+  "a": "Küçük Köpek (Canis Minor)",
+  "n": "takımyıldız · Canis Minor"
+ },
+ {
+  "k": "Cap",
+  "a": "Oğlak (Capricornus)",
+  "n": "takımyıldız · Capricornus"
+ },
+ {
+  "k": "Car",
+  "a": "Karina (Gemi Omurgası) (Carina)",
+  "n": "takımyıldız · Carina"
+ },
+ {
+  "k": "Cas",
+  "a": "Kraliçe Kassiopeia (Cassiopeia)",
+  "n": "takımyıldız · Cassiopeia"
+ },
+ {
+  "k": "Cen",
+  "a": "Erboğa (Centaurus)",
+  "n": "takımyıldız · Centaurus"
+ },
+ {
+  "k": "Cep",
+  "a": "Kral Kefeus (Cepheus)",
+  "n": "takımyıldız · Cepheus"
+ },
+ {
+  "k": "Cet",
+  "a": "Balina (Cetus)",
+  "n": "takımyıldız · Cetus"
+ },
+ {
+  "k": "Cha",
+  "a": "Bukalemun (Chamaeleon)",
+  "n": "takımyıldız · Chamaeleon"
+ },
+ {
+  "k": "Cir",
+  "a": "Pergel (Circinus)",
+  "n": "takımyıldız · Circinus"
+ },
+ {
+  "k": "Col",
+  "a": "Güvercin (Columba)",
+  "n": "takımyıldız · Columba"
+ },
+ {
+  "k": "Com",
+  "a": "Berenis'in Saçı (Coma Berenices)",
+  "n": "takımyıldız · Coma Berenices"
+ },
+ {
+  "k": "CrA",
+  "a": "Güney Tacı (Corona Australis)",
+  "n": "takımyıldız · Corona Australis"
+ },
+ {
+  "k": "CrB",
+  "a": "Kuzey Tacı (Corona Borealis)",
+  "n": "takımyıldız · Corona Borealis"
+ },
+ {
+  "k": "Crv",
+  "a": "Karga (Corvus)",
+  "n": "takımyıldız · Corvus"
+ },
+ {
+  "k": "Crt",
+  "a": "Kupa (Crater)",
+  "n": "takımyıldız · Crater"
+ },
+ {
+  "k": "Cru",
+  "a": "Güney Haçı (Crux)",
+  "n": "takımyıldız · Crux"
+ },
+ {
+  "k": "Cyg",
+  "a": "Kuğu (Cygnus)",
+  "n": "takımyıldız · Cygnus"
+ },
+ {
+  "k": "Del",
+  "a": "Yunus (Delphinus)",
+  "n": "takımyıldız · Delphinus"
+ },
+ {
+  "k": "Dor",
+  "a": "Kılıçbalığı (Dorado)",
+  "n": "takımyıldız · Dorado"
+ },
+ {
+  "k": "Dra",
+  "a": "Ejderha (Draco)",
+  "n": "takımyıldız · Draco"
+ },
+ {
+  "k": "Equ",
+  "a": "Tay (Equuleus)",
+  "n": "takımyıldız · Equuleus"
+ },
+ {
+  "k": "Eri",
+  "a": "Irmak (Eridanus)",
+  "n": "takımyıldız · Eridanus"
+ },
+ {
+  "k": "For",
+  "a": "Fırın (Fornax)",
+  "n": "takımyıldız · Fornax"
+ },
+ {
+  "k": "Gem",
+  "a": "İkizler (Gemini)",
+  "n": "takımyıldız · Gemini"
+ },
+ {
+  "k": "Gru",
+  "a": "Turna (Grus)",
+  "n": "takımyıldız · Grus"
+ },
+ {
+  "k": "Her",
+  "a": "Herkül (Hercules)",
+  "n": "takımyıldız · Hercules"
+ },
+ {
+  "k": "Hor",
+  "a": "Saat (Horologium)",
+  "n": "takımyıldız · Horologium"
+ },
+ {
+  "k": "Hya",
+  "a": "Suyılanı (Hydra)",
+  "n": "takımyıldız · Hydra"
+ },
+ {
+  "k": "Hyi",
+  "a": "Küçük Suyılanı (Hydrus)",
+  "n": "takımyıldız · Hydrus"
+ },
+ {
+  "k": "Ind",
+  "a": "Hintli (Indus)",
+  "n": "takımyıldız · Indus"
+ },
+ {
+  "k": "Lac",
+  "a": "Kertenkele (Lacerta)",
+  "n": "takımyıldız · Lacerta"
+ },
+ {
+  "k": "Leo",
+  "a": "Aslan (Leo)",
+  "n": "takımyıldız · Leo"
+ },
+ {
+  "k": "LMi",
+  "a": "Küçük Aslan (Leo Minor)",
+  "n": "takımyıldız · Leo Minor"
+ },
+ {
+  "k": "Lep",
+  "a": "Tavşan (Lepus)",
+  "n": "takımyıldız · Lepus"
+ },
+ {
+  "k": "Lib",
+  "a": "Terazi (Libra)",
+  "n": "takımyıldız · Libra"
+ },
+ {
+  "k": "Lup",
+  "a": "Kurt (Lupus)",
+  "n": "takımyıldız · Lupus"
+ },
+ {
+  "k": "Lyn",
+  "a": "Vaşak (Lynx)",
+  "n": "takımyıldız · Lynx"
+ },
+ {
+  "k": "Lyr",
+  "a": "Çalgı (Lyra)",
+  "n": "takımyıldız · Lyra"
+ },
+ {
+  "k": "Men",
+  "a": "Masa Dağı (Mensa)",
+  "n": "takımyıldız · Mensa"
+ },
+ {
+  "k": "Mic",
+  "a": "Mikroskop (Microscopium)",
+  "n": "takımyıldız · Microscopium"
+ },
+ {
+  "k": "Mon",
+  "a": "Tekboynuz (Monoceros)",
+  "n": "takımyıldız · Monoceros"
+ },
+ {
+  "k": "Mus",
+  "a": "Sinek (Musca)",
+  "n": "takımyıldız · Musca"
+ },
+ {
+  "k": "Nor",
+  "a": "Gönye (Norma)",
+  "n": "takımyıldız · Norma"
+ },
+ {
+  "k": "Oct",
+  "a": "Oktant (Octans)",
+  "n": "takımyıldız · Octans"
+ },
+ {
+  "k": "Oph",
+  "a": "Yılancı (Ophiuchus)",
+  "n": "takımyıldız · Ophiuchus"
+ },
+ {
+  "k": "Ori",
+  "a": "Avcı (Orion)",
+  "n": "takımyıldız · Orion"
+ },
+ {
+  "k": "Pav",
+  "a": "Tavuskuşu (Pavo)",
+  "n": "takımyıldız · Pavo"
+ },
+ {
+  "k": "Peg",
+  "a": "Kanatlı At (Pegasus)",
+  "n": "takımyıldız · Pegasus"
+ },
+ {
+  "k": "Per",
+  "a": "Kahraman (Perseus)",
+  "n": "takımyıldız · Perseus"
+ },
+ {
+  "k": "Phe",
+  "a": "Anka (Phoenix)",
+  "n": "takımyıldız · Phoenix"
+ },
+ {
+  "k": "Pic",
+  "a": "Ressam Sehpası (Pictor)",
+  "n": "takımyıldız · Pictor"
+ },
+ {
+  "k": "Psc",
+  "a": "Balıklar (Pisces)",
+  "n": "takımyıldız · Pisces"
+ },
+ {
+  "k": "PsA",
+  "a": "Güney Balığı (Piscis Austrinus)",
+  "n": "takımyıldız · Piscis Austrinus"
+ },
+ {
+  "k": "Pup",
+  "a": "Pupa (Gemi Kıçı) (Puppis)",
+  "n": "takımyıldız · Puppis"
+ },
+ {
+  "k": "Pyx",
+  "a": "Pusula (Pyxis)",
+  "n": "takımyıldız · Pyxis"
+ },
+ {
+  "k": "Ret",
+  "a": "Ağ (Reticulum)",
+  "n": "takımyıldız · Reticulum"
+ },
+ {
+  "k": "Sge",
+  "a": "Ok (Sagitta)",
+  "n": "takımyıldız · Sagitta"
+ },
+ {
+  "k": "Sgr",
+  "a": "Yay (Sagittarius)",
+  "n": "takımyıldız · Sagittarius"
+ },
+ {
+  "k": "Sco",
+  "a": "Akrep (Scorpius)",
+  "n": "takımyıldız · Scorpius"
+ },
+ {
+  "k": "Scl",
+  "a": "Heykeltıraş (Sculptor)",
+  "n": "takımyıldız · Sculptor"
+ },
+ {
+  "k": "Sct",
+  "a": "Kalkan (Scutum)",
+  "n": "takımyıldız · Scutum"
+ },
+ {
+  "k": "Ser",
+  "a": "Yılan (Serpens)",
+  "n": "takımyıldız · Serpens"
+ },
+ {
+  "k": "Sex",
+  "a": "Sekstant (Sextans)",
+  "n": "takımyıldız · Sextans"
+ },
+ {
+  "k": "Tau",
+  "a": "Boğa (Taurus)",
+  "n": "takımyıldız · Taurus"
+ },
+ {
+  "k": "Tel",
+  "a": "Teleskop (Telescopium)",
+  "n": "takımyıldız · Telescopium"
+ },
+ {
+  "k": "Tri",
+  "a": "Üçgen (Triangulum)",
+  "n": "takımyıldız · Triangulum"
+ },
+ {
+  "k": "TrA",
+  "a": "Güney Üçgeni (Triangulum Australe)",
+  "n": "takımyıldız · Triangulum Australe"
+ },
+ {
+  "k": "Tuc",
+  "a": "Tukan (Tucana)",
+  "n": "takımyıldız · Tucana"
+ },
+ {
+  "k": "UMa",
+  "a": "Büyükayı (Ursa Major)",
+  "n": "takımyıldız · Ursa Major"
+ },
+ {
+  "k": "UMi",
+  "a": "Küçükayı (Ursa Minor)",
+  "n": "takımyıldız · Ursa Minor"
+ },
+ {
+  "k": "Vel",
+  "a": "Yelken (Vela)",
+  "n": "takımyıldız · Vela"
+ },
+ {
+  "k": "Vir",
+  "a": "Başak (Virgo)",
+  "n": "takımyıldız · Virgo"
+ },
+ {
+  "k": "Vol",
+  "a": "Uçan Balık (Volans)",
+  "n": "takımyıldız · Volans"
+ },
+ {
+  "k": "Vul",
+  "a": "Tilkicik (Vulpecula)",
+  "n": "takımyıldız · Vulpecula"
+ }
+]

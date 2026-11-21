@@ -1,0 +1,1182 @@
+[
+ {
+  "k": "Âdem",
+  "ar": "آدم",
+  "a": "peygamber: ilk insan ve ilk peygamber",
+  "n": 25,
+  "ks": "dm"
+ },
+ {
+  "k": "İdrîs",
+  "ar": "إدريس",
+  "a": "peygamber: yüce bir makama yükseltilen peygamber",
+  "n": 2,
+  "ks": "drs",
+  "not": "Meryem 56, Enbiyâ 85"
+ },
+ {
+  "k": "Nûh",
+  "ar": "نوح",
+  "a": "peygamber: gemiyi yapan, tûfan peygamberi",
+  "n": 43,
+  "ks": "nh",
+  "not": "Nûh sûresi (71)"
+ },
+ {
+  "k": "Hûd",
+  "ar": "هود",
+  "a": "peygamber: Âd kavmine gönderilen peygamber",
+  "n": 7,
+  "ks": "hd",
+  "not": "Hûd sûresi (11)"
+ },
+ {
+  "k": "Sâlih",
+  "ar": "صالح",
+  "a": "peygamber: Semûd kavmine gönderilen, dişi deve mucizesi",
+  "n": 9,
+  "ks": "slh"
+ },
+ {
+  "k": "İbrâhîm",
+  "ar": "إبراهيم",
+  "a": "peygamber: Halîlullah, tevhid önderi, Kâbe'yi yükselten",
+  "n": 69,
+  "ks": "brhm",
+  "not": "İbrâhîm sûresi (14)"
+ },
+ {
+  "k": "Lût",
+  "ar": "لوط",
+  "a": "peygamber: Sodom halkını uyaran, İbrâhîm'in yeğeni",
+  "n": 27,
+  "ks": "lt"
+ },
+ {
+  "k": "İsmâîl",
+  "ar": "إسماعيل",
+  "a": "peygamber: İbrâhîm'in oğlu, Kâbe'nin inşasına katılan",
+  "n": 12,
+  "ks": "sml"
+ },
+ {
+  "k": "İshâk",
+  "ar": "إسحاق",
+  "a": "peygamber: İbrâhîm'in oğlu, Ya'kūb'un babası",
+  "n": 17,
+  "ks": "shk"
+ },
+ {
+  "k": "Ya'kūb",
+  "ar": "يعقوب",
+  "a": "peygamber: İsrâil diye anılan, Yûsuf'un babası",
+  "n": 16,
+  "ks": "ykb"
+ },
+ {
+  "k": "Yûsuf",
+  "ar": "يوسف",
+  "a": "peygamber: kuyuya atılıp Mısır'a vezir olan",
+  "n": 27,
+  "ks": "ysf",
+  "not": "Yûsuf sûresi (12)"
+ },
+ {
+  "k": "Eyyûb",
+  "ar": "أيوب",
+  "a": "peygamber: sabrıyla örnek gösterilen peygamber",
+  "n": 4,
+  "ks": "yyb"
+ },
+ {
+  "k": "Şuayb",
+  "ar": "شعيب",
+  "a": "peygamber: Medyen ve Eyke halkına gönderilen",
+  "n": 11,
+  "ks": "şyb"
+ },
+ {
+  "k": "Mûsâ",
+  "ar": "موسى",
+  "a": "peygamber: Firavun'a gönderilen, Tevrat verilen peygamber",
+  "n": 136,
+  "ks": "ms",
+  "not": "Kur'an'da en çok anılan peygamber"
+ },
+ {
+  "k": "Hârûn",
+  "ar": "هارون",
+  "a": "peygamber: Mûsâ'nın kardeşi ve yardımcısı",
+  "n": 20,
+  "ks": "hrn",
+  "not": "19:28'de Meryem 'Hârûn'un kız kardeşi' diye anılır"
+ },
+ {
+  "k": "Dâvûd",
+  "ar": "داود",
+  "a": "peygamber: Câlût'u öldüren, Zebûr verilen kral peygamber",
+  "n": 16,
+  "ks": "dvd"
+ },
+ {
+  "k": "Süleymân",
+  "ar": "سليمان",
+  "a": "peygamber: rüzgâra ve cinlere hükmeden kral peygamber",
+  "n": 17,
+  "ks": "slymn"
+ },
+ {
+  "k": "İlyâs",
+  "ar": "إلياس",
+  "a": "peygamber: Ba'l putuna tapanları uyaran peygamber",
+  "n": 3,
+  "ks": "lys",
+  "not": "37:130'daki İl Yâsîn dahil"
+ },
+ {
+  "k": "Elyesa'",
+  "ar": "اليسع",
+  "a": "peygamber: İlyâs'ın ardından gelen peygamber",
+  "n": 2,
+  "ks": "lys",
+  "not": "En'âm 86, Sâd 48"
+ },
+ {
+  "k": "Zülkifl",
+  "ar": "ذو الكفل",
+  "a": "peygamber: sabredenlerden sayılan peygamber",
+  "n": 2,
+  "ks": "zlkfl",
+  "not": "Enbiyâ 85, Sâd 48 ('ẕe'l-kifl')"
+ },
+ {
+  "k": "Yûnus",
+  "ar": "يونس",
+  "a": "peygamber: balığın karnında kalan peygamber",
+  "n": 4,
+  "ks": "yns",
+  "not": "Yûnus sûresi (10)"
+ },
+ {
+  "k": "Zünnûn",
+  "ar": "ذو النون",
+  "a": "peygamber: Yûnus'un lakabı, balık sahibi",
+  "n": 1,
+  "ks": "znnn",
+  "not": "Enbiyâ 87"
+ },
+ {
+  "k": "Sâhibü'l-Hût",
+  "ar": "صاحب الحوت",
+  "a": "peygamber: Yûnus'un lakabı, balığın arkadaşı",
+  "n": 1,
+  "ks": "shblht",
+  "not": "Kalem 48"
+ },
+ {
+  "k": "Zekeriyyâ",
+  "ar": "زكريا",
+  "a": "peygamber: Meryem'i himayesine alan, Yahyâ'nın babası",
+  "n": 7,
+  "ks": "zkryy"
+ },
+ {
+  "k": "Yahyâ",
+  "ar": "يحيى",
+  "a": "peygamber: Zekeriyyâ'nın oğlu, Îsâ'yı tasdik eden",
+  "n": 5,
+  "ks": "yhy"
+ },
+ {
+  "k": "Îsâ",
+  "ar": "عيسى",
+  "a": "peygamber: Meryem oğlu, İncîl verilen peygamber",
+  "n": 25,
+  "ks": "s"
+ },
+ {
+  "k": "Mesîh",
+  "ar": "المسيح",
+  "a": "peygamber: Îsâ'nın unvanı, Meryem oğlu Mesîh",
+  "n": 11,
+  "ks": "msh"
+ },
+ {
+  "k": "Muhammed",
+  "ar": "محمد",
+  "a": "peygamber: son peygamber, Allah'ın elçisi",
+  "n": 4,
+  "ks": "mhmmd",
+  "not": "Muhammed sûresi (47)"
+ },
+ {
+  "k": "Ahmed",
+  "ar": "أحمد",
+  "a": "peygamber: Îsâ'nın müjdelediği son peygamberin adı",
+  "n": 1,
+  "ks": "hmd",
+  "not": "Saff 6"
+ },
+ {
+  "k": "İsrâil",
+  "ar": "إسرائيل",
+  "a": "peygamber: Ya'kūb peygamberin diğer adı",
+  "n": 43,
+  "ks": "srl",
+  "not": "43 sayısı Benî İsrâil tamlamalarını da kapsar; doğrudan Ya'kūb için 3:93 (2 kez), 19:58"
+ },
+ {
+  "k": "Lokmân",
+  "ar": "لقمان",
+  "a": "kişi: oğluna öğüt veren hikmet sahibi",
+  "n": 2,
+  "ks": "lkmn",
+  "not": "Lokmân sûresi (31); peygamberliği tartışmalı"
+ },
+ {
+  "k": "Zülkarneyn",
+  "ar": "ذو القرنين",
+  "a": "kişi: doğuya batıya ulaşan, set yapan hükümdar",
+  "n": 3,
+  "ks": "zlkrnyn",
+  "not": "Kehf 83, 86, 94"
+ },
+ {
+  "k": "Uzeyr",
+  "ar": "عزير",
+  "a": "kişi: Yahudilerin bir kısmınca 'Allah'ın oğlu' denilen",
+  "n": 1,
+  "ks": "zyr",
+  "not": "Tevbe 30"
+ },
+ {
+  "k": "Meryem",
+  "ar": "مريم",
+  "a": "kişi: Îsâ'nın annesi, adıyla anılan tek kadın",
+  "n": 34,
+  "ks": "mrym",
+  "not": "Meryem sûresi (19)"
+ },
+ {
+  "k": "İmrân",
+  "ar": "عمران",
+  "a": "kişi: Meryem'in babası; Âl-i İmrân",
+  "n": 3,
+  "ks": "mrn",
+  "not": "Âl-i İmrân sûresi (3)"
+ },
+ {
+  "k": "Âzer",
+  "ar": "آزر",
+  "a": "kişi: İbrâhîm'in putperest babası",
+  "n": 1,
+  "ks": "zr",
+  "not": "En'âm 74"
+ },
+ {
+  "k": "Firavun",
+  "ar": "فرعون",
+  "a": "kişi: Mûsâ'ya karşı çıkan zalim Mısır hükümdarı",
+  "n": 74,
+  "ks": "frvn"
+ },
+ {
+  "k": "Hâmân",
+  "ar": "هامان",
+  "a": "kişi: Firavun'un yüksek kule yapan veziri",
+  "n": 6,
+  "ks": "hmn"
+ },
+ {
+  "k": "Kârûn",
+  "ar": "قارون",
+  "a": "kişi: servetiyle şımarıp yere batırılan",
+  "n": 4,
+  "ks": "krn",
+  "not": "Kasas 76-82"
+ },
+ {
+  "k": "Câlût",
+  "ar": "جالوت",
+  "a": "kişi: Dâvûd'un öldürdüğü zorba komutan",
+  "n": 3,
+  "ks": "clt",
+  "not": "Bakara 249-251"
+ },
+ {
+  "k": "Tâlût",
+  "ar": "طالوت",
+  "a": "kişi: İsrâiloğullarına kral seçilen komutan",
+  "n": 2,
+  "ks": "tlt",
+  "not": "Bakara 247, 249"
+ },
+ {
+  "k": "Sâmirî",
+  "ar": "السامري",
+  "a": "kişi: buzağı heykelini yapıp kavmi saptıran",
+  "n": 3,
+  "ks": "smr",
+  "not": "Tâhâ 85, 87, 95"
+ },
+ {
+  "k": "Ebû Leheb",
+  "ar": "أبو لهب",
+  "a": "kişi: Peygamber'in amcası, İslâm düşmanı",
+  "n": 1,
+  "ks": "blhb",
+  "not": "Mesed (Tebbet) sûresi (111)"
+ },
+ {
+  "k": "Zeyd",
+  "ar": "زيد",
+  "a": "kişi: Peygamber'in âzatlısı ve evlatlığı Zeyd b. Hârise",
+  "n": 1,
+  "ks": "zyd",
+  "not": "Ahzâb 37; adı anılan tek sahâbî"
+ },
+ {
+  "k": "Tübba'",
+  "ar": "تبع",
+  "a": "kişi: Yemen'in Himyerî hükümdarlarının unvanı",
+  "n": 2,
+  "ks": "tbb",
+  "not": "Duhân 37, Kâf 14 ('kavmü tübba')"
+ },
+ {
+  "k": "Cibrîl",
+  "ar": "جبريل",
+  "a": "melek: vahiy meleği",
+  "n": 3,
+  "ks": "cbrl",
+  "not": "Bakara 97-98, Tahrîm 4"
+ },
+ {
+  "k": "Mîkâl",
+  "ar": "ميكال",
+  "a": "melek: büyük meleklerden biri",
+  "n": 1,
+  "ks": "mkl",
+  "not": "Bakara 98"
+ },
+ {
+  "k": "Hârût",
+  "ar": "هاروت",
+  "a": "melek: Bâbil'de sihri öğreten iki melekten biri",
+  "n": 1,
+  "ks": "hrt",
+  "not": "Bakara 102"
+ },
+ {
+  "k": "Mârût",
+  "ar": "ماروت",
+  "a": "melek: Bâbil'de sihri öğreten iki melekten biri",
+  "n": 1,
+  "ks": "mrt",
+  "not": "Bakara 102"
+ },
+ {
+  "k": "Mâlik",
+  "ar": "مالك",
+  "a": "melek: cehennemin bekçisi melek",
+  "n": 1,
+  "ks": "mlk",
+  "not": "Zuhruf 77"
+ },
+ {
+  "k": "Rûhu'l-Kudüs",
+  "ar": "روح القدس",
+  "a": "melek: Cebrâil'in unvanı, kutsal ruh",
+  "n": 4,
+  "ks": "rhlkds"
+ },
+ {
+  "k": "Rûhu'l-Emîn",
+  "ar": "الروح الأمين",
+  "a": "melek: Cebrâil'in unvanı, güvenilir ruh",
+  "n": 1,
+  "ks": "rhlmn",
+  "not": "Şuarâ 193"
+ },
+ {
+  "k": "Zebâniye",
+  "ar": "الزبانية",
+  "a": "melek: cehennem bekçisi melekler",
+  "n": 1,
+  "ks": "zbny",
+  "not": "Alak 18"
+ },
+ {
+  "k": "İblîs",
+  "ar": "إبليس",
+  "a": "cin/şeytan: Âdem'e secdeden kaçınan, şeytanların başı",
+  "n": 11,
+  "ks": "bls"
+ },
+ {
+  "k": "Şeytân",
+  "ar": "الشيطان",
+  "a": "cin/şeytan: insanı saptıran kovulmuş varlık",
+  "n": 88,
+  "ks": "şytn",
+  "not": "tekil 70, çoğul şeyâtîn 18"
+ },
+ {
+  "k": "Âd",
+  "ar": "عاد",
+  "a": "kavim: Hûd'un kavmi, kasırgayla helâk edilen",
+  "n": 24,
+  "ks": "d"
+ },
+ {
+  "k": "Semûd",
+  "ar": "ثمود",
+  "a": "kavim: Sâlih'in kavmi, kayaları oyan",
+  "n": 26,
+  "ks": "smd"
+ },
+ {
+  "k": "Medyen",
+  "ar": "مدين",
+  "a": "kavim: Şuayb'ın kavmi ve yurdu",
+  "n": 10,
+  "ks": "mdyn"
+ },
+ {
+  "k": "Benî İsrâil",
+  "ar": "بنو إسرائيل",
+  "a": "kavim: Ya'kūb'un soyu, İsrâiloğulları",
+  "n": 41,
+  "ks": "bnsrl",
+  "not": "İsrâ (Benî İsrâil) sûresi (17)"
+ },
+ {
+  "k": "Ye'cûc",
+  "ar": "يأجوج",
+  "a": "kavim: bozguncu kavim, Zülkarneyn'in seddi",
+  "n": 2,
+  "ks": "ycc",
+  "not": "Kehf 94, Enbiyâ 96"
+ },
+ {
+  "k": "Me'cûc",
+  "ar": "مأجوج",
+  "a": "kavim: Ye'cûc ile anılan bozguncu kavim",
+  "n": 2,
+  "ks": "mcc",
+  "not": "Kehf 94, Enbiyâ 96"
+ },
+ {
+  "k": "Kureyş",
+  "ar": "قريش",
+  "a": "kavim: Peygamber'in kabilesi, Mekke halkı",
+  "n": 1,
+  "ks": "kryş",
+  "not": "Kureyş sûresi (106)"
+ },
+ {
+  "k": "Rûm",
+  "ar": "الروم",
+  "a": "kavim: Bizanslılar, yenilip galip gelecek olanlar",
+  "n": 1,
+  "ks": "rm",
+  "not": "Rûm sûresi (30)"
+ },
+ {
+  "k": "Sebe'",
+  "ar": "سبأ",
+  "a": "kavim: Yemen'de Arim seliyle dağılan kavim",
+  "n": 2,
+  "ks": "sb",
+  "not": "Sebe' sûresi (34); Neml 22"
+ },
+ {
+  "k": "Nasârâ",
+  "ar": "النصارى",
+  "a": "kavim: Hıristiyanlar, Îsâ'ya uyduklarını söyleyenler",
+  "n": 15,
+  "ks": "nsr",
+  "not": "14 nasârâ + 1 nasrânî"
+ },
+ {
+  "k": "Yahûd",
+  "ar": "اليهود",
+  "a": "kavim: Yahudiler, Mûsâ'nın dinine mensuplar",
+  "n": 9,
+  "ks": "yhd"
+ },
+ {
+  "k": "Hûd (Yahudiler)",
+  "ar": "هود",
+  "a": "kavim: Yahudiler için kullanılan çoğul ad",
+  "n": 3,
+  "ks": "hdyhdlr",
+  "not": "Bakara 111, 135, 140"
+ },
+ {
+  "k": "Sâbiîn",
+  "ar": "الصابئين",
+  "a": "kavim: ehl-i kitaba yakın bir din topluluğu",
+  "n": 3,
+  "ks": "sbn",
+  "not": "Bakara 62, Mâide 69, Hac 17"
+ },
+ {
+  "k": "Mecûs",
+  "ar": "المجوس",
+  "a": "kavim: Mecûsîler, ateşe tapanlar",
+  "n": 1,
+  "ks": "mcs",
+  "not": "Hac 17"
+ },
+ {
+  "k": "Ashâb-ı Kehf",
+  "ar": "أصحاب الكهف",
+  "a": "kavim: mağarada uzun yıllar uyuyan gençler",
+  "n": 1,
+  "ks": "shbkhf",
+  "not": "Kehf 9; 'kehf' kelimesi 6 kez"
+ },
+ {
+  "k": "Ashâb-ı Rakîm",
+  "ar": "الرقيم",
+  "a": "kavim: Kehf ashabıyla anılan Rakîm halkı",
+  "n": 1,
+  "ks": "shbrkm",
+  "not": "Kehf 9"
+ },
+ {
+  "k": "Ashâb-ı Uhdûd",
+  "ar": "أصحاب الأخدود",
+  "a": "kavim: müminleri ateş hendeğine atanlar",
+  "n": 1,
+  "ks": "shbhdd",
+  "not": "Burûc 4"
+ },
+ {
+  "k": "Ashâbü'r-Ress",
+  "ar": "أصحاب الرس",
+  "a": "kavim: helâk edilen kuyu halkı",
+  "n": 2,
+  "ks": "shbrrss",
+  "not": "Furkān 38, Kāf 12"
+ },
+ {
+  "k": "Ashâbü'l-Eyke",
+  "ar": "أصحاب الأيكة",
+  "a": "kavim: Şuayb'ın uyardığı sık ağaçlık halkı",
+  "n": 4,
+  "ks": "shblyk"
+ },
+ {
+  "k": "Ashâbü'l-Hicr",
+  "ar": "أصحاب الحجر",
+  "a": "kavim: Semûd, Hicr bölgesinin halkı",
+  "n": 1,
+  "ks": "shblhcr",
+  "not": "Hicr sûresi (15) 80"
+ },
+ {
+  "k": "Ashâb-ı Fîl",
+  "ar": "أصحاب الفيل",
+  "a": "kavim: Kâbe'yi yıkmaya gelen fil ordusu",
+  "n": 1,
+  "ks": "shbfl",
+  "not": "Fîl sûresi (105)"
+ },
+ {
+  "k": "Ashâbü's-Sebt",
+  "ar": "أصحاب السبت",
+  "a": "kavim: cumartesi yasağını çiğneyenler",
+  "n": 1,
+  "ks": "shbssbt",
+  "not": "Nisâ 47; olay A'râf 163"
+ },
+ {
+  "k": "Kavm-i Tübba'",
+  "ar": "قوم تبع",
+  "a": "kavim: Yemen'de helâk edilen Himyerî halkı",
+  "n": 2,
+  "ks": "kvmtbb"
+ },
+ {
+  "k": "Âl-i Firavun",
+  "ar": "آل فرعون",
+  "a": "kavim: Firavun hanedanı ve adamları",
+  "n": 14,
+  "ks": "lfrvn"
+ },
+ {
+  "k": "Âl-i İbrâhîm",
+  "ar": "آل إبراهيم",
+  "a": "kavim: İbrâhîm soyu, seçilmiş aile",
+  "n": 2,
+  "ks": "lbrhm",
+  "not": "Âl-i İmrân 33, Nisâ 54"
+ },
+ {
+  "k": "Âl-i İmrân",
+  "ar": "آل عمران",
+  "a": "kavim: İmrân ailesi, Meryem'in soyu",
+  "n": 1,
+  "ks": "lmrn",
+  "not": "Âl-i İmrân sûresi (3) 33"
+ },
+ {
+  "k": "Âl-i Lût",
+  "ar": "آل لوط",
+  "a": "kavim: Lût'un ailesi, kurtarılanlar",
+  "n": 4,
+  "ks": "llt"
+ },
+ {
+  "k": "Âl-i Dâvûd",
+  "ar": "آل داود",
+  "a": "kavim: Dâvûd ailesi, şükre çağrılanlar",
+  "n": 1,
+  "ks": "ldvd",
+  "not": "Sebe' 13"
+ },
+ {
+  "k": "Âl-i Ya'kūb",
+  "ar": "آل يعقوب",
+  "a": "kavim: Ya'kūb soyu",
+  "n": 2,
+  "ks": "lykb",
+  "not": "Yûsuf 6, Meryem 6"
+ },
+ {
+  "k": "Âl-i Mûsâ ve Hârûn",
+  "ar": "آل موسى وآل هارون",
+  "a": "kavim: Tâbût'taki emanetin sahibi aileler",
+  "n": 1,
+  "ks": "lmsvhrn",
+  "not": "Bakara 248"
+ },
+ {
+  "k": "Mekke",
+  "ar": "مكة",
+  "a": "yer: Kâbe'nin bulunduğu kutsal şehir",
+  "n": 1,
+  "ks": "mkk",
+  "not": "Fetih 24"
+ },
+ {
+  "k": "Bekke",
+  "ar": "بكة",
+  "a": "yer: Mekke'nin diğer adı, ilk mabedin yeri",
+  "n": 1,
+  "ks": "bkk",
+  "not": "Âl-i İmrân 96"
+ },
+ {
+  "k": "Medine",
+  "ar": "المدينة",
+  "a": "yer: Peygamber'in hicret ettiği şehir",
+  "n": 4,
+  "ks": "mdn",
+  "not": "Medine'yi kastettiği yerler: 9:101, 9:120, 33:60, 63:8; 'medîne' kelimesi toplam 14"
+ },
+ {
+  "k": "Yesrib",
+  "ar": "يثرب",
+  "a": "yer: Medine'nin hicretten önceki adı",
+  "n": 1,
+  "ks": "ysrb",
+  "not": "Ahzâb 13"
+ },
+ {
+  "k": "Mısır",
+  "ar": "مصر",
+  "a": "yer: Firavun ve Yûsuf'un ülkesi",
+  "n": 5,
+  "ks": "msr",
+  "not": "2:61 'misran' dahil; corpus özel isim etiketiyle 4"
+ },
+ {
+  "k": "Bedir",
+  "ar": "بدر",
+  "a": "yer: ilk büyük zaferin kazanıldığı yer",
+  "n": 1,
+  "ks": "bdr",
+  "not": "Âl-i İmrân 123"
+ },
+ {
+  "k": "Huneyn",
+  "ar": "حنين",
+  "a": "yer: Mekke fethinden sonraki savaşın vadisi",
+  "n": 1,
+  "ks": "hnyn",
+  "not": "Tevbe 25"
+ },
+ {
+  "k": "Tûr",
+  "ar": "الطور",
+  "a": "yer: Mûsâ'ya vahyin geldiği dağ",
+  "n": 10,
+  "ks": "tr",
+  "not": "Tûr sûresi (52)"
+ },
+ {
+  "k": "Sînâ",
+  "ar": "سيناء",
+  "a": "yer: Tûr dağının bulunduğu yarımada",
+  "n": 1,
+  "ks": "sn",
+  "not": "Mü'minûn 20 (Tûr-i Sînâ)"
+ },
+ {
+  "k": "Sînîn",
+  "ar": "سينين",
+  "a": "yer: Tûr-i Sînîn, Sînâ dağı",
+  "n": 1,
+  "ks": "snn",
+  "not": "Tîn 2"
+ },
+ {
+  "k": "Tuvâ",
+  "ar": "طوى",
+  "a": "yer: Mûsâ'ya seslenilen kutsal vadi",
+  "n": 2,
+  "ks": "tv",
+  "not": "Tâhâ 12, Nâziât 16"
+ },
+ {
+  "k": "Cûdî",
+  "ar": "الجودي",
+  "a": "yer: Nûh'un gemisinin oturduğu dağ",
+  "n": 1,
+  "ks": "cd",
+  "not": "Hûd 44"
+ },
+ {
+  "k": "Arafât",
+  "ar": "عرفات",
+  "a": "yer: haccın vakfe yapılan yeri",
+  "n": 1,
+  "ks": "rft",
+  "not": "Bakara 198"
+ },
+ {
+  "k": "Meş'ar-i Harâm",
+  "ar": "المشعر الحرام",
+  "a": "yer: Müzdelife'deki kutsal mekân",
+  "n": 1,
+  "ks": "mşrhrm",
+  "not": "Bakara 198"
+ },
+ {
+  "k": "Safâ",
+  "ar": "الصفا",
+  "a": "yer: Kâbe yakınında sa'y tepesi",
+  "n": 1,
+  "ks": "sf",
+  "not": "Bakara 158"
+ },
+ {
+  "k": "Merve",
+  "ar": "المروة",
+  "a": "yer: Kâbe yakınında sa'y tepesi",
+  "n": 1,
+  "ks": "mrv",
+  "not": "Bakara 158"
+ },
+ {
+  "k": "Kâbe",
+  "ar": "الكعبة",
+  "a": "yer: Mekke'deki Beytullah",
+  "n": 2,
+  "ks": "kb",
+  "not": "Mâide 95, 97"
+ },
+ {
+  "k": "Beyt-i Atîk",
+  "ar": "البيت العتيق",
+  "a": "yer: Kâbe'nin adı, kadim ev",
+  "n": 2,
+  "ks": "byttk",
+  "not": "Hac 29, 33"
+ },
+ {
+  "k": "Makām-ı İbrâhîm",
+  "ar": "مقام إبراهيم",
+  "a": "yer: İbrâhîm'in Kâbe yanında durduğu yer",
+  "n": 2,
+  "ks": "mkmbrhm",
+  "not": "Bakara 125, Âl-i İmrân 97"
+ },
+ {
+  "k": "Mescid-i Harâm",
+  "ar": "المسجد الحرام",
+  "a": "yer: Kâbe'yi çevreleyen kutsal mescid",
+  "n": 15,
+  "ks": "mscdhrm"
+ },
+ {
+  "k": "Mescid-i Aksâ",
+  "ar": "المسجد الأقصى",
+  "a": "yer: Kudüs'teki mescid, isrâ'nın varış yeri",
+  "n": 1,
+  "ks": "mscdks",
+  "not": "İsrâ 1"
+ },
+ {
+  "k": "Bâbil",
+  "ar": "بابل",
+  "a": "yer: Hârût ve Mârût'un bulunduğu şehir",
+  "n": 1,
+  "ks": "bbl",
+  "not": "Bakara 102"
+ },
+ {
+  "k": "İrem",
+  "ar": "إرم",
+  "a": "yer: Âd'ın sütunlu şehri",
+  "n": 1,
+  "ks": "rm",
+  "not": "Fecr 7"
+ },
+ {
+  "k": "Ahkāf",
+  "ar": "الأحقاف",
+  "a": "yer: Âd kavminin kum tepeleri yurdu",
+  "n": 1,
+  "ks": "hkf",
+  "not": "Ahkāf sûresi (46) 21"
+ },
+ {
+  "k": "Kehf",
+  "ar": "الكهف",
+  "a": "yer: gençlerin sığındığı mağara",
+  "n": 6,
+  "ks": "khf",
+  "not": "Kehf sûresi (18)"
+ },
+ {
+  "k": "Eyke",
+  "ar": "الأيكة",
+  "a": "yer: Şuayb'ın kavminin sık ağaçlık yurdu",
+  "n": 4,
+  "ks": "yk"
+ },
+ {
+  "k": "Hicr",
+  "ar": "الحجر",
+  "a": "yer: Semûd'un kayalara oyulmuş yurdu",
+  "n": 1,
+  "ks": "hcr",
+  "not": "Hicr sûresi (15) 80"
+ },
+ {
+  "k": "Ress",
+  "ar": "الرس",
+  "a": "yer: helâk edilen kavmin kuyusu",
+  "n": 2,
+  "ks": "rss"
+ },
+ {
+  "k": "Seyl-i Arim",
+  "ar": "سيل العرم",
+  "a": "yer: Sebe'yi yıkan baraj seli",
+  "n": 1,
+  "ks": "sylrm",
+  "not": "Sebe' 16"
+ },
+ {
+  "k": "Cehennem",
+  "ar": "جهنم",
+  "a": "âhiret: inkârcıların cezalandırıldığı ateş yurdu",
+  "n": 77,
+  "ks": "chnnm"
+ },
+ {
+  "k": "Cennet",
+  "ar": "الجنة",
+  "a": "âhiret: müminlerin mükâfat yurdu",
+  "ks": "cnnt",
+  "not": "'cenne' kelimesi (bahçe anlamı dahil) 147 kez"
+ },
+ {
+  "k": "Firdevs",
+  "ar": "الفردوس",
+  "a": "âhiret: cennetin en yüce bahçesi",
+  "n": 2,
+  "ks": "frdvs",
+  "not": "Kehf 107, Mü'minûn 11"
+ },
+ {
+  "k": "Adn",
+  "ar": "عدن",
+  "a": "âhiret: ebedî kalış cennetleri",
+  "n": 11,
+  "ks": "dn"
+ },
+ {
+  "k": "Sekar",
+  "ar": "سقر",
+  "a": "âhiret: cehennemin adlarından, yakıcı ateş",
+  "n": 4,
+  "ks": "skr"
+ },
+ {
+  "k": "Lezâ",
+  "ar": "لظى",
+  "a": "âhiret: cehennemin alevli ateşi",
+  "n": 1,
+  "ks": "lz",
+  "not": "Meâric 15"
+ },
+ {
+  "k": "Hutame",
+  "ar": "الحطمة",
+  "a": "âhiret: paramparça eden cehennem ateşi",
+  "n": 2,
+  "ks": "htm",
+  "not": "Hümeze 4-5"
+ },
+ {
+  "k": "Hâviye",
+  "ar": "هاوية",
+  "a": "âhiret: uçurum, cehennem çukuru",
+  "n": 1,
+  "ks": "hvy",
+  "not": "Kāria 9"
+ },
+ {
+  "k": "Siccîn",
+  "ar": "سجين",
+  "a": "âhiret: kötülerin amel defterinin yeri",
+  "n": 2,
+  "ks": "sccn",
+  "not": "Mutaffifîn 7-8"
+ },
+ {
+  "k": "İlliyyîn",
+  "ar": "عليين",
+  "a": "âhiret: iyilerin amel defterinin yeri",
+  "n": 2,
+  "ks": "llyyn",
+  "not": "Mutaffifîn 18-19"
+ },
+ {
+  "k": "Selsebîl",
+  "ar": "سلسبيل",
+  "a": "âhiret: cennette bir pınar",
+  "n": 1,
+  "ks": "slsbl",
+  "not": "İnsân 18"
+ },
+ {
+  "k": "Kevser",
+  "ar": "الكوثر",
+  "a": "âhiret: Peygamber'e verilen bolluk, cennet ırmağı",
+  "n": 1,
+  "ks": "kvsr",
+  "not": "Kevser sûresi (108)"
+ },
+ {
+  "k": "Zakkūm",
+  "ar": "الزقوم",
+  "a": "âhiret: cehennemde acı meyveli ağaç",
+  "n": 3,
+  "ks": "zkkm"
+ },
+ {
+  "k": "Lât",
+  "ar": "اللات",
+  "a": "put: Tâif'teki Sakīf kabilesinin putu",
+  "n": 1,
+  "ks": "lt",
+  "not": "Necm 19"
+ },
+ {
+  "k": "Uzzâ",
+  "ar": "العزى",
+  "a": "put: Kureyş'in Nahle'deki putu",
+  "n": 1,
+  "ks": "zz",
+  "not": "Necm 19"
+ },
+ {
+  "k": "Menât",
+  "ar": "مناة",
+  "a": "put: Evs ve Hazrec'in Kudeyd'deki putu",
+  "n": 1,
+  "ks": "mnt",
+  "not": "Necm 20"
+ },
+ {
+  "k": "Vedd",
+  "ar": "ود",
+  "a": "put: Nûh kavminin putu",
+  "n": 1,
+  "ks": "vdd",
+  "not": "Nûh 23"
+ },
+ {
+  "k": "Süvâ'",
+  "ar": "سواع",
+  "a": "put: Nûh kavminin putu",
+  "n": 1,
+  "ks": "sv",
+  "not": "Nûh 23"
+ },
+ {
+  "k": "Yeğūs",
+  "ar": "يغوث",
+  "a": "put: Nûh kavminin putu",
+  "n": 1,
+  "ks": "yğs",
+  "not": "Nûh 23"
+ },
+ {
+  "k": "Yeûk",
+  "ar": "يعوق",
+  "a": "put: Nûh kavminin putu",
+  "n": 1,
+  "ks": "yk",
+  "not": "Nûh 23"
+ },
+ {
+  "k": "Nesr",
+  "ar": "نسر",
+  "a": "put: Nûh kavminin akbaba biçimli putu",
+  "n": 1,
+  "ks": "nsr",
+  "not": "Nûh 23"
+ },
+ {
+  "k": "Ba'l",
+  "ar": "بعل",
+  "a": "put: İlyâs'ın kavminin taptığı put",
+  "n": 1,
+  "ks": "bl",
+  "not": "Sâffât 125"
+ },
+ {
+  "k": "Cibt",
+  "ar": "الجبت",
+  "a": "put: Allah'tan başka tapılan asılsız şey",
+  "n": 1,
+  "ks": "cbt",
+  "not": "Nisâ 51"
+ },
+ {
+  "k": "Tâğūt",
+  "ar": "الطاغوت",
+  "a": "put: Allah'tan başka tapılan azgın güç",
+  "n": 8,
+  "ks": "tğt"
+ },
+ {
+  "k": "Şi'râ",
+  "ar": "الشعرى",
+  "a": "yıldız: bazı Araplarca tapılan Sirius yıldızı",
+  "n": 1,
+  "ks": "şr",
+  "not": "Necm 49"
+ },
+ {
+  "k": "Tevrât",
+  "ar": "التوراة",
+  "a": "kitap: Mûsâ'ya indirilen kitap",
+  "n": 18,
+  "ks": "tvrt"
+ },
+ {
+  "k": "İncîl",
+  "ar": "الإنجيل",
+  "a": "kitap: Îsâ'ya indirilen kitap",
+  "n": 12,
+  "ks": "ncl"
+ },
+ {
+  "k": "Zebûr",
+  "ar": "الزبور",
+  "a": "kitap: Dâvûd'a verilen kitap",
+  "n": 3,
+  "ks": "zbr",
+  "not": "Nisâ 163, İsrâ 55, Enbiyâ 105"
+ },
+ {
+  "k": "Suhuf",
+  "ar": "صحف",
+  "a": "kitap: İbrâhîm ve Mûsâ'ya verilen sayfalar",
+  "ks": "shf",
+  "not": "'suhuf' kelimesi 8 kez; İbrâhîm/Mûsâ için 53:36-37, 87:18-19"
+ },
+ {
+  "k": "Kur'ân",
+  "ar": "القرآن",
+  "a": "kitap: Muhammed'e indirilen son kitap",
+  "n": 70,
+  "ks": "krn"
+ },
+ {
+  "k": "Furkān",
+  "ar": "الفرقان",
+  "a": "kitap: hakkı bâtıldan ayıran, Kur'an'ın adı",
+  "n": 7,
+  "ks": "frkn",
+  "not": "Furkān sûresi (25); bir kısmı Tevrat için"
+ },
+ {
+  "k": "Allah",
+  "ar": "الله",
+  "a": "diğer: Yüce Yaratıcı'nın özel adı",
+  "n": 2699,
+  "ks": "llh"
+ },
+ {
+  "k": "Allâhümme",
+  "ar": "اللهم",
+  "a": "diğer: 'Ey Allah' anlamında dua hitabı",
+  "n": 5,
+  "ks": "llhmm"
+ },
+ {
+  "k": "İslâm",
+  "ar": "الإسلام",
+  "a": "diğer: Allah'a teslimiyet dininin adı",
+  "n": 8,
+  "ks": "slm"
+ },
+ {
+  "k": "Câhiliye",
+  "ar": "الجاهلية",
+  "a": "diğer: İslâm öncesi bilgisizlik dönemi",
+  "n": 4,
+  "ks": "chly"
+ },
+ {
+  "k": "Ramazan",
+  "ar": "رمضان",
+  "a": "zaman: Kur'an'ın indirildiği oruç ayı",
+  "n": 1,
+  "ks": "rmzn",
+  "not": "Bakara 185"
+ },
+ {
+  "k": "Cuma",
+  "ar": "الجمعة",
+  "a": "zaman: toplu namaz günü",
+  "n": 1,
+  "ks": "cm",
+  "not": "Cum'a sûresi (62) 9"
+ },
+ {
+  "k": "Sebt",
+  "ar": "السبت",
+  "a": "zaman: Yahudilere yasak konulan cumartesi günü",
+  "n": 6,
+  "ks": "sbt"
+ },
+ {
+  "k": "Leyletü'l-Kadr",
+  "ar": "ليلة القدر",
+  "a": "zaman: Kur'an'ın indirildiği bin aydan hayırlı gece",
+  "n": 3,
+  "ks": "lyltlkdr",
+  "not": "Kadir sûresi (97)"
+ }
+]

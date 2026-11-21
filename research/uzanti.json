@@ -1,0 +1,1432 @@
+[
+ {
+  "k": "py",
+  "a": "Python kaynak dosyası",
+  "n": "dosya uzantısı · programlama"
+ },
+ {
+  "k": "pyc",
+  "a": "Python derlenmiş bayt kodu",
+  "n": "dosya uzantısı · programlama"
+ },
+ {
+  "k": "ipynb",
+  "a": "Jupyter not defteri",
+  "n": "dosya uzantısı · programlama"
+ },
+ {
+  "k": "js",
+  "a": "JavaScript kaynak dosyası",
+  "n": "dosya uzantısı · programlama"
+ },
+ {
+  "k": "mjs",
+  "a": "JavaScript ES modülü",
+  "n": "dosya uzantısı · programlama"
+ },
+ {
+  "k": "cjs",
+  "a": "CommonJS modülü",
+  "n": "dosya uzantısı · programlama"
+ },
+ {
+  "k": "ts",
+  "a": "TypeScript kaynak dosyası",
+  "n": "dosya uzantısı · programlama"
+ },
+ {
+  "k": "tsx",
+  "a": "TypeScript JSX bileşeni",
+  "n": "dosya uzantısı · programlama"
+ },
+ {
+  "k": "jsx",
+  "a": "JavaScript JSX bileşeni",
+  "n": "dosya uzantısı · programlama"
+ },
+ {
+  "k": "c",
+  "a": "C kaynak dosyası",
+  "n": "dosya uzantısı · programlama"
+ },
+ {
+  "k": "h",
+  "a": "C başlık dosyası",
+  "n": "dosya uzantısı · programlama"
+ },
+ {
+  "k": "cpp",
+  "a": "C++ kaynak dosyası",
+  "n": "dosya uzantısı · programlama"
+ },
+ {
+  "k": "cc",
+  "a": "C++ kaynak dosyası",
+  "n": "dosya uzantısı · programlama"
+ },
+ {
+  "k": "hpp",
+  "a": "C++ başlık dosyası",
+  "n": "dosya uzantısı · programlama"
+ },
+ {
+  "k": "cs",
+  "a": "C# kaynak dosyası",
+  "n": "dosya uzantısı · programlama"
+ },
+ {
+  "k": "java",
+  "a": "Java kaynak dosyası",
+  "n": "dosya uzantısı · programlama"
+ },
+ {
+  "k": "class",
+  "a": "Java derlenmiş sınıf dosyası",
+  "n": "dosya uzantısı · programlama"
+ },
+ {
+  "k": "jar",
+  "a": "Java arşivi",
+  "n": "dosya uzantısı · programlama"
+ },
+ {
+  "k": "kt",
+  "a": "Kotlin kaynak dosyası",
+  "n": "dosya uzantısı · programlama"
+ },
+ {
+  "k": "kts",
+  "a": "Kotlin betik dosyası",
+  "n": "dosya uzantısı · programlama"
+ },
+ {
+  "k": "scala",
+  "a": "Scala kaynak dosyası",
+  "n": "dosya uzantısı · programlama"
+ },
+ {
+  "k": "groovy",
+  "a": "Groovy kaynak dosyası",
+  "n": "dosya uzantısı · programlama"
+ },
+ {
+  "k": "go",
+  "a": "Go kaynak dosyası",
+  "n": "dosya uzantısı · programlama"
+ },
+ {
+  "k": "rs",
+  "a": "Rust kaynak dosyası",
+  "n": "dosya uzantısı · programlama"
+ },
+ {
+  "k": "swift",
+  "a": "Swift kaynak dosyası",
+  "n": "dosya uzantısı · programlama"
+ },
+ {
+  "k": "m",
+  "a": "Objective-C / MATLAB kaynak dosyası",
+  "n": "dosya uzantısı · programlama"
+ },
+ {
+  "k": "mm",
+  "a": "Objective-C++ kaynak dosyası",
+  "n": "dosya uzantısı · programlama"
+ },
+ {
+  "k": "rb",
+  "a": "Ruby kaynak dosyası",
+  "n": "dosya uzantısı · programlama"
+ },
+ {
+  "k": "php",
+  "a": "PHP betiği",
+  "n": "dosya uzantısı · programlama"
+ },
+ {
+  "k": "pl",
+  "a": "Perl betiği",
+  "n": "dosya uzantısı · programlama"
+ },
+ {
+  "k": "pm",
+  "a": "Perl modülü",
+  "n": "dosya uzantısı · programlama"
+ },
+ {
+  "k": "lua",
+  "a": "Lua betiği",
+  "n": "dosya uzantısı · programlama"
+ },
+ {
+  "k": "r",
+  "a": "R betiği",
+  "n": "dosya uzantısı · programlama"
+ },
+ {
+  "k": "rmd",
+  "a": "R Markdown belgesi",
+  "n": "dosya uzantısı · programlama"
+ },
+ {
+  "k": "jl",
+  "a": "Julia kaynak dosyası",
+  "n": "dosya uzantısı · programlama"
+ },
+ {
+  "k": "hs",
+  "a": "Haskell kaynak dosyası",
+  "n": "dosya uzantısı · programlama"
+ },
+ {
+  "k": "ml",
+  "a": "OCaml kaynak dosyası",
+  "n": "dosya uzantısı · programlama"
+ },
+ {
+  "k": "fs",
+  "a": "F# kaynak dosyası",
+  "n": "dosya uzantısı · programlama"
+ },
+ {
+  "k": "ex",
+  "a": "Elixir kaynak dosyası",
+  "n": "dosya uzantısı · programlama"
+ },
+ {
+  "k": "exs",
+  "a": "Elixir betiği",
+  "n": "dosya uzantısı · programlama"
+ },
+ {
+  "k": "erl",
+  "a": "Erlang kaynak dosyası",
+  "n": "dosya uzantısı · programlama"
+ },
+ {
+  "k": "clj",
+  "a": "Clojure kaynak dosyası",
+  "n": "dosya uzantısı · programlama"
+ },
+ {
+  "k": "lisp",
+  "a": "Lisp kaynak dosyası",
+  "n": "dosya uzantısı · programlama"
+ },
+ {
+  "k": "el",
+  "a": "Emacs Lisp dosyası",
+  "n": "dosya uzantısı · programlama"
+ },
+ {
+  "k": "scm",
+  "a": "Scheme kaynak dosyası",
+  "n": "dosya uzantısı · programlama"
+ },
+ {
+  "k": "dart",
+  "a": "Dart kaynak dosyası",
+  "n": "dosya uzantısı · programlama"
+ },
+ {
+  "k": "vb",
+  "a": "Visual Basic kaynak dosyası",
+  "n": "dosya uzantısı · programlama"
+ },
+ {
+  "k": "pas",
+  "a": "Pascal kaynak dosyası",
+  "n": "dosya uzantısı · programlama"
+ },
+ {
+  "k": "f90",
+  "a": "Fortran 90 kaynak dosyası",
+  "n": "dosya uzantısı · programlama"
+ },
+ {
+  "k": "cob",
+  "a": "COBOL kaynak dosyası",
+  "n": "dosya uzantısı · programlama"
+ },
+ {
+  "k": "asm",
+  "a": "Assembly kaynak dosyası",
+  "n": "dosya uzantısı · programlama"
+ },
+ {
+  "k": "s",
+  "a": "Assembly kaynak dosyası",
+  "n": "dosya uzantısı · programlama"
+ },
+ {
+  "k": "zig",
+  "a": "Zig kaynak dosyası",
+  "n": "dosya uzantısı · programlama"
+ },
+ {
+  "k": "nim",
+  "a": "Nim kaynak dosyası",
+  "n": "dosya uzantısı · programlama"
+ },
+ {
+  "k": "v",
+  "a": "Verilog / V kaynak dosyası",
+  "n": "dosya uzantısı · programlama"
+ },
+ {
+  "k": "vhd",
+  "a": "VHDL kaynak dosyası",
+  "n": "dosya uzantısı · programlama"
+ },
+ {
+  "k": "sol",
+  "a": "Solidity akıllı sözleşmesi",
+  "n": "dosya uzantısı · programlama"
+ },
+ {
+  "k": "wasm",
+  "a": "WebAssembly ikili modülü",
+  "n": "dosya uzantısı · programlama"
+ },
+ {
+  "k": "o",
+  "a": "Nesne (object) dosyası",
+  "n": "dosya uzantısı · programlama"
+ },
+ {
+  "k": "sql",
+  "a": "SQL betiği",
+  "n": "dosya uzantısı · programlama"
+ },
+ {
+  "k": "graphql",
+  "a": "GraphQL şeması/sorgusu",
+  "n": "dosya uzantısı · programlama"
+ },
+ {
+  "k": "proto",
+  "a": "Protocol Buffers tanımı",
+  "n": "dosya uzantısı · programlama"
+ },
+ {
+  "k": "sh",
+  "a": "Kabuk (shell) betiği",
+  "n": "dosya uzantısı · betik"
+ },
+ {
+  "k": "bash",
+  "a": "Bash betiği",
+  "n": "dosya uzantısı · betik"
+ },
+ {
+  "k": "zsh",
+  "a": "Zsh betiği",
+  "n": "dosya uzantısı · betik"
+ },
+ {
+  "k": "fish",
+  "a": "Fish kabuk betiği",
+  "n": "dosya uzantısı · betik"
+ },
+ {
+  "k": "ps1",
+  "a": "PowerShell betiği",
+  "n": "dosya uzantısı · betik"
+ },
+ {
+  "k": "bat",
+  "a": "Windows toplu iş dosyası",
+  "n": "dosya uzantısı · betik"
+ },
+ {
+  "k": "cmd",
+  "a": "Windows komut betiği",
+  "n": "dosya uzantısı · betik"
+ },
+ {
+  "k": "command",
+  "a": "macOS çalıştırılabilir betik",
+  "n": "dosya uzantısı · betik"
+ },
+ {
+  "k": "applescript",
+  "a": "AppleScript betiği",
+  "n": "dosya uzantısı · betik"
+ },
+ {
+  "k": "awk",
+  "a": "AWK betiği",
+  "n": "dosya uzantısı · betik"
+ },
+ {
+  "k": "html",
+  "a": "HTML web sayfası",
+  "n": "dosya uzantısı · web"
+ },
+ {
+  "k": "htm",
+  "a": "HTML web sayfası",
+  "n": "dosya uzantısı · web"
+ },
+ {
+  "k": "css",
+  "a": "CSS stil dosyası",
+  "n": "dosya uzantısı · web"
+ },
+ {
+  "k": "scss",
+  "a": "Sass (SCSS) stil dosyası",
+  "n": "dosya uzantısı · web"
+ },
+ {
+  "k": "sass",
+  "a": "Sass stil dosyası",
+  "n": "dosya uzantısı · web"
+ },
+ {
+  "k": "less",
+  "a": "Less stil dosyası",
+  "n": "dosya uzantısı · web"
+ },
+ {
+  "k": "vue",
+  "a": "Vue tek dosya bileşeni",
+  "n": "dosya uzantısı · web"
+ },
+ {
+  "k": "svelte",
+  "a": "Svelte bileşeni",
+  "n": "dosya uzantısı · web"
+ },
+ {
+  "k": "astro",
+  "a": "Astro bileşeni",
+  "n": "dosya uzantısı · web"
+ },
+ {
+  "k": "php3",
+  "a": "Eski PHP sayfası",
+  "n": "dosya uzantısı · web"
+ },
+ {
+  "k": "asp",
+  "a": "Klasik ASP sayfası",
+  "n": "dosya uzantısı · web"
+ },
+ {
+  "k": "aspx",
+  "a": "ASP.NET sayfası",
+  "n": "dosya uzantısı · web"
+ },
+ {
+  "k": "jsp",
+  "a": "JavaServer Pages sayfası",
+  "n": "dosya uzantısı · web"
+ },
+ {
+  "k": "erb",
+  "a": "Gömülü Ruby şablonu",
+  "n": "dosya uzantısı · web"
+ },
+ {
+  "k": "hbs",
+  "a": "Handlebars şablonu",
+  "n": "dosya uzantısı · web"
+ },
+ {
+  "k": "ejs",
+  "a": "Gömülü JavaScript şablonu",
+  "n": "dosya uzantısı · web"
+ },
+ {
+  "k": "webmanifest",
+  "a": "Web uygulama manifestosu",
+  "n": "dosya uzantısı · web"
+ },
+ {
+  "k": "map",
+  "a": "Kaynak eşlem (source map) dosyası",
+  "n": "dosya uzantısı · web"
+ },
+ {
+  "k": "json",
+  "a": "JSON veri dosyası",
+  "n": "dosya uzantısı · veri"
+ },
+ {
+  "k": "jsonl",
+  "a": "Satır başına JSON",
+  "n": "dosya uzantısı · veri"
+ },
+ {
+  "k": "xml",
+  "a": "XML belgesi",
+  "n": "dosya uzantısı · veri"
+ },
+ {
+  "k": "yaml",
+  "a": "YAML yapılandırma/veri dosyası",
+  "n": "dosya uzantısı · veri"
+ },
+ {
+  "k": "yml",
+  "a": "YAML dosyası",
+  "n": "dosya uzantısı · veri"
+ },
+ {
+  "k": "toml",
+  "a": "TOML yapılandırma dosyası",
+  "n": "dosya uzantısı · veri"
+ },
+ {
+  "k": "csv",
+  "a": "Virgülle ayrılmış değerler",
+  "n": "dosya uzantısı · veri"
+ },
+ {
+  "k": "tsv",
+  "a": "Sekmeyle ayrılmış değerler",
+  "n": "dosya uzantısı · veri"
+ },
+ {
+  "k": "parquet",
+  "a": "Apache Parquet sütunlu veri",
+  "n": "dosya uzantısı · veri"
+ },
+ {
+  "k": "avro",
+  "a": "Apache Avro veri dosyası",
+  "n": "dosya uzantısı · veri"
+ },
+ {
+  "k": "db",
+  "a": "Veritabanı dosyası",
+  "n": "dosya uzantısı · veri"
+ },
+ {
+  "k": "sqlite",
+  "a": "SQLite veritabanı",
+  "n": "dosya uzantısı · veri"
+ },
+ {
+  "k": "mdb",
+  "a": "Microsoft Access veritabanı",
+  "n": "dosya uzantısı · veri"
+ },
+ {
+  "k": "accdb",
+  "a": "Microsoft Access veritabanı",
+  "n": "dosya uzantısı · veri"
+ },
+ {
+  "k": "dbf",
+  "a": "dBASE tablo dosyası",
+  "n": "dosya uzantısı · veri"
+ },
+ {
+  "k": "sav",
+  "a": "SPSS veri dosyası",
+  "n": "dosya uzantısı · veri"
+ },
+ {
+  "k": "dta",
+  "a": "Stata veri dosyası",
+  "n": "dosya uzantısı · veri"
+ },
+ {
+  "k": "rds",
+  "a": "R veri nesnesi",
+  "n": "dosya uzantısı · veri"
+ },
+ {
+  "k": "rdata",
+  "a": "R çalışma alanı",
+  "n": "dosya uzantısı · veri"
+ },
+ {
+  "k": "mat",
+  "a": "MATLAB veri dosyası",
+  "n": "dosya uzantısı · veri"
+ },
+ {
+  "k": "h5",
+  "a": "HDF5 veri dosyası",
+  "n": "dosya uzantısı · veri"
+ },
+ {
+  "k": "npy",
+  "a": "NumPy dizi dosyası",
+  "n": "dosya uzantısı · veri"
+ },
+ {
+  "k": "pkl",
+  "a": "Python pickle nesnesi",
+  "n": "dosya uzantısı · veri"
+ },
+ {
+  "k": "geojson",
+  "a": "GeoJSON coğrafi veri",
+  "n": "dosya uzantısı · veri"
+ },
+ {
+  "k": "kml",
+  "a": "Google Earth KML",
+  "n": "dosya uzantısı · veri"
+ },
+ {
+  "k": "gpx",
+  "a": "GPS iz dosyası",
+  "n": "dosya uzantısı · veri"
+ },
+ {
+  "k": "shp",
+  "a": "Esri shapefile",
+  "n": "dosya uzantısı · veri"
+ },
+ {
+  "k": "ics",
+  "a": "Takvim (iCalendar) dosyası",
+  "n": "dosya uzantısı · veri"
+ },
+ {
+  "k": "vcf",
+  "a": "Kartvizit (vCard) dosyası",
+  "n": "dosya uzantısı · veri"
+ },
+ {
+  "k": "ini",
+  "a": "INI yapılandırma dosyası",
+  "n": "dosya uzantısı · yapılandırma"
+ },
+ {
+  "k": "cfg",
+  "a": "Yapılandırma dosyası",
+  "n": "dosya uzantısı · yapılandırma"
+ },
+ {
+  "k": "conf",
+  "a": "Yapılandırma dosyası",
+  "n": "dosya uzantısı · yapılandırma"
+ },
+ {
+  "k": "env",
+  "a": "Ortam değişkenleri dosyası",
+  "n": "dosya uzantısı · yapılandırma"
+ },
+ {
+  "k": "plist",
+  "a": "Apple özellik listesi",
+  "n": "dosya uzantısı · yapılandırma"
+ },
+ {
+  "k": "properties",
+  "a": "Java özellikler dosyası",
+  "n": "dosya uzantısı · yapılandırma"
+ },
+ {
+  "k": "lock",
+  "a": "Bağımlılık kilit dosyası",
+  "n": "dosya uzantısı · yapılandırma"
+ },
+ {
+  "k": "gradle",
+  "a": "Gradle yapı betiği",
+  "n": "dosya uzantısı · yapılandırma"
+ },
+ {
+  "k": "mk",
+  "a": "Makefile parçası",
+  "n": "dosya uzantısı · yapılandırma"
+ },
+ {
+  "k": "cmake",
+  "a": "CMake betiği",
+  "n": "dosya uzantısı · yapılandırma"
+ },
+ {
+  "k": "dockerfile",
+  "a": "Docker imaj tanımı",
+  "n": "dosya uzantısı · yapılandırma"
+ },
+ {
+  "k": "tf",
+  "a": "Terraform yapılandırması",
+  "n": "dosya uzantısı · yapılandırma"
+ },
+ {
+  "k": "reg",
+  "a": "Windows kayıt defteri dosyası",
+  "n": "dosya uzantısı · yapılandırma"
+ },
+ {
+  "k": "desktop",
+  "a": "Linux masaüstü girdisi",
+  "n": "dosya uzantısı · yapılandırma"
+ },
+ {
+  "k": "service",
+  "a": "systemd hizmet birimi",
+  "n": "dosya uzantısı · yapılandırma"
+ },
+ {
+  "k": "editorconfig",
+  "a": "EditorConfig ayarları",
+  "n": "dosya uzantısı · yapılandırma"
+ },
+ {
+  "k": "gitignore",
+  "a": "Git yoksayma listesi",
+  "n": "dosya uzantısı · yapılandırma"
+ },
+ {
+  "k": "txt",
+  "a": "Düz metin dosyası",
+  "n": "dosya uzantısı · belge"
+ },
+ {
+  "k": "md",
+  "a": "Markdown belgesi",
+  "n": "dosya uzantısı · belge"
+ },
+ {
+  "k": "rst",
+  "a": "reStructuredText belgesi",
+  "n": "dosya uzantısı · belge"
+ },
+ {
+  "k": "tex",
+  "a": "LaTeX kaynak belgesi",
+  "n": "dosya uzantısı · belge"
+ },
+ {
+  "k": "bib",
+  "a": "BibTeX kaynakça",
+  "n": "dosya uzantısı · belge"
+ },
+ {
+  "k": "pdf",
+  "a": "Taşınabilir belge (PDF)",
+  "n": "dosya uzantısı · belge"
+ },
+ {
+  "k": "doc",
+  "a": "Eski Word belgesi",
+  "n": "dosya uzantısı · belge"
+ },
+ {
+  "k": "docx",
+  "a": "Word belgesi",
+  "n": "dosya uzantısı · belge"
+ },
+ {
+  "k": "odt",
+  "a": "OpenDocument metin",
+  "n": "dosya uzantısı · belge"
+ },
+ {
+  "k": "rtf",
+  "a": "Zengin metin biçimi",
+  "n": "dosya uzantısı · belge"
+ },
+ {
+  "k": "pages",
+  "a": "Apple Pages belgesi",
+  "n": "dosya uzantısı · belge"
+ },
+ {
+  "k": "xls",
+  "a": "Eski Excel çalışma kitabı",
+  "n": "dosya uzantısı · belge"
+ },
+ {
+  "k": "xlsx",
+  "a": "Excel çalışma kitabı",
+  "n": "dosya uzantısı · belge"
+ },
+ {
+  "k": "xlsm",
+  "a": "Makrolu Excel çalışma kitabı",
+  "n": "dosya uzantısı · belge"
+ },
+ {
+  "k": "ods",
+  "a": "OpenDocument hesap tablosu",
+  "n": "dosya uzantısı · belge"
+ },
+ {
+  "k": "numbers",
+  "a": "Apple Numbers tablosu",
+  "n": "dosya uzantısı · belge"
+ },
+ {
+  "k": "ppt",
+  "a": "Eski PowerPoint sunusu",
+  "n": "dosya uzantısı · belge"
+ },
+ {
+  "k": "pptx",
+  "a": "PowerPoint sunusu",
+  "n": "dosya uzantısı · belge"
+ },
+ {
+  "k": "odp",
+  "a": "OpenDocument sunu",
+  "n": "dosya uzantısı · belge"
+ },
+ {
+  "k": "key",
+  "a": "Apple Keynote sunusu",
+  "n": "dosya uzantısı · belge"
+ },
+ {
+  "k": "epub",
+  "a": "EPUB e-kitap",
+  "n": "dosya uzantısı · belge"
+ },
+ {
+  "k": "mobi",
+  "a": "Kindle e-kitap",
+  "n": "dosya uzantısı · belge"
+ },
+ {
+  "k": "azw3",
+  "a": "Kindle e-kitap",
+  "n": "dosya uzantısı · belge"
+ },
+ {
+  "k": "djvu",
+  "a": "DjVu taranmış belge",
+  "n": "dosya uzantısı · belge"
+ },
+ {
+  "k": "xps",
+  "a": "XPS belgesi",
+  "n": "dosya uzantısı · belge"
+ },
+ {
+  "k": "log",
+  "a": "Günlük (log) dosyası",
+  "n": "dosya uzantısı · belge"
+ },
+ {
+  "k": "srt",
+  "a": "Altyazı dosyası",
+  "n": "dosya uzantısı · belge"
+ },
+ {
+  "k": "vtt",
+  "a": "WebVTT altyazı",
+  "n": "dosya uzantısı · belge"
+ },
+ {
+  "k": "eml",
+  "a": "E-posta iletisi",
+  "n": "dosya uzantısı · belge"
+ },
+ {
+  "k": "msg",
+  "a": "Outlook iletisi",
+  "n": "dosya uzantısı · belge"
+ },
+ {
+  "k": "oxps",
+  "a": "Open XPS belgesi",
+  "n": "dosya uzantısı · belge"
+ },
+ {
+  "k": "jpg",
+  "a": "JPEG görüntüsü",
+  "n": "dosya uzantısı · görsel"
+ },
+ {
+  "k": "jpeg",
+  "a": "JPEG görüntüsü",
+  "n": "dosya uzantısı · görsel"
+ },
+ {
+  "k": "png",
+  "a": "PNG görüntüsü",
+  "n": "dosya uzantısı · görsel"
+ },
+ {
+  "k": "gif",
+  "a": "GIF görüntüsü/animasyonu",
+  "n": "dosya uzantısı · görsel"
+ },
+ {
+  "k": "bmp",
+  "a": "Bitmap görüntüsü",
+  "n": "dosya uzantısı · görsel"
+ },
+ {
+  "k": "tif",
+  "a": "TIFF görüntüsü",
+  "n": "dosya uzantısı · görsel"
+ },
+ {
+  "k": "tiff",
+  "a": "TIFF görüntüsü",
+  "n": "dosya uzantısı · görsel"
+ },
+ {
+  "k": "webp",
+  "a": "WebP görüntüsü",
+  "n": "dosya uzantısı · görsel"
+ },
+ {
+  "k": "avif",
+  "a": "AVIF görüntüsü",
+  "n": "dosya uzantısı · görsel"
+ },
+ {
+  "k": "heic",
+  "a": "HEIC (HEIF) fotoğrafı",
+  "n": "dosya uzantısı · görsel"
+ },
+ {
+  "k": "svg",
+  "a": "Ölçeklenebilir vektör grafiği",
+  "n": "dosya uzantısı · görsel"
+ },
+ {
+  "k": "ico",
+  "a": "Simge dosyası",
+  "n": "dosya uzantısı · görsel"
+ },
+ {
+  "k": "icns",
+  "a": "macOS simge dosyası",
+  "n": "dosya uzantısı · görsel"
+ },
+ {
+  "k": "psd",
+  "a": "Photoshop belgesi",
+  "n": "dosya uzantısı · görsel"
+ },
+ {
+  "k": "ai",
+  "a": "Adobe Illustrator çizimi",
+  "n": "dosya uzantısı · görsel"
+ },
+ {
+  "k": "eps",
+  "a": "Encapsulated PostScript",
+  "n": "dosya uzantısı · görsel"
+ },
+ {
+  "k": "raw",
+  "a": "Ham kamera görüntüsü",
+  "n": "dosya uzantısı · görsel"
+ },
+ {
+  "k": "cr2",
+  "a": "Canon ham görüntüsü",
+  "n": "dosya uzantısı · görsel"
+ },
+ {
+  "k": "nef",
+  "a": "Nikon ham görüntüsü",
+  "n": "dosya uzantısı · görsel"
+ },
+ {
+  "k": "dng",
+  "a": "Dijital negatif (DNG)",
+  "n": "dosya uzantısı · görsel"
+ },
+ {
+  "k": "xcf",
+  "a": "GIMP görüntüsü",
+  "n": "dosya uzantısı · görsel"
+ },
+ {
+  "k": "sketch",
+  "a": "Sketch tasarım dosyası",
+  "n": "dosya uzantısı · görsel"
+ },
+ {
+  "k": "fig",
+  "a": "Figma dosyası",
+  "n": "dosya uzantısı · görsel"
+ },
+ {
+  "k": "exr",
+  "a": "OpenEXR HDR görüntüsü",
+  "n": "dosya uzantısı · görsel"
+ },
+ {
+  "k": "dds",
+  "a": "DirectDraw yüzey dokusu",
+  "n": "dosya uzantısı · görsel"
+ },
+ {
+  "k": "mp3",
+  "a": "MP3 ses dosyası",
+  "n": "dosya uzantısı · ses"
+ },
+ {
+  "k": "wav",
+  "a": "WAV ses dosyası",
+  "n": "dosya uzantısı · ses"
+ },
+ {
+  "k": "flac",
+  "a": "FLAC kayıpsız ses",
+  "n": "dosya uzantısı · ses"
+ },
+ {
+  "k": "aac",
+  "a": "AAC ses dosyası",
+  "n": "dosya uzantısı · ses"
+ },
+ {
+  "k": "m4a",
+  "a": "MPEG-4 ses dosyası",
+  "n": "dosya uzantısı · ses"
+ },
+ {
+  "k": "ogg",
+  "a": "Ogg Vorbis ses",
+  "n": "dosya uzantısı · ses"
+ },
+ {
+  "k": "opus",
+  "a": "Opus ses dosyası",
+  "n": "dosya uzantısı · ses"
+ },
+ {
+  "k": "wma",
+  "a": "Windows Media ses",
+  "n": "dosya uzantısı · ses"
+ },
+ {
+  "k": "aiff",
+  "a": "AIFF ses dosyası",
+  "n": "dosya uzantısı · ses"
+ },
+ {
+  "k": "mid",
+  "a": "MIDI dosyası",
+  "n": "dosya uzantısı · ses"
+ },
+ {
+  "k": "midi",
+  "a": "MIDI dosyası",
+  "n": "dosya uzantısı · ses"
+ },
+ {
+  "k": "amr",
+  "a": "AMR ses kaydı",
+  "n": "dosya uzantısı · ses"
+ },
+ {
+  "k": "mp4",
+  "a": "MPEG-4 videosu",
+  "n": "dosya uzantısı · video"
+ },
+ {
+  "k": "mkv",
+  "a": "Matroska videosu",
+  "n": "dosya uzantısı · video"
+ },
+ {
+  "k": "mov",
+  "a": "QuickTime videosu",
+  "n": "dosya uzantısı · video"
+ },
+ {
+  "k": "avi",
+  "a": "AVI videosu",
+  "n": "dosya uzantısı · video"
+ },
+ {
+  "k": "wmv",
+  "a": "Windows Media videosu",
+  "n": "dosya uzantısı · video"
+ },
+ {
+  "k": "flv",
+  "a": "Flash videosu",
+  "n": "dosya uzantısı · video"
+ },
+ {
+  "k": "webm",
+  "a": "WebM videosu",
+  "n": "dosya uzantısı · video"
+ },
+ {
+  "k": "m4v",
+  "a": "iTunes videosu",
+  "n": "dosya uzantısı · video"
+ },
+ {
+  "k": "mpg",
+  "a": "MPEG videosu",
+  "n": "dosya uzantısı · video"
+ },
+ {
+  "k": "3gp",
+  "a": "3GPP mobil videosu",
+  "n": "dosya uzantısı · video"
+ },
+ {
+  "k": "zip",
+  "a": "ZIP arşivi",
+  "n": "dosya uzantısı · arşiv"
+ },
+ {
+  "k": "rar",
+  "a": "RAR arşivi",
+  "n": "dosya uzantısı · arşiv"
+ },
+ {
+  "k": "7z",
+  "a": "7-Zip arşivi",
+  "n": "dosya uzantısı · arşiv"
+ },
+ {
+  "k": "tar",
+  "a": "Tar arşivi",
+  "n": "dosya uzantısı · arşiv"
+ },
+ {
+  "k": "gz",
+  "a": "Gzip sıkıştırılmış dosya",
+  "n": "dosya uzantısı · arşiv"
+ },
+ {
+  "k": "tgz",
+  "a": "Gzip'li tar arşivi",
+  "n": "dosya uzantısı · arşiv"
+ },
+ {
+  "k": "bz2",
+  "a": "Bzip2 sıkıştırılmış dosya",
+  "n": "dosya uzantısı · arşiv"
+ },
+ {
+  "k": "xz",
+  "a": "XZ sıkıştırılmış dosya",
+  "n": "dosya uzantısı · arşiv"
+ },
+ {
+  "k": "zst",
+  "a": "Zstandard sıkıştırılmış dosya",
+  "n": "dosya uzantısı · arşiv"
+ },
+ {
+  "k": "cab",
+  "a": "Windows kabin arşivi",
+  "n": "dosya uzantısı · arşiv"
+ },
+ {
+  "k": "iso",
+  "a": "Disk görüntüsü (ISO)",
+  "n": "dosya uzantısı · arşiv"
+ },
+ {
+  "k": "dmg",
+  "a": "macOS disk görüntüsü",
+  "n": "dosya uzantısı · arşiv"
+ },
+ {
+  "k": "img",
+  "a": "Disk görüntüsü",
+  "n": "dosya uzantısı · arşiv"
+ },
+ {
+  "k": "exe",
+  "a": "Windows çalıştırılabilir dosyası",
+  "n": "dosya uzantısı · çalıştırılabilir"
+ },
+ {
+  "k": "msi",
+  "a": "Windows yükleyici paketi",
+  "n": "dosya uzantısı · çalıştırılabilir"
+ },
+ {
+  "k": "dll",
+  "a": "Windows dinamik kitaplığı",
+  "n": "dosya uzantısı · çalıştırılabilir"
+ },
+ {
+  "k": "so",
+  "a": "Linux paylaşılan kitaplığı",
+  "n": "dosya uzantısı · çalıştırılabilir"
+ },
+ {
+  "k": "dylib",
+  "a": "macOS dinamik kitaplığı",
+  "n": "dosya uzantısı · çalıştırılabilir"
+ },
+ {
+  "k": "app",
+  "a": "macOS uygulama paketi",
+  "n": "dosya uzantısı · çalıştırılabilir"
+ },
+ {
+  "k": "pkg",
+  "a": "macOS yükleyici paketi",
+  "n": "dosya uzantısı · çalıştırılabilir"
+ },
+ {
+  "k": "deb",
+  "a": "Debian paketi",
+  "n": "dosya uzantısı · çalıştırılabilir"
+ },
+ {
+  "k": "rpm",
+  "a": "Red Hat paketi",
+  "n": "dosya uzantısı · çalıştırılabilir"
+ },
+ {
+  "k": "apk",
+  "a": "Android uygulama paketi",
+  "n": "dosya uzantısı · çalıştırılabilir"
+ },
+ {
+  "k": "aab",
+  "a": "Android uygulama demeti",
+  "n": "dosya uzantısı · çalıştırılabilir"
+ },
+ {
+  "k": "ipa",
+  "a": "iOS uygulama arşivi",
+  "n": "dosya uzantısı · çalıştırılabilir"
+ },
+ {
+  "k": "appimage",
+  "a": "Linux AppImage uygulaması",
+  "n": "dosya uzantısı · çalıştırılabilir"
+ },
+ {
+  "k": "bin",
+  "a": "İkili dosya",
+  "n": "dosya uzantısı · çalıştırılabilir"
+ },
+ {
+  "k": "elf",
+  "a": "ELF çalıştırılabilir",
+  "n": "dosya uzantısı · çalıştırılabilir"
+ },
+ {
+  "k": "sys",
+  "a": "Windows sistem sürücüsü",
+  "n": "dosya uzantısı · çalıştırılabilir"
+ },
+ {
+  "k": "whl",
+  "a": "Python wheel paketi",
+  "n": "dosya uzantısı · çalıştırılabilir"
+ },
+ {
+  "k": "gem",
+  "a": "Ruby gem paketi",
+  "n": "dosya uzantısı · çalıştırılabilir"
+ },
+ {
+  "k": "nupkg",
+  "a": "NuGet paketi",
+  "n": "dosya uzantısı · çalıştırılabilir"
+ },
+ {
+  "k": "crx",
+  "a": "Chrome eklentisi",
+  "n": "dosya uzantısı · çalıştırılabilir"
+ },
+ {
+  "k": "ttf",
+  "a": "TrueType yazı tipi",
+  "n": "dosya uzantısı · yazı tipi"
+ },
+ {
+  "k": "otf",
+  "a": "OpenType yazı tipi",
+  "n": "dosya uzantısı · yazı tipi"
+ },
+ {
+  "k": "woff",
+  "a": "Web yazı tipi (WOFF)",
+  "n": "dosya uzantısı · yazı tipi"
+ },
+ {
+  "k": "woff2",
+  "a": "Web yazı tipi (WOFF2)",
+  "n": "dosya uzantısı · yazı tipi"
+ },
+ {
+  "k": "fon",
+  "a": "Windows bitmap yazı tipi",
+  "n": "dosya uzantısı · yazı tipi"
+ },
+ {
+  "k": "obj",
+  "a": "Wavefront 3B model",
+  "n": "dosya uzantısı · 3B / CAD"
+ },
+ {
+  "k": "stl",
+  "a": "STL 3B baskı modeli",
+  "n": "dosya uzantısı · 3B / CAD"
+ },
+ {
+  "k": "fbx",
+  "a": "Autodesk FBX 3B model",
+  "n": "dosya uzantısı · 3B / CAD"
+ },
+ {
+  "k": "gltf",
+  "a": "glTF 3B model",
+  "n": "dosya uzantısı · 3B / CAD"
+ },
+ {
+  "k": "glb",
+  "a": "İkili glTF 3B model",
+  "n": "dosya uzantısı · 3B / CAD"
+ },
+ {
+  "k": "blend",
+  "a": "Blender projesi",
+  "n": "dosya uzantısı · 3B / CAD"
+ },
+ {
+  "k": "dwg",
+  "a": "AutoCAD çizimi",
+  "n": "dosya uzantısı · 3B / CAD"
+ },
+ {
+  "k": "dxf",
+  "a": "AutoCAD değişim çizimi",
+  "n": "dosya uzantısı · 3B / CAD"
+ },
+ {
+  "k": "step",
+  "a": "STEP CAD modeli",
+  "n": "dosya uzantısı · 3B / CAD"
+ },
+ {
+  "k": "usdz",
+  "a": "Apple AR 3B model",
+  "n": "dosya uzantısı · 3B / CAD"
+ },
+ {
+  "k": "3mf",
+  "a": "3B baskı paketi",
+  "n": "dosya uzantısı · 3B / CAD"
+ },
+ {
+  "k": "pem",
+  "a": "PEM sertifika/anahtar",
+  "n": "dosya uzantısı · güvenlik"
+ },
+ {
+  "k": "crt",
+  "a": "Sertifika dosyası",
+  "n": "dosya uzantısı · güvenlik"
+ },
+ {
+  "k": "cer",
+  "a": "Sertifika dosyası",
+  "n": "dosya uzantısı · güvenlik"
+ },
+ {
+  "k": "p12",
+  "a": "PKCS#12 anahtar deposu",
+  "n": "dosya uzantısı · güvenlik"
+ },
+ {
+  "k": "pfx",
+  "a": "PKCS#12 anahtar deposu",
+  "n": "dosya uzantısı · güvenlik"
+ },
+ {
+  "k": "gpg",
+  "a": "GnuPG şifreli dosya",
+  "n": "dosya uzantısı · güvenlik"
+ },
+ {
+  "k": "asc",
+  "a": "ASCII zırhlı imza/anahtar",
+  "n": "dosya uzantısı · güvenlik"
+ },
+ {
+  "k": "pub",
+  "a": "Açık anahtar dosyası",
+  "n": "dosya uzantısı · güvenlik"
+ },
+ {
+  "k": "torrent",
+  "a": "BitTorrent tanım dosyası",
+  "n": "dosya uzantısı · diğer"
+ },
+ {
+  "k": "bak",
+  "a": "Yedek dosyası",
+  "n": "dosya uzantısı · diğer"
+ },
+ {
+  "k": "tmp",
+  "a": "Geçici dosya",
+  "n": "dosya uzantısı · diğer"
+ },
+ {
+  "k": "swp",
+  "a": "Vim takas dosyası",
+  "n": "dosya uzantısı · diğer"
+ },
+ {
+  "k": "lnk",
+  "a": "Windows kısayolu",
+  "n": "dosya uzantısı · diğer"
+ },
+ {
+  "k": "url",
+  "a": "İnternet kısayolu",
+  "n": "dosya uzantısı · diğer"
+ },
+ {
+  "k": "rom",
+  "a": "Oyun ROM görüntüsü",
+  "n": "dosya uzantısı · diğer"
+ },
+ {
+  "k": "nes",
+  "a": "NES oyun ROM'u",
+  "n": "dosya uzantısı · diğer"
+ },
+ {
+  "k": "pak",
+  "a": "Oyun veri paketi",
+  "n": "dosya uzantısı · diğer"
+ },
+ {
+  "k": "gcode",
+  "a": "3B yazıcı G-kodu",
+  "n": "dosya uzantısı · diğer"
+ },
+ {
+  "k": "kicad_pcb",
+  "a": "KiCad devre kartı",
+  "n": "dosya uzantısı · diğer"
+ },
+ {
+  "k": "gbr",
+  "a": "Gerber devre kartı dosyası",
+  "n": "dosya uzantısı · diğer"
+ },
+ {
+  "k": "hex",
+  "a": "Intel HEX ürün yazılımı",
+  "n": "dosya uzantısı · diğer"
+ },
+ {
+  "k": "ino",
+  "a": "Arduino çizimi (sketch)",
+  "n": "dosya uzantısı · diğer"
+ },
+ {
+  "k": "nc",
+  "a": "CNC / NetCDF dosyası",
+  "n": "dosya uzantısı · diğer"
+ }
+]

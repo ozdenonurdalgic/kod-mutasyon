@@ -1,0 +1,617 @@
+[
+ {
+  "k": "212",
+  "a": "İstanbul (Avrupa yakası)",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "216",
+  "a": "İstanbul (Anadolu yakası)",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "222",
+  "a": "Eskişehir",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "224",
+  "a": "Bursa",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "226",
+  "a": "Yalova",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "228",
+  "a": "Bilecik",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "232",
+  "a": "İzmir",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "236",
+  "a": "Manisa",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "242",
+  "a": "Antalya",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "246",
+  "a": "Isparta",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "248",
+  "a": "Burdur",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "252",
+  "a": "Muğla",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "256",
+  "a": "Aydın",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "258",
+  "a": "Denizli",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "262",
+  "a": "Kocaeli",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "264",
+  "a": "Sakarya",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "266",
+  "a": "Balıkesir",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "272",
+  "a": "Afyonkarahisar",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "274",
+  "a": "Kütahya",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "276",
+  "a": "Uşak",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "282",
+  "a": "Tekirdağ",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "284",
+  "a": "Edirne",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "286",
+  "a": "Çanakkale",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "288",
+  "a": "Kırklareli",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "312",
+  "a": "Ankara",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "318",
+  "a": "Kırıkkale",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "322",
+  "a": "Adana",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "324",
+  "a": "Mersin",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "326",
+  "a": "Hatay",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "328",
+  "a": "Osmaniye",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "332",
+  "a": "Konya",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "338",
+  "a": "Karaman",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "342",
+  "a": "Gaziantep",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "344",
+  "a": "Kahramanmaraş",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "346",
+  "a": "Sivas",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "348",
+  "a": "Kilis",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "352",
+  "a": "Kayseri",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "354",
+  "a": "Yozgat",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "356",
+  "a": "Tokat",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "358",
+  "a": "Amasya",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "362",
+  "a": "Samsun",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "364",
+  "a": "Çorum",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "366",
+  "a": "Kastamonu",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "368",
+  "a": "Sinop",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "370",
+  "a": "Karabük",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "372",
+  "a": "Zonguldak",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "374",
+  "a": "Bolu",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "376",
+  "a": "Çankırı",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "378",
+  "a": "Bartın",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "380",
+  "a": "Düzce",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "382",
+  "a": "Aksaray",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "384",
+  "a": "Nevşehir",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "386",
+  "a": "Kırşehir",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "388",
+  "a": "Niğde",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "412",
+  "a": "Diyarbakır",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "414",
+  "a": "Şanlıurfa",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "416",
+  "a": "Adıyaman",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "422",
+  "a": "Malatya",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "424",
+  "a": "Elazığ",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "426",
+  "a": "Bingöl",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "428",
+  "a": "Tunceli",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "432",
+  "a": "Van",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "434",
+  "a": "Bitlis",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "436",
+  "a": "Muş",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "438",
+  "a": "Hakkâri",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "442",
+  "a": "Erzurum",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "446",
+  "a": "Erzincan",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "452",
+  "a": "Ordu",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "454",
+  "a": "Giresun",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "456",
+  "a": "Gümüşhane",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "458",
+  "a": "Bayburt",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "462",
+  "a": "Trabzon",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "464",
+  "a": "Rize",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "466",
+  "a": "Artvin",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "472",
+  "a": "Ağrı",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "474",
+  "a": "Kars",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "476",
+  "a": "Iğdır",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "478",
+  "a": "Ardahan",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "482",
+  "a": "Mardin",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "484",
+  "a": "Siirt",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "486",
+  "a": "Şırnak",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "488",
+  "a": "Batman",
+  "n": "telefon alan kodu"
+ },
+ {
+  "k": "392",
+  "a": "KKTC (Kuzey Kıbrıs Türk Cumhuriyeti)",
+  "n": "telefon alan kodu (+90 392)"
+ },
+ {
+  "k": "110",
+  "a": "İtfaiye (yangın ihbar)",
+  "n": "kısa numara"
+ },
+ {
+  "k": "112",
+  "a": "Acil çağrı (sıhhi imdat, tek acil numara)",
+  "n": "kısa numara"
+ },
+ {
+  "k": "113",
+  "a": "Alo Doktorum Yanımda",
+  "n": "kısa numara"
+ },
+ {
+  "k": "114",
+  "a": "Zehir danışma (UZEM)",
+  "n": "kısa numara"
+ },
+ {
+  "k": "121",
+  "a": "Telefon arıza",
+  "n": "kısa numara"
+ },
+ {
+  "k": "122",
+  "a": "Alo AFAD",
+  "n": "kısa numara"
+ },
+ {
+  "k": "125",
+  "a": "Alo DASK",
+  "n": "kısa numara"
+ },
+ {
+  "k": "136",
+  "a": "Gümrük ihbar",
+  "n": "kısa numara"
+ },
+ {
+  "k": "144",
+  "a": "Alo Sosyal Yardım",
+  "n": "kısa numara"
+ },
+ {
+  "k": "150",
+  "a": "CİMER (Cumhurbaşkanlığı İletişim Merkezi)",
+  "n": "kısa numara"
+ },
+ {
+  "k": "151",
+  "a": "Alo Kıyı Emniyeti",
+  "n": "kısa numara"
+ },
+ {
+  "k": "152",
+  "a": "BOTAŞ ihbar",
+  "n": "kısa numara"
+ },
+ {
+  "k": "153",
+  "a": "Alo Zabıta (belediye)",
+  "n": "kısa numara"
+ },
+ {
+  "k": "154",
+  "a": "Alo Trafik",
+  "n": "kısa numara"
+ },
+ {
+  "k": "155",
+  "a": "Polis imdat",
+  "n": "kısa numara"
+ },
+ {
+  "k": "156",
+  "a": "Jandarma imdat",
+  "n": "kısa numara"
+ },
+ {
+  "k": "157",
+  "a": "İnsan ticareti mağdurlarına yardım ve ihbar",
+  "n": "kısa numara"
+ },
+ {
+  "k": "158",
+  "a": "Sahil Güvenlik",
+  "n": "kısa numara"
+ },
+ {
+  "k": "159",
+  "a": "Alo Karayolları",
+  "n": "kısa numara"
+ },
+ {
+  "k": "160",
+  "a": "e-Devlet Kapısı çağrı merkezi",
+  "n": "kısa numara"
+ },
+ {
+  "k": "168",
+  "a": "Türk Kızılay",
+  "n": "kısa numara"
+ },
+ {
+  "k": "169",
+  "a": "Alo Posta",
+  "n": "kısa numara"
+ },
+ {
+  "k": "170",
+  "a": "Alo Çalışma ve Sosyal Güvenlik",
+  "n": "kısa numara"
+ },
+ {
+  "k": "174",
+  "a": "Alo Gıda",
+  "n": "kısa numara"
+ },
+ {
+  "k": "175",
+  "a": "Alo Tüketici",
+  "n": "kısa numara"
+ },
+ {
+  "k": "177",
+  "a": "Orman yangını ihbar",
+  "n": "kısa numara"
+ },
+ {
+  "k": "178",
+  "a": "RTÜK",
+  "n": "kısa numara"
+ },
+ {
+  "k": "179",
+  "a": "Alo Valilik",
+  "n": "kısa numara"
+ },
+ {
+  "k": "180",
+  "a": "İŞKUR (iş ve işçi bulma)",
+  "n": "kısa numara"
+ },
+ {
+  "k": "181",
+  "a": "Çevre bilgi",
+  "n": "kısa numara"
+ },
+ {
+  "k": "182",
+  "a": "MHRS (Merkezi Hekim Randevu Sistemi)",
+  "n": "kısa numara"
+ },
+ {
+  "k": "183",
+  "a": "Kadın ve sosyal hizmetler (aile, kadın, çocuk)",
+  "n": "kısa numara"
+ },
+ {
+  "k": "184",
+  "a": "SABİM (sağlık danışma)",
+  "n": "kısa numara"
+ },
+ {
+  "k": "185",
+  "a": "Su arıza",
+  "n": "kısa numara"
+ },
+ {
+  "k": "186",
+  "a": "Elektrik arıza",
+  "n": "kısa numara"
+ },
+ {
+  "k": "187",
+  "a": "Doğalgaz arıza",
+  "n": "kısa numara"
+ },
+ {
+  "k": "188",
+  "a": "Cenaze hizmetleri",
+  "n": "kısa numara"
+ },
+ {
+  "k": "189",
+  "a": "Vergi danışma (GİB)",
+  "n": "kısa numara"
+ },
+ {
+  "k": "190",
+  "a": "Alo Fetva (Diyanet)",
+  "n": "kısa numara"
+ },
+ {
+  "k": "191",
+  "a": "Uyuşturucu bilgi ve danışma",
+  "n": "kısa numara"
+ }
+]

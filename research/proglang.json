@@ -1,0 +1,522 @@
+[
+ {
+  "k": "C",
+  "a": "C programlama dili",
+  "n": "Dennis Ritchie, Bell Labs · 1972"
+ },
+ {
+  "k": "C++",
+  "a": "C++ programlama dili",
+  "n": "Bjarne Stroustrup · 1985"
+ },
+ {
+  "k": "C#",
+  "a": "C# programlama dili",
+  "n": "Microsoft · 2000"
+ },
+ {
+  "k": "D",
+  "a": "D programlama dili",
+  "n": "Walter Bright · 2001"
+ },
+ {
+  "k": "F#",
+  "a": "F# programlama dili",
+  "n": "Microsoft Research · 2005"
+ },
+ {
+  "k": "Go",
+  "a": "Go programlama dili",
+  "n": "Google · 2009"
+ },
+ {
+  "k": "R",
+  "a": "R istatistik programlama dili",
+  "n": "Ihaka, Gentleman · 1993"
+ },
+ {
+  "k": "J",
+  "a": "J programlama dili",
+  "n": "Kenneth Iverson · 1990"
+ },
+ {
+  "k": "V",
+  "a": "V programlama dili",
+  "n": "Alexander Medvednikov · 2019"
+ },
+ {
+  "k": "APL",
+  "a": "APL programlama dili",
+  "n": "Kenneth Iverson · 1966"
+ },
+ {
+  "k": "JS",
+  "a": "JavaScript programlama dili",
+  "n": "Brendan Eich, Netscape · 1995"
+ },
+ {
+  "k": "TS",
+  "a": "TypeScript programlama dili",
+  "n": "Microsoft · 2012"
+ },
+ {
+  "k": "SQL",
+  "a": "SQL sorgu dili",
+  "n": "IBM (Chamberlin, Boyce) · 1974"
+ },
+ {
+  "k": "PHP",
+  "a": "PHP betik dili",
+  "n": "Rasmus Lerdorf · 1995"
+ },
+ {
+  "k": "Perl",
+  "a": "Perl betik dili",
+  "n": "Larry Wall · 1987"
+ },
+ {
+  "k": "Ruby",
+  "a": "Ruby programlama dili",
+  "n": "Yukihiro Matsumoto · 1995"
+ },
+ {
+  "k": "Rust",
+  "a": "Rust programlama dili",
+  "n": "Mozilla (Graydon Hoare) · 2010"
+ },
+ {
+  "k": "Lisp",
+  "a": "Lisp programlama dili",
+  "n": "John McCarthy, MIT · 1958"
+ },
+ {
+  "k": "COBOL",
+  "a": "COBOL iş uygulamaları dili",
+  "n": "CODASYL (Grace Hopper etkisi) · 1959"
+ },
+ {
+  "k": "Fortran",
+  "a": "Fortran bilimsel hesaplama dili",
+  "n": "John Backus, IBM · 1957"
+ },
+ {
+  "k": "ALGOL",
+  "a": "ALGOL programlama dili",
+  "n": "uluslararası komite · 1958"
+ },
+ {
+  "k": "BASIC",
+  "a": "BASIC programlama dili",
+  "n": "Kemeny, Kurtz, Dartmouth · 1964"
+ },
+ {
+  "k": "Pascal",
+  "a": "Pascal programlama dili",
+  "n": "Niklaus Wirth · 1970"
+ },
+ {
+  "k": "Ada",
+  "a": "Ada programlama dili",
+  "n": "ABD Savunma Bakanlığı · 1980"
+ },
+ {
+  "k": "Java",
+  "a": "Java programlama dili",
+  "n": "Sun Microsystems (James Gosling) · 1995"
+ },
+ {
+  "k": "Python",
+  "a": "Python programlama dili",
+  "n": "Guido van Rossum · 1991"
+ },
+ {
+  "k": "Swift",
+  "a": "Swift programlama dili",
+  "n": "Apple · 2014"
+ },
+ {
+  "k": "ObjC",
+  "a": "Objective-C programlama dili",
+  "n": "Brad Cox, Tom Love · 1984"
+ },
+ {
+  "k": "Kotlin",
+  "a": "Kotlin programlama dili",
+  "n": "JetBrains · 2011"
+ },
+ {
+  "k": "Scala",
+  "a": "Scala programlama dili",
+  "n": "Martin Odersky, EPFL · 2004"
+ },
+ {
+  "k": "Dart",
+  "a": "Dart programlama dili",
+  "n": "Google · 2011"
+ },
+ {
+  "k": "Lua",
+  "a": "Lua betik dili",
+  "n": "PUC-Rio, Brezilya · 1993"
+ },
+ {
+  "k": "Julia",
+  "a": "Julia programlama dili",
+  "n": "Bezanson, Karpinski, Shah, Edelman · 2012"
+ },
+ {
+  "k": "Haskell",
+  "a": "Haskell fonksiyonel dili",
+  "n": "komite · 1990"
+ },
+ {
+  "k": "ML",
+  "a": "ML fonksiyonel dili",
+  "n": "Robin Milner, Edinburgh · 1973"
+ },
+ {
+  "k": "OCaml",
+  "a": "OCaml programlama dili",
+  "n": "INRIA · 1996"
+ },
+ {
+  "k": "Erlang",
+  "a": "Erlang programlama dili",
+  "n": "Ericsson · 1986"
+ },
+ {
+  "k": "Elixir",
+  "a": "Elixir programlama dili",
+  "n": "José Valim · 2012"
+ },
+ {
+  "k": "Clojure",
+  "a": "Clojure (Lisp lehçesi)",
+  "n": "Rich Hickey · 2007"
+ },
+ {
+  "k": "Scheme",
+  "a": "Scheme (Lisp lehçesi)",
+  "n": "Steele, Sussman, MIT · 1975"
+ },
+ {
+  "k": "Prolog",
+  "a": "Prolog mantık programlama dili",
+  "n": "Alain Colmerauer · 1972"
+ },
+ {
+  "k": "Smalltalk",
+  "a": "Smalltalk nesne yönelimli dili",
+  "n": "Alan Kay, Xerox PARC · 1972"
+ },
+ {
+  "k": "Simula",
+  "a": "Simula (ilk nesne yönelimli dil)",
+  "n": "Dahl, Nygaard, Norveç · 1967"
+ },
+ {
+  "k": "Forth",
+  "a": "Forth yığın tabanlı dili",
+  "n": "Charles Moore · 1970"
+ },
+ {
+  "k": "Logo",
+  "a": "Logo eğitim dili",
+  "n": "Papert, Feurzeig · 1967"
+ },
+ {
+  "k": "Tcl",
+  "a": "Tcl betik dili",
+  "n": "John Ousterhout · 1988"
+ },
+ {
+  "k": "Bash",
+  "a": "Bash kabuk dili",
+  "n": "Brian Fox, GNU · 1989"
+ },
+ {
+  "k": "sh",
+  "a": "Bourne kabuğu",
+  "n": "Stephen Bourne, Bell Labs · 1979"
+ },
+ {
+  "k": "AWK",
+  "a": "AWK metin işleme dili",
+  "n": "Aho, Weinberger, Kernighan · 1977"
+ },
+ {
+  "k": "sed",
+  "a": "sed akış düzenleyici",
+  "n": "Lee McMahon, Bell Labs · 1974"
+ },
+ {
+  "k": "VB",
+  "a": "Visual Basic",
+  "n": "Microsoft · 1991"
+ },
+ {
+  "k": "VBA",
+  "a": "Visual Basic for Applications",
+  "n": "Microsoft · 1993"
+ },
+ {
+  "k": "PS",
+  "a": "PowerShell",
+  "n": "Microsoft · 2006"
+ },
+ {
+  "k": "ASM",
+  "a": "Assembly (çevirici) dili",
+  "n": "makine düzeyi · 1949"
+ },
+ {
+  "k": "Zig",
+  "a": "Zig programlama dili",
+  "n": "Andrew Kelley · 2016"
+ },
+ {
+  "k": "Nim",
+  "a": "Nim programlama dili",
+  "n": "Andreas Rumpf · 2008"
+ },
+ {
+  "k": "Crystal",
+  "a": "Crystal programlama dili",
+  "n": "Manas · 2014"
+ },
+ {
+  "k": "Elm",
+  "a": "Elm web fonksiyonel dili",
+  "n": "Evan Czaplicki · 2012"
+ },
+ {
+  "k": "MATLAB",
+  "a": "MATLAB sayısal hesaplama dili",
+  "n": "MathWorks (Cleve Moler) · 1984"
+ },
+ {
+  "k": "SAS",
+  "a": "SAS istatistik yazılımı",
+  "n": "SAS Institute · 1976"
+ },
+ {
+  "k": "Stata",
+  "a": "Stata istatistik yazılımı",
+  "n": "StataCorp · 1985"
+ },
+ {
+  "k": "SPSS",
+  "a": "SPSS istatistik yazılımı",
+  "n": "Nie, Bent, Hull (IBM) · 1968"
+ },
+ {
+  "k": "GAMS",
+  "a": "GAMS optimizasyon modelleme dili",
+  "n": "Dünya Bankası · 1976"
+ },
+ {
+  "k": "AMPL",
+  "a": "AMPL matematiksel modelleme dili",
+  "n": "Fourer, Gay, Kernighan · 1985"
+ },
+ {
+  "k": "LaTeX",
+  "a": "LaTeX dizgi sistemi",
+  "n": "Leslie Lamport · 1984"
+ },
+ {
+  "k": "TeX",
+  "a": "TeX dizgi sistemi",
+  "n": "Donald Knuth · 1978"
+ },
+ {
+  "k": "HTML",
+  "a": "HTML işaretleme dili",
+  "n": "Tim Berners-Lee, CERN · 1993"
+ },
+ {
+  "k": "CSS",
+  "a": "CSS stil dili",
+  "n": "Håkon Wium Lie, W3C · 1996"
+ },
+ {
+  "k": "XML",
+  "a": "XML işaretleme dili",
+  "n": "W3C · 1998"
+ },
+ {
+  "k": "JSON",
+  "a": "JSON veri biçimi",
+  "n": "Douglas Crockford · 2001"
+ },
+ {
+  "k": "YAML",
+  "a": "YAML veri biçimi",
+  "n": "Clark Evans ve ark. · 2001"
+ },
+ {
+  "k": "GLSL",
+  "a": "OpenGL gölgelendirici dili",
+  "n": "Khronos Group · 2004"
+ },
+ {
+  "k": "HLSL",
+  "a": "DirectX gölgelendirici dili",
+  "n": "Microsoft · 2002"
+ },
+ {
+  "k": "CUDA",
+  "a": "CUDA paralel hesaplama platformu",
+  "n": "NVIDIA · 2007"
+ },
+ {
+  "k": "VHDL",
+  "a": "VHDL donanım tanımlama dili",
+  "n": "ABD Savunma Bakanlığı · 1983"
+ },
+ {
+  "k": "Verilog",
+  "a": "Verilog donanım tanımlama dili",
+  "n": "Gateway Design Automation · 1984"
+ },
+ {
+  "k": "Solidity",
+  "a": "Solidity akıllı sözleşme dili",
+  "n": "Ethereum (Gavin Wood) · 2014"
+ },
+ {
+  "k": "WASM",
+  "a": "WebAssembly",
+  "n": "W3C · 2017"
+ },
+ {
+  "k": "PL/I",
+  "a": "PL/I programlama dili",
+  "n": "IBM · 1964"
+ },
+ {
+  "k": "B",
+  "a": "B programlama dili",
+  "n": "Ken Thompson, Bell Labs · 1969"
+ },
+ {
+  "k": "Delphi",
+  "a": "Delphi (Object Pascal)",
+  "n": "Borland · 1995"
+ },
+ {
+  "k": "Groovy",
+  "a": "Groovy JVM betik dili",
+  "n": "James Strachan · 2003"
+ },
+ {
+  "k": "Hack",
+  "a": "Hack programlama dili",
+  "n": "Facebook · 2014"
+ },
+ {
+  "k": "Mojo",
+  "a": "Mojo programlama dili",
+  "n": "Modular · 2023"
+ },
+ {
+  "k": "Gleam",
+  "a": "Gleam programlama dili",
+  "n": "Louis Pilfold · 2019"
+ },
+ {
+  "k": "Racket",
+  "a": "Racket (Lisp ailesi)",
+  "n": "PLT, Matthias Felleisen · 1995"
+ },
+ {
+  "k": "Scratch",
+  "a": "Scratch blok tabanlı dili",
+  "n": "MIT Media Lab · 2007"
+ },
+ {
+  "k": "Node",
+  "a": "Node.js JavaScript çalışma ortamı",
+  "n": "Ryan Dahl · 2009"
+ },
+ {
+  "k": "React",
+  "a": "React arayüz kitaplığı",
+  "n": "Facebook · 2013"
+ },
+ {
+  "k": "Vue",
+  "a": "Vue.js arayüz çatısı",
+  "n": "Evan You · 2014"
+ },
+ {
+  "k": "Git",
+  "a": "Git sürüm denetim sistemi",
+  "n": "Linus Torvalds · 2005"
+ },
+ {
+  "k": "Linux",
+  "a": "Linux işletim sistemi çekirdeği",
+  "n": "Linus Torvalds · 1991"
+ },
+ {
+  "k": "Unix",
+  "a": "Unix işletim sistemi",
+  "n": "Thompson, Ritchie, Bell Labs · 1969"
+ },
+ {
+  "k": ".NET",
+  "a": ".NET yazılım platformu",
+  "n": "Microsoft · 2002"
+ },
+ {
+  "k": "JVM",
+  "a": "Java Sanal Makinesi",
+  "n": "Sun Microsystems · 1994"
+ },
+ {
+  "k": "API",
+  "a": "Uygulama programlama arayüzü",
+  "n": "kavram · yazılım"
+ },
+ {
+  "k": "GPU",
+  "a": "Grafik işlem birimi",
+  "n": "NVIDIA GeForce 256 · 1999"
+ },
+ {
+  "k": "LLVM",
+  "a": "LLVM derleyici altyapısı",
+  "n": "Chris Lattner · 2003"
+ },
+ {
+  "k": "GCC",
+  "a": "GNU Derleyici Koleksiyonu",
+  "n": "Richard Stallman, GNU · 1987"
+ },
+ {
+  "k": "Docker",
+  "a": "Docker konteyner platformu",
+  "n": "Solomon Hykes · 2013"
+ },
+ {
+  "k": "K8s",
+  "a": "Kubernetes konteyner düzenleyici",
+  "n": "Google · 2014"
+ },
+ {
+  "k": "HTTP",
+  "a": "HTTP aktarım protokolü",
+  "n": "Tim Berners-Lee · 1991"
+ },
+ {
+  "k": "REST",
+  "a": "REST mimari üslubu",
+  "n": "Roy Fielding · 2000"
+ },
+ {
+  "k": "AI",
+  "a": "Yapay zekâ",
+  "n": "Dartmouth konferansı · 1956"
+ }
+]

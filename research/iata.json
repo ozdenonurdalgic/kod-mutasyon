@@ -1,0 +1,1797 @@
+[
+ {
+  "k": "IST",
+  "a": "İstanbul Havalimanı",
+  "n": "İstanbul, Türkiye"
+ },
+ {
+  "k": "SAW",
+  "a": "Sabiha Gökçen Havalimanı",
+  "n": "İstanbul, Türkiye"
+ },
+ {
+  "k": "ESB",
+  "a": "Esenboğa Havalimanı",
+  "n": "Ankara, Türkiye"
+ },
+ {
+  "k": "ADB",
+  "a": "Adnan Menderes Havalimanı",
+  "n": "İzmir, Türkiye"
+ },
+ {
+  "k": "AYT",
+  "a": "Antalya Havalimanı",
+  "n": "Antalya, Türkiye"
+ },
+ {
+  "k": "DLM",
+  "a": "Dalaman Havalimanı",
+  "n": "Muğla, Türkiye"
+ },
+ {
+  "k": "BJV",
+  "a": "Milas-Bodrum Havalimanı",
+  "n": "Muğla, Türkiye"
+ },
+ {
+  "k": "GZP",
+  "a": "Gazipaşa-Alanya Havalimanı",
+  "n": "Antalya, Türkiye"
+ },
+ {
+  "k": "TZX",
+  "a": "Trabzon Havalimanı",
+  "n": "Trabzon, Türkiye"
+ },
+ {
+  "k": "GZT",
+  "a": "Gaziantep Havalimanı",
+  "n": "Gaziantep, Türkiye"
+ },
+ {
+  "k": "ERZ",
+  "a": "Erzurum Havalimanı",
+  "n": "Erzurum, Türkiye"
+ },
+ {
+  "k": "VAN",
+  "a": "Van Ferit Melen Havalimanı",
+  "n": "Van, Türkiye"
+ },
+ {
+  "k": "COV",
+  "a": "Çukurova Uluslararası Havalimanı",
+  "n": "Mersin/Adana, Türkiye"
+ },
+ {
+  "k": "DIY",
+  "a": "Diyarbakır Havalimanı",
+  "n": "Diyarbakır, Türkiye"
+ },
+ {
+  "k": "KYA",
+  "a": "Konya Havalimanı",
+  "n": "Konya, Türkiye"
+ },
+ {
+  "k": "ASR",
+  "a": "Kayseri Erkilet Havalimanı",
+  "n": "Kayseri, Türkiye"
+ },
+ {
+  "k": "NAV",
+  "a": "Nevşehir Kapadokya Havalimanı",
+  "n": "Nevşehir, Türkiye"
+ },
+ {
+  "k": "SZF",
+  "a": "Samsun Çarşamba Havalimanı",
+  "n": "Samsun, Türkiye"
+ },
+ {
+  "k": "MLX",
+  "a": "Malatya Havalimanı",
+  "n": "Malatya, Türkiye"
+ },
+ {
+  "k": "EZS",
+  "a": "Elazığ Havalimanı",
+  "n": "Elazığ, Türkiye"
+ },
+ {
+  "k": "HTY",
+  "a": "Hatay Havalimanı",
+  "n": "Hatay, Türkiye"
+ },
+ {
+  "k": "KSY",
+  "a": "Kars Harakani Havalimanı",
+  "n": "Kars, Türkiye"
+ },
+ {
+  "k": "ERC",
+  "a": "Erzincan Yıldırım Akbulut Havalimanı",
+  "n": "Erzincan, Türkiye"
+ },
+ {
+  "k": "MQM",
+  "a": "Mardin Havalimanı",
+  "n": "Mardin, Türkiye"
+ },
+ {
+  "k": "BAL",
+  "a": "Batman Havalimanı",
+  "n": "Batman, Türkiye"
+ },
+ {
+  "k": "SXZ",
+  "a": "Siirt Havalimanı",
+  "n": "Siirt, Türkiye"
+ },
+ {
+  "k": "NKT",
+  "a": "Şırnak Şerafettin Elçi Havalimanı",
+  "n": "Şırnak, Türkiye"
+ },
+ {
+  "k": "YKO",
+  "a": "Hakkari Yüksekova Selahaddin Eyyubi Havalimanı",
+  "n": "Hakkari, Türkiye"
+ },
+ {
+  "k": "GNY",
+  "a": "Şanlıurfa GAP Havalimanı",
+  "n": "Şanlıurfa, Türkiye"
+ },
+ {
+  "k": "ADF",
+  "a": "Adıyaman Havalimanı",
+  "n": "Adıyaman, Türkiye"
+ },
+ {
+  "k": "KCM",
+  "a": "Kahramanmaraş Havalimanı",
+  "n": "Kahramanmaraş, Türkiye"
+ },
+ {
+  "k": "AJI",
+  "a": "Ağrı Ahmed-i Hani Havalimanı",
+  "n": "Ağrı, Türkiye"
+ },
+ {
+  "k": "MSR",
+  "a": "Muş Sultan Alparslan Havalimanı",
+  "n": "Muş, Türkiye"
+ },
+ {
+  "k": "IGD",
+  "a": "Iğdır Şehit Bülent Aydın Havalimanı",
+  "n": "Iğdır, Türkiye"
+ },
+ {
+  "k": "BGG",
+  "a": "Bingöl Havalimanı",
+  "n": "Bingöl, Türkiye"
+ },
+ {
+  "k": "VAS",
+  "a": "Sivas Nuri Demirağ Havalimanı",
+  "n": "Sivas, Türkiye"
+ },
+ {
+  "k": "TJK",
+  "a": "Tokat Havalimanı",
+  "n": "Tokat, Türkiye"
+ },
+ {
+  "k": "MZH",
+  "a": "Amasya Merzifon Havalimanı",
+  "n": "Amasya, Türkiye"
+ },
+ {
+  "k": "OGU",
+  "a": "Ordu-Giresun Havalimanı",
+  "n": "Ordu, Türkiye"
+ },
+ {
+  "k": "RZV",
+  "a": "Rize-Artvin Havalimanı",
+  "n": "Rize, Türkiye"
+ },
+ {
+  "k": "NOP",
+  "a": "Sinop Havalimanı",
+  "n": "Sinop, Türkiye"
+ },
+ {
+  "k": "KFS",
+  "a": "Kastamonu Havalimanı",
+  "n": "Kastamonu, Türkiye"
+ },
+ {
+  "k": "ONQ",
+  "a": "Zonguldak Çaycuma Havalimanı",
+  "n": "Zonguldak, Türkiye"
+ },
+ {
+  "k": "DNZ",
+  "a": "Denizli Çardak Havalimanı",
+  "n": "Denizli, Türkiye"
+ },
+ {
+  "k": "ISE",
+  "a": "Isparta Süleyman Demirel Havalimanı",
+  "n": "Isparta, Türkiye"
+ },
+ {
+  "k": "USQ",
+  "a": "Uşak Havalimanı",
+  "n": "Uşak, Türkiye"
+ },
+ {
+  "k": "KZR",
+  "a": "Zafer Havalimanı",
+  "n": "Kütahya, Türkiye"
+ },
+ {
+  "k": "AOE",
+  "a": "Eskişehir Hasan Polatkan Havalimanı",
+  "n": "Eskişehir, Türkiye"
+ },
+ {
+  "k": "YEI",
+  "a": "Bursa Yenişehir Havalimanı",
+  "n": "Bursa, Türkiye"
+ },
+ {
+  "k": "EDO",
+  "a": "Balıkesir Koca Seyit Havalimanı",
+  "n": "Balıkesir (Edremit), Türkiye"
+ },
+ {
+  "k": "CKZ",
+  "a": "Çanakkale Havalimanı",
+  "n": "Çanakkale, Türkiye"
+ },
+ {
+  "k": "TEQ",
+  "a": "Tekirdağ Çorlu Atatürk Havalimanı",
+  "n": "Tekirdağ, Türkiye"
+ },
+ {
+  "k": "ECN",
+  "a": "Ercan Havalimanı",
+  "n": "Lefkoşa, KKTC"
+ },
+ {
+  "k": "JED",
+  "a": "Kral Abdülaziz Uluslararası Havalimanı",
+  "n": "Cidde, Suudi Arabistan"
+ },
+ {
+  "k": "MED",
+  "a": "Prens Muhammed bin Abdülaziz Havalimanı",
+  "n": "Medine, Suudi Arabistan"
+ },
+ {
+  "k": "RUH",
+  "a": "Kral Halid Uluslararası Havalimanı",
+  "n": "Riyad, Suudi Arabistan"
+ },
+ {
+  "k": "DMM",
+  "a": "Kral Fahd Uluslararası Havalimanı",
+  "n": "Dammam, Suudi Arabistan"
+ },
+ {
+  "k": "TIF",
+  "a": "Taif Uluslararası Havalimanı",
+  "n": "Taif, Suudi Arabistan"
+ },
+ {
+  "k": "AHB",
+  "a": "Ebha Havalimanı",
+  "n": "Ebha, Suudi Arabistan"
+ },
+ {
+  "k": "TUU",
+  "a": "Tebük Havalimanı",
+  "n": "Tebük, Suudi Arabistan"
+ },
+ {
+  "k": "YNB",
+  "a": "Yanbu Havalimanı",
+  "n": "Yanbu, Suudi Arabistan"
+ },
+ {
+  "k": "ELQ",
+  "a": "Kasım Havalimanı",
+  "n": "Kasım (Bureyde), Suudi Arabistan"
+ },
+ {
+  "k": "DXB",
+  "a": "Dubai Uluslararası Havalimanı",
+  "n": "Dubai, Birleşik Arap Emirlikleri"
+ },
+ {
+  "k": "DWC",
+  "a": "Al Maktoum Uluslararası Havalimanı",
+  "n": "Dubai, Birleşik Arap Emirlikleri"
+ },
+ {
+  "k": "AUH",
+  "a": "Zayed Uluslararası Havalimanı",
+  "n": "Abu Dabi, Birleşik Arap Emirlikleri"
+ },
+ {
+  "k": "SHJ",
+  "a": "Şarika Uluslararası Havalimanı",
+  "n": "Şarika, Birleşik Arap Emirlikleri"
+ },
+ {
+  "k": "RKT",
+  "a": "Ras el-Hayme Uluslararası Havalimanı",
+  "n": "Ras el-Hayme, Birleşik Arap Emirlikleri"
+ },
+ {
+  "k": "DOH",
+  "a": "Hamad Uluslararası Havalimanı",
+  "n": "Doha, Katar"
+ },
+ {
+  "k": "KWI",
+  "a": "Kuveyt Uluslararası Havalimanı",
+  "n": "Kuveyt, Kuveyt"
+ },
+ {
+  "k": "BAH",
+  "a": "Bahreyn Uluslararası Havalimanı",
+  "n": "Manama, Bahreyn"
+ },
+ {
+  "k": "MCT",
+  "a": "Maskat Uluslararası Havalimanı",
+  "n": "Maskat, Umman"
+ },
+ {
+  "k": "SLL",
+  "a": "Salala Havalimanı",
+  "n": "Salala, Umman"
+ },
+ {
+  "k": "AMM",
+  "a": "Kraliçe Alia Uluslararası Havalimanı",
+  "n": "Amman, Ürdün"
+ },
+ {
+  "k": "AQJ",
+  "a": "Akabe Kral Hüseyin Havalimanı",
+  "n": "Akabe, Ürdün"
+ },
+ {
+  "k": "BEY",
+  "a": "Refik Hariri Uluslararası Havalimanı",
+  "n": "Beyrut, Lübnan"
+ },
+ {
+  "k": "DAM",
+  "a": "Şam Uluslararası Havalimanı",
+  "n": "Şam, Suriye"
+ },
+ {
+  "k": "ALP",
+  "a": "Halep Uluslararası Havalimanı",
+  "n": "Halep, Suriye"
+ },
+ {
+  "k": "BGW",
+  "a": "Bağdat Uluslararası Havalimanı",
+  "n": "Bağdat, Irak"
+ },
+ {
+  "k": "EBL",
+  "a": "Erbil Uluslararası Havalimanı",
+  "n": "Erbil, Irak"
+ },
+ {
+  "k": "ISU",
+  "a": "Süleymaniye Uluslararası Havalimanı",
+  "n": "Süleymaniye, Irak"
+ },
+ {
+  "k": "NJF",
+  "a": "Necef Uluslararası Havalimanı",
+  "n": "Necef, Irak"
+ },
+ {
+  "k": "BSR",
+  "a": "Basra Uluslararası Havalimanı",
+  "n": "Basra, Irak"
+ },
+ {
+  "k": "IKA",
+  "a": "İmam Humeyni Uluslararası Havalimanı",
+  "n": "Tahran, İran"
+ },
+ {
+  "k": "THR",
+  "a": "Mehrabad Havalimanı",
+  "n": "Tahran, İran"
+ },
+ {
+  "k": "MHD",
+  "a": "Meşhed Haşimi Nejad Havalimanı",
+  "n": "Meşhed, İran"
+ },
+ {
+  "k": "IFN",
+  "a": "İsfahan Şehid Beheşti Havalimanı",
+  "n": "İsfahan, İran"
+ },
+ {
+  "k": "SYZ",
+  "a": "Şiraz Şehid Destgayb Havalimanı",
+  "n": "Şiraz, İran"
+ },
+ {
+  "k": "TBZ",
+  "a": "Tebriz Havalimanı",
+  "n": "Tebriz, İran"
+ },
+ {
+  "k": "SAH",
+  "a": "Sana Uluslararası Havalimanı",
+  "n": "Sana, Yemen"
+ },
+ {
+  "k": "ADE",
+  "a": "Aden Uluslararası Havalimanı",
+  "n": "Aden, Yemen"
+ },
+ {
+  "k": "TLV",
+  "a": "Ben Gurion Havalimanı",
+  "n": "Tel Aviv, İsrail"
+ },
+ {
+  "k": "CAI",
+  "a": "Kahire Uluslararası Havalimanı",
+  "n": "Kahire, Mısır"
+ },
+ {
+  "k": "HBE",
+  "a": "Borg El Arab Havalimanı",
+  "n": "İskenderiye, Mısır"
+ },
+ {
+  "k": "HRG",
+  "a": "Hurgada Uluslararası Havalimanı",
+  "n": "Hurgada, Mısır"
+ },
+ {
+  "k": "SSH",
+  "a": "Şarm El-Şeyh Uluslararası Havalimanı",
+  "n": "Şarm El-Şeyh, Mısır"
+ },
+ {
+  "k": "LXR",
+  "a": "Luksor Uluslararası Havalimanı",
+  "n": "Luksor, Mısır"
+ },
+ {
+  "k": "CMN",
+  "a": "Muhammed V Uluslararası Havalimanı",
+  "n": "Kazablanka, Fas"
+ },
+ {
+  "k": "RAK",
+  "a": "Marakeş Menara Havalimanı",
+  "n": "Marakeş, Fas"
+ },
+ {
+  "k": "FEZ",
+  "a": "Fes-Saïss Havalimanı",
+  "n": "Fes, Fas"
+ },
+ {
+  "k": "TNG",
+  "a": "Tanca İbn Battuta Havalimanı",
+  "n": "Tanca, Fas"
+ },
+ {
+  "k": "AGA",
+  "a": "Agadir Al Massira Havalimanı",
+  "n": "Agadir, Fas"
+ },
+ {
+  "k": "RBA",
+  "a": "Rabat-Sale Havalimanı",
+  "n": "Rabat, Fas"
+ },
+ {
+  "k": "ALG",
+  "a": "Houari Boumediene Havalimanı",
+  "n": "Cezayir, Cezayir"
+ },
+ {
+  "k": "ORN",
+  "a": "Oran Ahmed Ben Bella Havalimanı",
+  "n": "Oran, Cezayir"
+ },
+ {
+  "k": "TUN",
+  "a": "Tunus-Kartaca Uluslararası Havalimanı",
+  "n": "Tunus, Tunus"
+ },
+ {
+  "k": "NBE",
+  "a": "Enfidha-Hammamet Havalimanı",
+  "n": "Enfida, Tunus"
+ },
+ {
+  "k": "MIR",
+  "a": "Monastir Habib Burgiba Havalimanı",
+  "n": "Monastir, Tunus"
+ },
+ {
+  "k": "DJE",
+  "a": "Cerbe-Zarzis Havalimanı",
+  "n": "Cerbe, Tunus"
+ },
+ {
+  "k": "MJI",
+  "a": "Mitiga Uluslararası Havalimanı",
+  "n": "Trablus, Libya"
+ },
+ {
+  "k": "JIB",
+  "a": "Cibuti-Ambouli Havalimanı",
+  "n": "Cibuti, Cibuti"
+ },
+ {
+  "k": "MGQ",
+  "a": "Aden Adde Uluslararası Havalimanı",
+  "n": "Mogadişu, Somali"
+ },
+ {
+  "k": "NKC",
+  "a": "Nouakchott-Oumtounsy Havalimanı",
+  "n": "Nuakşot, Moritanya"
+ },
+ {
+  "k": "DSS",
+  "a": "Blaise Diagne Uluslararası Havalimanı",
+  "n": "Dakar, Senegal"
+ },
+ {
+  "k": "ABV",
+  "a": "Nnamdi Azikiwe Uluslararası Havalimanı",
+  "n": "Abuja, Nijerya"
+ },
+ {
+  "k": "LOS",
+  "a": "Murtala Muhammed Uluslararası Havalimanı",
+  "n": "Lagos, Nijerya"
+ },
+ {
+  "k": "KAN",
+  "a": "Mallam Aminu Kano Uluslararası Havalimanı",
+  "n": "Kano, Nijerya"
+ },
+ {
+  "k": "ISB",
+  "a": "İslamabad Uluslararası Havalimanı",
+  "n": "İslamabad, Pakistan"
+ },
+ {
+  "k": "LHE",
+  "a": "Allama İkbal Uluslararası Havalimanı",
+  "n": "Lahor, Pakistan"
+ },
+ {
+  "k": "KHI",
+  "a": "Cinnah Uluslararası Havalimanı",
+  "n": "Karaçi, Pakistan"
+ },
+ {
+  "k": "PEW",
+  "a": "Bacha Khan Uluslararası Havalimanı",
+  "n": "Peşaver, Pakistan"
+ },
+ {
+  "k": "MUX",
+  "a": "Multan Uluslararası Havalimanı",
+  "n": "Multan, Pakistan"
+ },
+ {
+  "k": "SKT",
+  "a": "Siyalkot Uluslararası Havalimanı",
+  "n": "Siyalkot, Pakistan"
+ },
+ {
+  "k": "KBL",
+  "a": "Kabil Uluslararası Havalimanı",
+  "n": "Kabil, Afganistan"
+ },
+ {
+  "k": "DAC",
+  "a": "Hazrat Shahjalal Uluslararası Havalimanı",
+  "n": "Dakka, Bangladeş"
+ },
+ {
+  "k": "CGP",
+  "a": "Shah Amanat Uluslararası Havalimanı",
+  "n": "Chittagong, Bangladeş"
+ },
+ {
+  "k": "MLE",
+  "a": "Velana Uluslararası Havalimanı",
+  "n": "Male, Maldivler"
+ },
+ {
+  "k": "CGK",
+  "a": "Soekarno-Hatta Uluslararası Havalimanı",
+  "n": "Cakarta, Endonezya"
+ },
+ {
+  "k": "DPS",
+  "a": "Ngurah Rai Uluslararası Havalimanı",
+  "n": "Bali (Denpasar), Endonezya"
+ },
+ {
+  "k": "SUB",
+  "a": "Juanda Uluslararası Havalimanı",
+  "n": "Surabaya, Endonezya"
+ },
+ {
+  "k": "KNO",
+  "a": "Kualanamu Uluslararası Havalimanı",
+  "n": "Medan, Endonezya"
+ },
+ {
+  "k": "KUL",
+  "a": "Kuala Lumpur Uluslararası Havalimanı",
+  "n": "Kuala Lumpur, Malezya"
+ },
+ {
+  "k": "PEN",
+  "a": "Penang Uluslararası Havalimanı",
+  "n": "Penang, Malezya"
+ },
+ {
+  "k": "BKI",
+  "a": "Kota Kinabalu Uluslararası Havalimanı",
+  "n": "Kota Kinabalu, Malezya"
+ },
+ {
+  "k": "KCH",
+  "a": "Kuching Uluslararası Havalimanı",
+  "n": "Kuching, Malezya"
+ },
+ {
+  "k": "LGK",
+  "a": "Langkawi Uluslararası Havalimanı",
+  "n": "Langkawi, Malezya"
+ },
+ {
+  "k": "BWN",
+  "a": "Brunei Uluslararası Havalimanı",
+  "n": "Bandar Seri Begawan, Brunei"
+ },
+ {
+  "k": "GYD",
+  "a": "Haydar Aliyev Uluslararası Havalimanı",
+  "n": "Bakü, Azerbaycan"
+ },
+ {
+  "k": "NAJ",
+  "a": "Nahçıvan Uluslararası Havalimanı",
+  "n": "Nahçıvan, Azerbaycan"
+ },
+ {
+  "k": "TAS",
+  "a": "Taşkent İslam Kerimov Uluslararası Havalimanı",
+  "n": "Taşkent, Özbekistan"
+ },
+ {
+  "k": "SKD",
+  "a": "Semerkant Uluslararası Havalimanı",
+  "n": "Semerkant, Özbekistan"
+ },
+ {
+  "k": "BHK",
+  "a": "Buhara Uluslararası Havalimanı",
+  "n": "Buhara, Özbekistan"
+ },
+ {
+  "k": "ALA",
+  "a": "Almatı Uluslararası Havalimanı",
+  "n": "Almatı, Kazakistan"
+ },
+ {
+  "k": "NQZ",
+  "a": "Nursultan Nazarbayev Uluslararası Havalimanı",
+  "n": "Astana, Kazakistan"
+ },
+ {
+  "k": "FRU",
+  "a": "Manas Uluslararası Havalimanı",
+  "n": "Bişkek, Kırgızistan"
+ },
+ {
+  "k": "OSS",
+  "a": "Oş Uluslararası Havalimanı",
+  "n": "Oş, Kırgızistan"
+ },
+ {
+  "k": "DYU",
+  "a": "Duşanbe Uluslararası Havalimanı",
+  "n": "Duşanbe, Tacikistan"
+ },
+ {
+  "k": "ASB",
+  "a": "Aşkabat Uluslararası Havalimanı",
+  "n": "Aşkabat, Türkmenistan"
+ },
+ {
+  "k": "KZN",
+  "a": "Kazan Uluslararası Havalimanı",
+  "n": "Kazan, Rusya"
+ },
+ {
+  "k": "UFA",
+  "a": "Ufa Uluslararası Havalimanı",
+  "n": "Ufa, Rusya"
+ },
+ {
+  "k": "GRV",
+  "a": "Grozni Havalimanı",
+  "n": "Grozni, Rusya"
+ },
+ {
+  "k": "MCX",
+  "a": "Mahaçkale Uytaş Havalimanı",
+  "n": "Mahaçkale, Rusya"
+ },
+ {
+  "k": "SJJ",
+  "a": "Saraybosna Uluslararası Havalimanı",
+  "n": "Saraybosna, Bosna-Hersek"
+ },
+ {
+  "k": "PRN",
+  "a": "Priştine Adem Jashari Havalimanı",
+  "n": "Priştine, Kosova"
+ },
+ {
+  "k": "TIA",
+  "a": "Tiran Uluslararası Havalimanı",
+  "n": "Tiran, Arnavutluk"
+ },
+ {
+  "k": "SKP",
+  "a": "Üsküp Uluslararası Havalimanı",
+  "n": "Üsküp, Kuzey Makedonya"
+ },
+ {
+  "k": "TBS",
+  "a": "Tiflis Uluslararası Havalimanı",
+  "n": "Tiflis, Gürcistan"
+ },
+ {
+  "k": "BUS",
+  "a": "Batum Havalimanı",
+  "n": "Batum, Gürcistan"
+ },
+ {
+  "k": "EVN",
+  "a": "Zvartnots Uluslararası Havalimanı",
+  "n": "Erivan, Ermenistan"
+ },
+ {
+  "k": "ATL",
+  "a": "Hartsfield-Jackson Atlanta Uluslararası Havalimanı",
+  "n": "Atlanta, ABD"
+ },
+ {
+  "k": "DFW",
+  "a": "Dallas/Fort Worth Uluslararası Havalimanı",
+  "n": "Dallas, ABD"
+ },
+ {
+  "k": "DEN",
+  "a": "Denver Uluslararası Havalimanı",
+  "n": "Denver, ABD"
+ },
+ {
+  "k": "ORD",
+  "a": "O'Hare Uluslararası Havalimanı",
+  "n": "Chicago, ABD"
+ },
+ {
+  "k": "MDW",
+  "a": "Midway Uluslararası Havalimanı",
+  "n": "Chicago, ABD"
+ },
+ {
+  "k": "LAX",
+  "a": "Los Angeles Uluslararası Havalimanı",
+  "n": "Los Angeles, ABD"
+ },
+ {
+  "k": "JFK",
+  "a": "John F. Kennedy Uluslararası Havalimanı",
+  "n": "New York, ABD"
+ },
+ {
+  "k": "LGA",
+  "a": "LaGuardia Havalimanı",
+  "n": "New York, ABD"
+ },
+ {
+  "k": "EWR",
+  "a": "Newark Liberty Uluslararası Havalimanı",
+  "n": "Newark (New York), ABD"
+ },
+ {
+  "k": "LAS",
+  "a": "Harry Reid Uluslararası Havalimanı",
+  "n": "Las Vegas, ABD"
+ },
+ {
+  "k": "MCO",
+  "a": "Orlando Uluslararası Havalimanı",
+  "n": "Orlando, ABD"
+ },
+ {
+  "k": "MIA",
+  "a": "Miami Uluslararası Havalimanı",
+  "n": "Miami, ABD"
+ },
+ {
+  "k": "FLL",
+  "a": "Fort Lauderdale-Hollywood Uluslararası Havalimanı",
+  "n": "Fort Lauderdale, ABD"
+ },
+ {
+  "k": "CLT",
+  "a": "Charlotte Douglas Uluslararası Havalimanı",
+  "n": "Charlotte, ABD"
+ },
+ {
+  "k": "SEA",
+  "a": "Seattle-Tacoma Uluslararası Havalimanı",
+  "n": "Seattle, ABD"
+ },
+ {
+  "k": "PHX",
+  "a": "Phoenix Sky Harbor Uluslararası Havalimanı",
+  "n": "Phoenix, ABD"
+ },
+ {
+  "k": "SFO",
+  "a": "San Francisco Uluslararası Havalimanı",
+  "n": "San Francisco, ABD"
+ },
+ {
+  "k": "SJC",
+  "a": "San Jose Uluslararası Havalimanı",
+  "n": "San Jose, ABD"
+ },
+ {
+  "k": "OAK",
+  "a": "Oakland Uluslararası Havalimanı",
+  "n": "Oakland, ABD"
+ },
+ {
+  "k": "IAH",
+  "a": "George Bush Intercontinental Havalimanı",
+  "n": "Houston, ABD"
+ },
+ {
+  "k": "HOU",
+  "a": "William P. Hobby Havalimanı",
+  "n": "Houston, ABD"
+ },
+ {
+  "k": "BOS",
+  "a": "Logan Uluslararası Havalimanı",
+  "n": "Boston, ABD"
+ },
+ {
+  "k": "MSP",
+  "a": "Minneapolis-Saint Paul Uluslararası Havalimanı",
+  "n": "Minneapolis, ABD"
+ },
+ {
+  "k": "DTW",
+  "a": "Detroit Metropolitan Havalimanı",
+  "n": "Detroit, ABD"
+ },
+ {
+  "k": "PHL",
+  "a": "Philadelphia Uluslararası Havalimanı",
+  "n": "Philadelphia, ABD"
+ },
+ {
+  "k": "SLC",
+  "a": "Salt Lake City Uluslararası Havalimanı",
+  "n": "Salt Lake City, ABD"
+ },
+ {
+  "k": "BWI",
+  "a": "Baltimore/Washington Uluslararası Havalimanı",
+  "n": "Baltimore, ABD"
+ },
+ {
+  "k": "DCA",
+  "a": "Ronald Reagan Washington Ulusal Havalimanı",
+  "n": "Washington, ABD"
+ },
+ {
+  "k": "IAD",
+  "a": "Washington Dulles Uluslararası Havalimanı",
+  "n": "Washington, ABD"
+ },
+ {
+  "k": "SAN",
+  "a": "San Diego Uluslararası Havalimanı",
+  "n": "San Diego, ABD"
+ },
+ {
+  "k": "TPA",
+  "a": "Tampa Uluslararası Havalimanı",
+  "n": "Tampa, ABD"
+ },
+ {
+  "k": "AUS",
+  "a": "Austin-Bergstrom Uluslararası Havalimanı",
+  "n": "Austin, ABD"
+ },
+ {
+  "k": "BNA",
+  "a": "Nashville Uluslararası Havalimanı",
+  "n": "Nashville, ABD"
+ },
+ {
+  "k": "MSY",
+  "a": "Louis Armstrong New Orleans Uluslararası Havalimanı",
+  "n": "New Orleans, ABD"
+ },
+ {
+  "k": "PDX",
+  "a": "Portland Uluslararası Havalimanı",
+  "n": "Portland, ABD"
+ },
+ {
+  "k": "STL",
+  "a": "St. Louis Lambert Uluslararası Havalimanı",
+  "n": "St. Louis, ABD"
+ },
+ {
+  "k": "HNL",
+  "a": "Daniel K. Inouye Uluslararası Havalimanı",
+  "n": "Honolulu, ABD"
+ },
+ {
+  "k": "ANC",
+  "a": "Ted Stevens Anchorage Uluslararası Havalimanı",
+  "n": "Anchorage, ABD"
+ },
+ {
+  "k": "YYZ",
+  "a": "Toronto Pearson Uluslararası Havalimanı",
+  "n": "Toronto, Kanada"
+ },
+ {
+  "k": "YVR",
+  "a": "Vancouver Uluslararası Havalimanı",
+  "n": "Vancouver, Kanada"
+ },
+ {
+  "k": "YUL",
+  "a": "Montréal-Trudeau Uluslararası Havalimanı",
+  "n": "Montreal, Kanada"
+ },
+ {
+  "k": "YYC",
+  "a": "Calgary Uluslararası Havalimanı",
+  "n": "Calgary, Kanada"
+ },
+ {
+  "k": "YOW",
+  "a": "Ottawa Macdonald-Cartier Uluslararası Havalimanı",
+  "n": "Ottava, Kanada"
+ },
+ {
+  "k": "MEX",
+  "a": "Mexico City Uluslararası Havalimanı",
+  "n": "Meksiko, Meksika"
+ },
+ {
+  "k": "CUN",
+  "a": "Cancún Uluslararası Havalimanı",
+  "n": "Cancún, Meksika"
+ },
+ {
+  "k": "GDL",
+  "a": "Guadalajara Uluslararası Havalimanı",
+  "n": "Guadalajara, Meksika"
+ },
+ {
+  "k": "HAV",
+  "a": "José Martí Uluslararası Havalimanı",
+  "n": "Havana, Küba"
+ },
+ {
+  "k": "SJU",
+  "a": "Luis Muñoz Marín Uluslararası Havalimanı",
+  "n": "San Juan, Porto Riko"
+ },
+ {
+  "k": "PTY",
+  "a": "Tocumen Uluslararası Havalimanı",
+  "n": "Panama, Panama"
+ },
+ {
+  "k": "SJO",
+  "a": "Juan Santamaría Uluslararası Havalimanı",
+  "n": "San José, Kosta Rika"
+ },
+ {
+  "k": "BOG",
+  "a": "El Dorado Uluslararası Havalimanı",
+  "n": "Bogota, Kolombiya"
+ },
+ {
+  "k": "MDE",
+  "a": "José María Córdova Uluslararası Havalimanı",
+  "n": "Medellín, Kolombiya"
+ },
+ {
+  "k": "LIM",
+  "a": "Jorge Chávez Uluslararası Havalimanı",
+  "n": "Lima, Peru"
+ },
+ {
+  "k": "UIO",
+  "a": "Mariscal Sucre Uluslararası Havalimanı",
+  "n": "Quito, Ekvador"
+ },
+ {
+  "k": "SCL",
+  "a": "Arturo Merino Benítez Uluslararası Havalimanı",
+  "n": "Santiago, Şili"
+ },
+ {
+  "k": "EZE",
+  "a": "Ministro Pistarini (Ezeiza) Uluslararası Havalimanı",
+  "n": "Buenos Aires, Arjantin"
+ },
+ {
+  "k": "AEP",
+  "a": "Jorge Newbery Aeroparque",
+  "n": "Buenos Aires, Arjantin"
+ },
+ {
+  "k": "GRU",
+  "a": "São Paulo/Guarulhos Uluslararası Havalimanı",
+  "n": "São Paulo, Brezilya"
+ },
+ {
+  "k": "CGH",
+  "a": "Congonhas Havalimanı",
+  "n": "São Paulo, Brezilya"
+ },
+ {
+  "k": "GIG",
+  "a": "Galeão Uluslararası Havalimanı",
+  "n": "Rio de Janeiro, Brezilya"
+ },
+ {
+  "k": "BSB",
+  "a": "Brasília Uluslararası Havalimanı",
+  "n": "Brasília, Brezilya"
+ },
+ {
+  "k": "LHR",
+  "a": "Heathrow Havalimanı",
+  "n": "Londra, Birleşik Krallık"
+ },
+ {
+  "k": "LGW",
+  "a": "Gatwick Havalimanı",
+  "n": "Londra, Birleşik Krallık"
+ },
+ {
+  "k": "STN",
+  "a": "Stansted Havalimanı",
+  "n": "Londra, Birleşik Krallık"
+ },
+ {
+  "k": "LTN",
+  "a": "Luton Havalimanı",
+  "n": "Londra, Birleşik Krallık"
+ },
+ {
+  "k": "LCY",
+  "a": "London City Havalimanı",
+  "n": "Londra, Birleşik Krallık"
+ },
+ {
+  "k": "MAN",
+  "a": "Manchester Havalimanı",
+  "n": "Manchester, Birleşik Krallık"
+ },
+ {
+  "k": "BHX",
+  "a": "Birmingham Havalimanı",
+  "n": "Birmingham, Birleşik Krallık"
+ },
+ {
+  "k": "EDI",
+  "a": "Edinburgh Havalimanı",
+  "n": "Edinburgh, Birleşik Krallık"
+ },
+ {
+  "k": "GLA",
+  "a": "Glasgow Havalimanı",
+  "n": "Glasgow, Birleşik Krallık"
+ },
+ {
+  "k": "DUB",
+  "a": "Dublin Havalimanı",
+  "n": "Dublin, İrlanda"
+ },
+ {
+  "k": "CDG",
+  "a": "Paris-Charles de Gaulle Havalimanı",
+  "n": "Paris, Fransa"
+ },
+ {
+  "k": "ORY",
+  "a": "Paris-Orly Havalimanı",
+  "n": "Paris, Fransa"
+ },
+ {
+  "k": "NCE",
+  "a": "Nice Côte d'Azur Havalimanı",
+  "n": "Nice, Fransa"
+ },
+ {
+  "k": "LYS",
+  "a": "Lyon-Saint Exupéry Havalimanı",
+  "n": "Lyon, Fransa"
+ },
+ {
+  "k": "MRS",
+  "a": "Marsilya Provence Havalimanı",
+  "n": "Marsilya, Fransa"
+ },
+ {
+  "k": "FRA",
+  "a": "Frankfurt Havalimanı",
+  "n": "Frankfurt, Almanya"
+ },
+ {
+  "k": "MUC",
+  "a": "Münih Havalimanı",
+  "n": "Münih, Almanya"
+ },
+ {
+  "k": "BER",
+  "a": "Berlin Brandenburg Havalimanı",
+  "n": "Berlin, Almanya"
+ },
+ {
+  "k": "HAM",
+  "a": "Hamburg Havalimanı",
+  "n": "Hamburg, Almanya"
+ },
+ {
+  "k": "DUS",
+  "a": "Düsseldorf Havalimanı",
+  "n": "Düsseldorf, Almanya"
+ },
+ {
+  "k": "CGN",
+  "a": "Köln/Bonn Havalimanı",
+  "n": "Köln, Almanya"
+ },
+ {
+  "k": "STR",
+  "a": "Stuttgart Havalimanı",
+  "n": "Stuttgart, Almanya"
+ },
+ {
+  "k": "HAJ",
+  "a": "Hannover Havalimanı",
+  "n": "Hannover, Almanya"
+ },
+ {
+  "k": "NUE",
+  "a": "Nürnberg Havalimanı",
+  "n": "Nürnberg, Almanya"
+ },
+ {
+  "k": "AMS",
+  "a": "Amsterdam Schiphol Havalimanı",
+  "n": "Amsterdam, Hollanda"
+ },
+ {
+  "k": "EIN",
+  "a": "Eindhoven Havalimanı",
+  "n": "Eindhoven, Hollanda"
+ },
+ {
+  "k": "BRU",
+  "a": "Brüksel Havalimanı",
+  "n": "Brüksel, Belçika"
+ },
+ {
+  "k": "CRL",
+  "a": "Brüksel South Charleroi Havalimanı",
+  "n": "Charleroi, Belçika"
+ },
+ {
+  "k": "LUX",
+  "a": "Lüksemburg Havalimanı",
+  "n": "Lüksemburg, Lüksemburg"
+ },
+ {
+  "k": "ZRH",
+  "a": "Zürih Havalimanı",
+  "n": "Zürih, İsviçre"
+ },
+ {
+  "k": "GVA",
+  "a": "Cenevre Havalimanı",
+  "n": "Cenevre, İsviçre"
+ },
+ {
+  "k": "BSL",
+  "a": "EuroAirport Basel-Mulhouse-Freiburg",
+  "n": "Basel, İsviçre/Fransa"
+ },
+ {
+  "k": "VIE",
+  "a": "Viyana Uluslararası Havalimanı",
+  "n": "Viyana, Avusturya"
+ },
+ {
+  "k": "CPH",
+  "a": "Kopenhag Havalimanı",
+  "n": "Kopenhag, Danimarka"
+ },
+ {
+  "k": "ARN",
+  "a": "Stockholm Arlanda Havalimanı",
+  "n": "Stockholm, İsveç"
+ },
+ {
+  "k": "OSL",
+  "a": "Oslo Gardermoen Havalimanı",
+  "n": "Oslo, Norveç"
+ },
+ {
+  "k": "HEL",
+  "a": "Helsinki-Vantaa Havalimanı",
+  "n": "Helsinki, Finlandiya"
+ },
+ {
+  "k": "KEF",
+  "a": "Keflavík Uluslararası Havalimanı",
+  "n": "Reykjavik, İzlanda"
+ },
+ {
+  "k": "MAD",
+  "a": "Adolfo Suárez Madrid-Barajas Havalimanı",
+  "n": "Madrid, İspanya"
+ },
+ {
+  "k": "BCN",
+  "a": "Barselona-El Prat Havalimanı",
+  "n": "Barselona, İspanya"
+ },
+ {
+  "k": "PMI",
+  "a": "Palma de Mallorca Havalimanı",
+  "n": "Palma de Mallorca, İspanya"
+ },
+ {
+  "k": "AGP",
+  "a": "Málaga-Costa del Sol Havalimanı",
+  "n": "Malaga, İspanya"
+ },
+ {
+  "k": "LIS",
+  "a": "Lizbon Humberto Delgado Havalimanı",
+  "n": "Lizbon, Portekiz"
+ },
+ {
+  "k": "OPO",
+  "a": "Porto Francisco Sá Carneiro Havalimanı",
+  "n": "Porto, Portekiz"
+ },
+ {
+  "k": "FCO",
+  "a": "Roma Fiumicino Leonardo da Vinci Havalimanı",
+  "n": "Roma, İtalya"
+ },
+ {
+  "k": "CIA",
+  "a": "Roma Ciampino Havalimanı",
+  "n": "Roma, İtalya"
+ },
+ {
+  "k": "MXP",
+  "a": "Milano Malpensa Havalimanı",
+  "n": "Milano, İtalya"
+ },
+ {
+  "k": "LIN",
+  "a": "Milano Linate Havalimanı",
+  "n": "Milano, İtalya"
+ },
+ {
+  "k": "BGY",
+  "a": "Milano Bergamo Havalimanı",
+  "n": "Bergamo, İtalya"
+ },
+ {
+  "k": "VCE",
+  "a": "Venedik Marco Polo Havalimanı",
+  "n": "Venedik, İtalya"
+ },
+ {
+  "k": "NAP",
+  "a": "Napoli Uluslararası Havalimanı",
+  "n": "Napoli, İtalya"
+ },
+ {
+  "k": "BLQ",
+  "a": "Bologna Guglielmo Marconi Havalimanı",
+  "n": "Bologna, İtalya"
+ },
+ {
+  "k": "MLA",
+  "a": "Malta Uluslararası Havalimanı",
+  "n": "Valletta, Malta"
+ },
+ {
+  "k": "ATH",
+  "a": "Atina Uluslararası Havalimanı",
+  "n": "Atina, Yunanistan"
+ },
+ {
+  "k": "SKG",
+  "a": "Selanik Makedonya Havalimanı",
+  "n": "Selanik, Yunanistan"
+ },
+ {
+  "k": "HER",
+  "a": "Kandiye Havalimanı",
+  "n": "Girit (Kandiye), Yunanistan"
+ },
+ {
+  "k": "LCA",
+  "a": "Larnaka Uluslararası Havalimanı",
+  "n": "Larnaka, Kıbrıs"
+ },
+ {
+  "k": "PRG",
+  "a": "Václav Havel Prag Havalimanı",
+  "n": "Prag, Çekya"
+ },
+ {
+  "k": "WAW",
+  "a": "Varşova Chopin Havalimanı",
+  "n": "Varşova, Polonya"
+ },
+ {
+  "k": "KRK",
+  "a": "Krakov John Paul II Havalimanı",
+  "n": "Krakov, Polonya"
+ },
+ {
+  "k": "BUD",
+  "a": "Budapeşte Ferenc Liszt Havalimanı",
+  "n": "Budapeşte, Macaristan"
+ },
+ {
+  "k": "OTP",
+  "a": "Bükreş Henri Coandă Havalimanı",
+  "n": "Bükreş, Romanya"
+ },
+ {
+  "k": "SOF",
+  "a": "Sofya Havalimanı",
+  "n": "Sofya, Bulgaristan"
+ },
+ {
+  "k": "BEG",
+  "a": "Belgrad Nikola Tesla Havalimanı",
+  "n": "Belgrad, Sırbistan"
+ },
+ {
+  "k": "ZAG",
+  "a": "Zagreb Franjo Tuđman Havalimanı",
+  "n": "Zagreb, Hırvatistan"
+ },
+ {
+  "k": "DBV",
+  "a": "Dubrovnik Havalimanı",
+  "n": "Dubrovnik, Hırvatistan"
+ },
+ {
+  "k": "LJU",
+  "a": "Ljubljana Jože Pučnik Havalimanı",
+  "n": "Ljubljana, Slovenya"
+ },
+ {
+  "k": "KIV",
+  "a": "Kişinev Uluslararası Havalimanı",
+  "n": "Kişinev, Moldova"
+ },
+ {
+  "k": "KBP",
+  "a": "Boryspil Uluslararası Havalimanı",
+  "n": "Kiev, Ukrayna"
+ },
+ {
+  "k": "SVO",
+  "a": "Şeremetyevo Uluslararası Havalimanı",
+  "n": "Moskova, Rusya"
+ },
+ {
+  "k": "DME",
+  "a": "Domodedovo Uluslararası Havalimanı",
+  "n": "Moskova, Rusya"
+ },
+ {
+  "k": "VKO",
+  "a": "Vnukovo Uluslararası Havalimanı",
+  "n": "Moskova, Rusya"
+ },
+ {
+  "k": "LED",
+  "a": "Pulkovo Havalimanı",
+  "n": "St. Petersburg, Rusya"
+ },
+ {
+  "k": "HND",
+  "a": "Tokyo Haneda Havalimanı",
+  "n": "Tokyo, Japonya"
+ },
+ {
+  "k": "NRT",
+  "a": "Narita Uluslararası Havalimanı",
+  "n": "Tokyo, Japonya"
+ },
+ {
+  "k": "KIX",
+  "a": "Kansai Uluslararası Havalimanı",
+  "n": "Osaka, Japonya"
+ },
+ {
+  "k": "ITM",
+  "a": "Osaka Itami Havalimanı",
+  "n": "Osaka, Japonya"
+ },
+ {
+  "k": "NGO",
+  "a": "Chubu Centrair Uluslararası Havalimanı",
+  "n": "Nagoya, Japonya"
+ },
+ {
+  "k": "CTS",
+  "a": "New Chitose Havalimanı",
+  "n": "Sapporo, Japonya"
+ },
+ {
+  "k": "FUK",
+  "a": "Fukuoka Havalimanı",
+  "n": "Fukuoka, Japonya"
+ },
+ {
+  "k": "OKA",
+  "a": "Naha Havalimanı",
+  "n": "Okinawa, Japonya"
+ },
+ {
+  "k": "ICN",
+  "a": "İncheon Uluslararası Havalimanı",
+  "n": "Seul, Güney Kore"
+ },
+ {
+  "k": "GMP",
+  "a": "Gimpo Uluslararası Havalimanı",
+  "n": "Seul, Güney Kore"
+ },
+ {
+  "k": "PUS",
+  "a": "Gimhae Uluslararası Havalimanı",
+  "n": "Busan, Güney Kore"
+ },
+ {
+  "k": "CJU",
+  "a": "Jeju Uluslararası Havalimanı",
+  "n": "Jeju, Güney Kore"
+ },
+ {
+  "k": "PEK",
+  "a": "Pekin Başkent Uluslararası Havalimanı",
+  "n": "Pekin, Çin"
+ },
+ {
+  "k": "PKX",
+  "a": "Pekin Daxing Uluslararası Havalimanı",
+  "n": "Pekin, Çin"
+ },
+ {
+  "k": "PVG",
+  "a": "Şanghay Pudong Uluslararası Havalimanı",
+  "n": "Şanghay, Çin"
+ },
+ {
+  "k": "SHA",
+  "a": "Şanghay Hongqiao Uluslararası Havalimanı",
+  "n": "Şanghay, Çin"
+ },
+ {
+  "k": "CAN",
+  "a": "Guangzhou Baiyun Uluslararası Havalimanı",
+  "n": "Guangzhou, Çin"
+ },
+ {
+  "k": "SZX",
+  "a": "Shenzhen Bao'an Uluslararası Havalimanı",
+  "n": "Shenzhen, Çin"
+ },
+ {
+  "k": "CTU",
+  "a": "Chengdu Shuangliu Uluslararası Havalimanı",
+  "n": "Chengdu, Çin"
+ },
+ {
+  "k": "TFU",
+  "a": "Chengdu Tianfu Uluslararası Havalimanı",
+  "n": "Chengdu, Çin"
+ },
+ {
+  "k": "CKG",
+  "a": "Chongqing Jiangbei Uluslararası Havalimanı",
+  "n": "Chongqing, Çin"
+ },
+ {
+  "k": "KMG",
+  "a": "Kunming Changshui Uluslararası Havalimanı",
+  "n": "Kunming, Çin"
+ },
+ {
+  "k": "XIY",
+  "a": "Xi'an Xianyang Uluslararası Havalimanı",
+  "n": "Xi'an, Çin"
+ },
+ {
+  "k": "HGH",
+  "a": "Hangzhou Xiaoshan Uluslararası Havalimanı",
+  "n": "Hangzhou, Çin"
+ },
+ {
+  "k": "URC",
+  "a": "Ürümçi Diwopu Uluslararası Havalimanı",
+  "n": "Urumçi, Çin"
+ },
+ {
+  "k": "HKG",
+  "a": "Hong Kong Uluslararası Havalimanı",
+  "n": "Hong Kong, Çin"
+ },
+ {
+  "k": "MFM",
+  "a": "Makao Uluslararası Havalimanı",
+  "n": "Makao, Çin"
+ },
+ {
+  "k": "TPE",
+  "a": "Taoyuan Uluslararası Havalimanı",
+  "n": "Taipei, Tayvan"
+ },
+ {
+  "k": "UBN",
+  "a": "Cengiz Han Uluslararası Havalimanı",
+  "n": "Ulan Batur, Moğolistan"
+ },
+ {
+  "k": "SIN",
+  "a": "Singapur Changi Havalimanı",
+  "n": "Singapur, Singapur"
+ },
+ {
+  "k": "BKK",
+  "a": "Suvarnabhumi Havalimanı",
+  "n": "Bangkok, Tayland"
+ },
+ {
+  "k": "DMK",
+  "a": "Don Mueang Uluslararası Havalimanı",
+  "n": "Bangkok, Tayland"
+ },
+ {
+  "k": "HKT",
+  "a": "Phuket Uluslararası Havalimanı",
+  "n": "Phuket, Tayland"
+ },
+ {
+  "k": "CNX",
+  "a": "Chiang Mai Uluslararası Havalimanı",
+  "n": "Chiang Mai, Tayland"
+ },
+ {
+  "k": "SGN",
+  "a": "Tan Son Nhat Uluslararası Havalimanı",
+  "n": "Ho Chi Minh Kenti, Vietnam"
+ },
+ {
+  "k": "HAN",
+  "a": "Noi Bai Uluslararası Havalimanı",
+  "n": "Hanoi, Vietnam"
+ },
+ {
+  "k": "DAD",
+  "a": "Da Nang Uluslararası Havalimanı",
+  "n": "Da Nang, Vietnam"
+ },
+ {
+  "k": "MNL",
+  "a": "Ninoy Aquino Uluslararası Havalimanı",
+  "n": "Manila, Filipinler"
+ },
+ {
+  "k": "CEB",
+  "a": "Mactan-Cebu Uluslararası Havalimanı",
+  "n": "Cebu, Filipinler"
+ },
+ {
+  "k": "RGN",
+  "a": "Yangon Uluslararası Havalimanı",
+  "n": "Yangon, Myanmar"
+ },
+ {
+  "k": "DEL",
+  "a": "Indira Gandhi Uluslararası Havalimanı",
+  "n": "Yeni Delhi, Hindistan"
+ },
+ {
+  "k": "BOM",
+  "a": "Chhatrapati Shivaji Maharaj Uluslararası Havalimanı",
+  "n": "Mumbai, Hindistan"
+ },
+ {
+  "k": "BLR",
+  "a": "Kempegowda Uluslararası Havalimanı",
+  "n": "Bengaluru, Hindistan"
+ },
+ {
+  "k": "MAA",
+  "a": "Chennai Uluslararası Havalimanı",
+  "n": "Chennai, Hindistan"
+ },
+ {
+  "k": "HYD",
+  "a": "Rajiv Gandhi Uluslararası Havalimanı",
+  "n": "Haydarabad, Hindistan"
+ },
+ {
+  "k": "CCU",
+  "a": "Netaji Subhas Chandra Bose Uluslararası Havalimanı",
+  "n": "Kalküta, Hindistan"
+ },
+ {
+  "k": "COK",
+  "a": "Cochin Uluslararası Havalimanı",
+  "n": "Koçi, Hindistan"
+ },
+ {
+  "k": "CMB",
+  "a": "Bandaranaike Uluslararası Havalimanı",
+  "n": "Kolombo, Sri Lanka"
+ },
+ {
+  "k": "KTM",
+  "a": "Tribhuvan Uluslararası Havalimanı",
+  "n": "Katmandu, Nepal"
+ },
+ {
+  "k": "SYD",
+  "a": "Sidney Kingsford Smith Havalimanı",
+  "n": "Sidney, Avustralya"
+ },
+ {
+  "k": "MEL",
+  "a": "Melbourne Havalimanı",
+  "n": "Melbourne, Avustralya"
+ },
+ {
+  "k": "BNE",
+  "a": "Brisbane Havalimanı",
+  "n": "Brisbane, Avustralya"
+ },
+ {
+  "k": "PER",
+  "a": "Perth Havalimanı",
+  "n": "Perth, Avustralya"
+ },
+ {
+  "k": "ADL",
+  "a": "Adelaide Havalimanı",
+  "n": "Adelaide, Avustralya"
+ },
+ {
+  "k": "AKL",
+  "a": "Auckland Havalimanı",
+  "n": "Auckland, Yeni Zelanda"
+ },
+ {
+  "k": "CHC",
+  "a": "Christchurch Uluslararası Havalimanı",
+  "n": "Christchurch, Yeni Zelanda"
+ },
+ {
+  "k": "NAN",
+  "a": "Nadi Uluslararası Havalimanı",
+  "n": "Nadi, Fiji"
+ },
+ {
+  "k": "JNB",
+  "a": "O. R. Tambo Uluslararası Havalimanı",
+  "n": "Johannesburg, Güney Afrika"
+ },
+ {
+  "k": "CPT",
+  "a": "Cape Town Uluslararası Havalimanı",
+  "n": "Cape Town, Güney Afrika"
+ },
+ {
+  "k": "DUR",
+  "a": "King Shaka Uluslararası Havalimanı",
+  "n": "Durban, Güney Afrika"
+ },
+ {
+  "k": "NBO",
+  "a": "Jomo Kenyatta Uluslararası Havalimanı",
+  "n": "Nairobi, Kenya"
+ },
+ {
+  "k": "ADD",
+  "a": "Bole Uluslararası Havalimanı",
+  "n": "Addis Ababa, Etiyopya"
+ },
+ {
+  "k": "DAR",
+  "a": "Julius Nyerere Uluslararası Havalimanı",
+  "n": "Darüsselam, Tanzanya"
+ },
+ {
+  "k": "ZNZ",
+  "a": "Abeid Amani Karume Uluslararası Havalimanı",
+  "n": "Zanzibar, Tanzanya"
+ },
+ {
+  "k": "ACC",
+  "a": "Kotoka Uluslararası Havalimanı",
+  "n": "Akra, Gana"
+ },
+ {
+  "k": "MRU",
+  "a": "Sir Seewoosagur Ramgoolam Uluslararası Havalimanı",
+  "n": "Mauritius, Mauritius"
+ },
+ {
+  "k": "SEZ",
+  "a": "Seyşeller Uluslararası Havalimanı",
+  "n": "Mahé, Seyşeller"
+ }
+]

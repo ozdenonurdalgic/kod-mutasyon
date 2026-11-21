@@ -1,0 +1,312 @@
+[
+ {
+  "k": "100",
+  "a": "Continue — devam et",
+  "n": "HTTP · bilgi"
+ },
+ {
+  "k": "101",
+  "a": "Switching Protocols — protokol değiştiriliyor",
+  "n": "HTTP · bilgi"
+ },
+ {
+  "k": "102",
+  "a": "Processing — işleniyor",
+  "n": "HTTP · bilgi"
+ },
+ {
+  "k": "103",
+  "a": "Early Hints — erken ipuçları",
+  "n": "HTTP · bilgi"
+ },
+ {
+  "k": "200",
+  "a": "OK — tamam",
+  "n": "HTTP · başarılı"
+ },
+ {
+  "k": "201",
+  "a": "Created — oluşturuldu",
+  "n": "HTTP · başarılı"
+ },
+ {
+  "k": "202",
+  "a": "Accepted — kabul edildi",
+  "n": "HTTP · başarılı"
+ },
+ {
+  "k": "203",
+  "a": "Non-Authoritative Information — yetkisiz kaynaktan bilgi",
+  "n": "HTTP · başarılı"
+ },
+ {
+  "k": "204",
+  "a": "No Content — içerik yok",
+  "n": "HTTP · başarılı"
+ },
+ {
+  "k": "205",
+  "a": "Reset Content — içeriği sıfırla",
+  "n": "HTTP · başarılı"
+ },
+ {
+  "k": "206",
+  "a": "Partial Content — kısmi içerik",
+  "n": "HTTP · başarılı"
+ },
+ {
+  "k": "207",
+  "a": "Multi-Status — çoklu durum",
+  "n": "HTTP · başarılı"
+ },
+ {
+  "k": "208",
+  "a": "Already Reported — zaten bildirildi",
+  "n": "HTTP · başarılı"
+ },
+ {
+  "k": "226",
+  "a": "IM Used — IM uygulandı",
+  "n": "HTTP · başarılı"
+ },
+ {
+  "k": "300",
+  "a": "Multiple Choices — birden çok seçenek",
+  "n": "HTTP · yönlendirme"
+ },
+ {
+  "k": "301",
+  "a": "Moved Permanently — kalıcı olarak taşındı",
+  "n": "HTTP · yönlendirme"
+ },
+ {
+  "k": "302",
+  "a": "Found — bulundu (geçici yönlendirme)",
+  "n": "HTTP · yönlendirme"
+ },
+ {
+  "k": "303",
+  "a": "See Other — diğerine bak",
+  "n": "HTTP · yönlendirme"
+ },
+ {
+  "k": "304",
+  "a": "Not Modified — değişmedi",
+  "n": "HTTP · yönlendirme"
+ },
+ {
+  "k": "305",
+  "a": "Use Proxy — vekil sunucu kullan (kullanımdan kalktı)",
+  "n": "HTTP · yönlendirme"
+ },
+ {
+  "k": "307",
+  "a": "Temporary Redirect — geçici yönlendirme",
+  "n": "HTTP · yönlendirme"
+ },
+ {
+  "k": "308",
+  "a": "Permanent Redirect — kalıcı yönlendirme",
+  "n": "HTTP · yönlendirme"
+ },
+ {
+  "k": "400",
+  "a": "Bad Request — hatalı istek",
+  "n": "HTTP · istemci hatası"
+ },
+ {
+  "k": "401",
+  "a": "Unauthorized — kimlik doğrulanmadı",
+  "n": "HTTP · istemci hatası"
+ },
+ {
+  "k": "402",
+  "a": "Payment Required — ödeme gerekli",
+  "n": "HTTP · istemci hatası"
+ },
+ {
+  "k": "403",
+  "a": "Forbidden — yasak",
+  "n": "HTTP · istemci hatası"
+ },
+ {
+  "k": "404",
+  "a": "Not Found — bulunamadı",
+  "n": "HTTP · istemci hatası"
+ },
+ {
+  "k": "405",
+  "a": "Method Not Allowed — yönteme izin verilmiyor",
+  "n": "HTTP · istemci hatası"
+ },
+ {
+  "k": "406",
+  "a": "Not Acceptable — kabul edilemez",
+  "n": "HTTP · istemci hatası"
+ },
+ {
+  "k": "407",
+  "a": "Proxy Authentication Required — vekil sunucuda kimlik doğrulama gerekli",
+  "n": "HTTP · istemci hatası"
+ },
+ {
+  "k": "408",
+  "a": "Request Timeout — istek zaman aşımı",
+  "n": "HTTP · istemci hatası"
+ },
+ {
+  "k": "409",
+  "a": "Conflict — çakışma",
+  "n": "HTTP · istemci hatası"
+ },
+ {
+  "k": "410",
+  "a": "Gone — kalıcı olarak gitti",
+  "n": "HTTP · istemci hatası"
+ },
+ {
+  "k": "411",
+  "a": "Length Required — uzunluk gerekli",
+  "n": "HTTP · istemci hatası"
+ },
+ {
+  "k": "412",
+  "a": "Precondition Failed — ön koşul sağlanmadı",
+  "n": "HTTP · istemci hatası"
+ },
+ {
+  "k": "413",
+  "a": "Content Too Large — içerik çok büyük",
+  "n": "HTTP · istemci hatası"
+ },
+ {
+  "k": "414",
+  "a": "URI Too Long — URI çok uzun",
+  "n": "HTTP · istemci hatası"
+ },
+ {
+  "k": "415",
+  "a": "Unsupported Media Type — desteklenmeyen ortam türü",
+  "n": "HTTP · istemci hatası"
+ },
+ {
+  "k": "416",
+  "a": "Range Not Satisfiable — aralık karşılanamıyor",
+  "n": "HTTP · istemci hatası"
+ },
+ {
+  "k": "417",
+  "a": "Expectation Failed — beklenti karşılanamadı",
+  "n": "HTTP · istemci hatası"
+ },
+ {
+  "k": "418",
+  "a": "I'm a teapot — ben bir çaydanlığım (1 Nisan şakası, RFC 2324)",
+  "n": "HTTP · istemci hatası"
+ },
+ {
+  "k": "421",
+  "a": "Misdirected Request — yanlış yöne gönderilmiş istek",
+  "n": "HTTP · istemci hatası"
+ },
+ {
+  "k": "422",
+  "a": "Unprocessable Content — işlenemeyen içerik",
+  "n": "HTTP · istemci hatası"
+ },
+ {
+  "k": "423",
+  "a": "Locked — kilitli",
+  "n": "HTTP · istemci hatası"
+ },
+ {
+  "k": "424",
+  "a": "Failed Dependency — bağımlılık başarısız",
+  "n": "HTTP · istemci hatası"
+ },
+ {
+  "k": "425",
+  "a": "Too Early — çok erken",
+  "n": "HTTP · istemci hatası"
+ },
+ {
+  "k": "426",
+  "a": "Upgrade Required — yükseltme gerekli",
+  "n": "HTTP · istemci hatası"
+ },
+ {
+  "k": "428",
+  "a": "Precondition Required — ön koşul gerekli",
+  "n": "HTTP · istemci hatası"
+ },
+ {
+  "k": "429",
+  "a": "Too Many Requests — çok fazla istek",
+  "n": "HTTP · istemci hatası"
+ },
+ {
+  "k": "431",
+  "a": "Request Header Fields Too Large — istek başlık alanları çok büyük",
+  "n": "HTTP · istemci hatası"
+ },
+ {
+  "k": "451",
+  "a": "Unavailable For Legal Reasons — yasal nedenlerle erişilemiyor",
+  "n": "HTTP · istemci hatası"
+ },
+ {
+  "k": "500",
+  "a": "Internal Server Error — sunucu iç hatası",
+  "n": "HTTP · sunucu hatası"
+ },
+ {
+  "k": "501",
+  "a": "Not Implemented — uygulanmamış",
+  "n": "HTTP · sunucu hatası"
+ },
+ {
+  "k": "502",
+  "a": "Bad Gateway — hatalı ağ geçidi",
+  "n": "HTTP · sunucu hatası"
+ },
+ {
+  "k": "503",
+  "a": "Service Unavailable — hizmet kullanılamıyor",
+  "n": "HTTP · sunucu hatası"
+ },
+ {
+  "k": "504",
+  "a": "Gateway Timeout — ağ geçidi zaman aşımı",
+  "n": "HTTP · sunucu hatası"
+ },
+ {
+  "k": "505",
+  "a": "HTTP Version Not Supported — HTTP sürümü desteklenmiyor",
+  "n": "HTTP · sunucu hatası"
+ },
+ {
+  "k": "506",
+  "a": "Variant Also Negotiates — varyant da müzakere ediyor",
+  "n": "HTTP · sunucu hatası"
+ },
+ {
+  "k": "507",
+  "a": "Insufficient Storage — yetersiz depolama",
+  "n": "HTTP · sunucu hatası"
+ },
+ {
+  "k": "508",
+  "a": "Loop Detected — döngü algılandı",
+  "n": "HTTP · sunucu hatası"
+ },
+ {
+  "k": "510",
+  "a": "Not Extended — genişletilmemiş (eskimiş)",
+  "n": "HTTP · sunucu hatası"
+ },
+ {
+  "k": "511",
+  "a": "Network Authentication Required — ağ kimlik doğrulaması gerekli",
+  "n": "HTTP · sunucu hatası"
+ }
+]

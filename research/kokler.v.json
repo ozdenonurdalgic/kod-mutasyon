@@ -1,0 +1,5833 @@
+[
+{
+"k": "'lh",
+"ar": "أ ل ه",
+"a": "ilah, Allah",
+"n": 2851,
+"ornek": "ilah, Allah, ilahi, uluhiyet"
+},
+{
+"k": "kvl",
+"ar": "ق و ل",
+"a": "demek, söylemek",
+"n": 1722,
+"ornek": "kavil, kail, makale, mukavele"
+},
+{
+"k": "kvn",
+"ar": "ك و ن",
+"a": "olmak",
+"n": 1390,
+"ornek": "kâinat, mekân, tekvin"
+},
+{
+"k": "rbb",
+"ar": "ر ب ب",
+"a": "Rab; sahip olmak, yetiştirmek",
+"n": 980,
+"ornek": "rab, rabbani"
+},
+{
+"k": "'mn",
+"ar": "أ م ن",
+"a": "güvende olmak, inanmak",
+"n": 879,
+"ornek": "iman, emin, emanet, mümin"
+},
+{
+"k": "'lm",
+"ar": "ع ل م",
+"a": "bilmek",
+"n": 854,
+"ornek": "ilim, âlim, âlem, muallim"
+},
+{
+"k": "kvm",
+"ar": "ق و م",
+"a": "kalkmak, ayakta tutmak, doğru olmak",
+"n": 660,
+"ornek": "kıyam, ikame, istikamet, kavim"
+},
+{
+"k": "'ty",
+"ar": "أ ت ي",
+"a": "gelmek, getirmek; vermek",
+"n": 549,
+"ornek": "ati"
+},
+{
+"k": "kfr",
+"ar": "ك ف ر",
+"a": "örtmek, inkâr etmek, nankörlük",
+"n": 525,
+"ornek": "küfür, kâfir, kefaret, küfran"
+},
+{
+"k": "byn",
+"ar": "ب ي ن",
+"a": "açıklamak, açık olmak; ara",
+"n": 523,
+"ornek": "beyan, beyyine"
+},
+{
+"k": "şy'",
+"ar": "ش ي أ",
+"a": "dilemek, istemek",
+"n": 519,
+"ornek": "şey, inşallah, maşallah"
+},
+{
+"k": "rsl",
+"ar": "ر س ل",
+"a": "göndermek",
+"n": 513,
+"ornek": "resul, risale"
+},
+{
+"k": "'rd",
+"ar": "أ ر ض",
+"a": "yer, yeryüzü",
+"n": 461,
+"ornek": "arz"
+},
+{
+"k": "yvm",
+"ar": "ي و م",
+"a": "gün",
+"n": 405,
+"ornek": "yevmiye, eyyam, yevmi"
+},
+{
+"k": "'yy",
+"ar": "أ ي ي",
+"a": "ayet, işaret",
+"n": 382,
+"ornek": "ayet"
+},
+{
+"k": "smv",
+"ar": "س م و",
+"a": "yüksek olmak; ad vermek",
+"n": 381,
+"ornek": "sema, isim, semavi, tesmiye"
+},
+{
+"k": "kll",
+"ar": "ك ل ل",
+"a": "hepsi; yorgunluk",
+"n": 377,
+"ornek": "külli, külliyat"
+},
+{
+"k": "'zb",
+"ar": "ع ذ ب",
+"a": "azap etmek",
+"n": 373,
+"ornek": "azap, muazzep"
+},
+{
+"k": "'ml",
+"ar": "ع م ل",
+"a": "yapmak, iş işlemek",
+"n": 360,
+"ornek": "amel, amil, muamele, ameliyat"
+},
+{
+"k": "c'l",
+"ar": "ج ع ل",
+"a": "kılmak, yapmak",
+"n": 346,
+"ornek": "ca'l"
+},
+{
+"k": "rhm",
+"ar": "ر ح م",
+"a": "merhamet etmek, acımak",
+"n": 339,
+"ornek": "rahman, rahim, rahmet, merhamet"
+},
+{
+"k": "r'y",
+"ar": "ر أ ي",
+"a": "görmek",
+"n": 328,
+"ornek": "rüya, rey, riya, mürai"
+},
+{
+"k": "ktb",
+"ar": "ك ت ب",
+"a": "yazmak, farz kılmak",
+"n": 319,
+"ornek": "kitap, kâtip, mektup, mektep"
+},
+{
+"k": "hdy",
+"ar": "ه د ي",
+"a": "doğru yolu göstermek",
+"n": 316,
+"ornek": "hidayet, hüda, hediye, mühtedi"
+},
+{
+"k": "zlm",
+"ar": "ظ ل م",
+"a": "zulmetmek; karanlık",
+"n": 315,
+"ornek": "zulüm, zalim, zulmet, mazlum"
+},
+{
+"k": "nfs",
+"ar": "ن ف س",
+"a": "nefes almak; can, nefis",
+"n": 298,
+"ornek": "nefis, nefes, nefsani, teneffüs"
+},
+{
+"k": "kbl",
+"ar": "ق ب ل",
+"a": "kabul etmek, yönelmek; önce",
+"n": 294,
+"ornek": "kabul, kıble, kabile, mukabele"
+},
+{
+"k": "nzl",
+"ar": "ن ز ل",
+"a": "inmek, indirmek",
+"n": 293,
+"ornek": "nüzul, tenzil, inzal, menzil"
+},
+{
+"k": "zkr",
+"ar": "ذ ك ر",
+"a": "anmak, hatırlamak, öğüt almak",
+"n": 292,
+"ornek": "zikir, tezkire, müzakere, müzekker"
+},
+{
+"k": "hkk",
+"ar": "ح ق ق",
+"a": "hak olmak, gerçekleştirmek",
+"n": 287,
+"ornek": "hak, hakikat, tahakkuk"
+},
+{
+"k": "kzb",
+"ar": "ك ذ ب",
+"a": "yalan söylemek, yalanlamak",
+"n": 282,
+"ornek": "kezzap, tekzip"
+},
+{
+"k": "cy'",
+"ar": "ج ي أ",
+"a": "gelmek",
+"n": 278,
+"ornek": "mecî"
+},
+{
+"k": "'bd",
+"ar": "ع ب د",
+"a": "kulluk etmek, tapmak",
+"n": 275,
+"ornek": "ibadet, mabut"
+},
+{
+"k": "'hz",
+"ar": "أ خ ذ",
+"a": "almak, yakalamak",
+"n": 273,
+"ornek": "ahiz, ittihaz, mehaz"
+},
+{
+"k": "hlk",
+"ar": "خ ل ق",
+"a": "yaratmak",
+"n": 261,
+"ornek": "halk, mahluk, ahlak"
+},
+{
+"k": "vky",
+"ar": "و ق ي",
+"a": "korumak, sakınmak",
+"n": 258,
+"ornek": "takva, vikaye"
+},
+{
+"k": "'hr",
+"ar": "أ خ ر",
+"a": "sonra olmak, ertelemek",
+"n": 250,
+"ornek": "ahiret, ahir, tehir"
+},
+{
+"k": "'mr",
+"ar": "أ م ر",
+"a": "emretmek; iş",
+"n": 248,
+"ornek": "emir, umur, memur"
+},
+{
+"k": "nvs",
+"ar": "ن و س",
+"a": "insanlar",
+"n": 241,
+"ornek": "nas"
+},
+{
+"k": "b'd",
+"ar": "ب ع د",
+"a": "uzak olmak; sonra",
+"n": 235,
+"ornek": "ebat, badema"
+},
+{
+"k": "gfr",
+"ar": "غ ف ر",
+"a": "bağışlamak, örtmek",
+"n": 234,
+"ornek": "mağfiret, gafur, gaffar, istiğfar"
+},
+{
+"k": "vly",
+"ar": "و ل ي",
+"a": "yakın olmak, dost olmak; yönetmek",
+"n": 232,
+"ornek": "veli, mevla, vilayet"
+},
+{
+"k": "d'v",
+"ar": "د ع و",
+"a": "çağırmak, dua etmek",
+"n": 212,
+"ornek": "dua, davet, dava"
+},
+{
+"k": "hkm",
+"ar": "ح ك م",
+"a": "hükmetmek; hikmet",
+"n": 210,
+"ornek": "hüküm, hikmet, hakim, muhkem"
+},
+{
+"k": "mlk",
+"ar": "م ل ك",
+"a": "sahip olmak, hükmetmek",
+"n": 206,
+"ornek": "mülk, melik, malik, memleket"
+},
+{
+"k": "'nd",
+"ar": "ع ن د",
+"a": "yanında; inatçı",
+"n": 201,
+"ornek": "inat, muannit"
+},
+{
+"k": "cnn",
+"ar": "ج ن ن",
+"a": "örtmek, gizlemek",
+"n": 201,
+"ornek": "cin, cennet, cinnet, cenin"
+},
+{
+"k": "hyr",
+"ar": "خ ي ر",
+"a": "hayır; seçmek",
+"n": 196,
+"ornek": "hayır, hayrat, ihtiyar, muhtar"
+},
+{
+"k": "hsn",
+"ar": "ح س ن",
+"a": "güzel olmak, iyilik etmek",
+"n": 194,
+"ornek": "hüsün, ihsan"
+},
+{
+"k": "nvr",
+"ar": "ن و ر",
+"a": "ışık; ateş",
+"n": 194,
+"ornek": "nur, nar, tenvir"
+},
+{
+"k": "dll",
+"ar": "ض ل ل",
+"a": "sapmak, yolunu şaşırmak",
+"n": 191,
+"ornek": "dalalet"
+},
+{
+"k": "sm'",
+"ar": "س م ع",
+"a": "işitmek",
+"n": 185,
+"ornek": "sem'"
+},
+{
+"k": "bny",
+"ar": "ب ن ي",
+"a": "bina etmek; oğul",
+"n": 184,
+"ornek": "bina, bani"
+},
+{
+"k": "hyy",
+"ar": "ح ي ي",
+"a": "yaşamak, diriltmek; utanmak",
+"n": 184,
+"ornek": "hayat, hay, ihya, hayâ"
+},
+{
+"k": "hrc",
+"ar": "خ ر ج",
+"a": "çıkmak, çıkarmak",
+"n": 182,
+"ornek": "huruç, ihraç, haraç, haricî"
+},
+{
+"k": "slh",
+"ar": "ص ل ح",
+"a": "iyi, salih olmak; ıslah etmek",
+"n": 180,
+"ornek": "salah, ıslah, sulh"
+},
+{
+"k": "sbl",
+"ar": "س ب ل",
+"a": "yol",
+"n": 176,
+"ornek": "sebil, fisebilillah"
+},
+{
+"k": "tb'",
+"ar": "ت ب ع",
+"a": "uymak, peşinden gitmek",
+"n": 172,
+"ornek": "tabi, tebaa"
+},
+{
+"k": "'vl",
+"ar": "أ و ل",
+"a": "ilk; dönmek; sahip",
+"n": 170,
+"ornek": "evvel, evvela, tevil"
+},
+{
+"k": "ktl",
+"ar": "ق ت ل",
+"a": "öldürmek; savaşmak",
+"n": 170,
+"ornek": "katil, kıtal"
+},
+{
+"k": "msl",
+"ar": "م ث ل",
+"a": "benzemek, misal",
+"n": 169,
+"ornek": "misal, mesel, temsil, emsal"
+},
+{
+"k": "şrk",
+"ar": "ش ر ك",
+"a": "ortak olmak, ortak koşmak",
+"n": 168,
+"ornek": "şirk, şerik, müşrik, şirket"
+},
+{
+"k": "klb",
+"ar": "ق ل ب",
+"a": "çevirmek, dönmek; kalp",
+"n": 168,
+"ornek": "kalp, inkılap"
+},
+{
+"k": "ksr",
+"ar": "ك ث ر",
+"a": "çok olmak",
+"n": 167,
+"ornek": "kesret, ekser, ekseriyet, teksir"
+},
+{
+"k": "sv'",
+"ar": "س و أ",
+"a": "kötü olmak",
+"n": 167,
+"ornek": "seyyie, suizan, suistimal"
+},
+{
+"k": "mvt",
+"ar": "م و ت",
+"a": "ölmek",
+"n": 165,
+"ornek": "mevt, meyyit, memat, mevta"
+},
+{
+"k": "kbr",
+"ar": "ك ب ر",
+"a": "büyük olmak; büyüklenmek",
+"n": 161,
+"ornek": "kibir, kebir, tekbir"
+},
+{
+"k": "şhd",
+"ar": "ش ه د",
+"a": "şahit olmak, tanıklık etmek",
+"n": 160,
+"ornek": "şahit, şehadet, şehit, müşahede"
+},
+{
+"k": "nb'",
+"ar": "ن ب أ",
+"a": "haber vermek",
+"n": 160,
+"ornek": "nebi, nübüvvet, enbiya, Nebe"
+},
+{
+"k": "b'd",
+"ar": "ب ع ض",
+"a": "bir kısım",
+"n": 158,
+"ornek": "bazı, bazen"
+},
+{
+"k": "nsr",
+"ar": "ن ص ر",
+"a": "yardım etmek",
+"n": 158,
+"ornek": "ensar, Nasrani"
+},
+{
+"k": "sdk",
+"ar": "ص د ق",
+"a": "doğru söylemek, tasdik etmek; sadaka",
+"n": 155,
+"ornek": "sıdk, sadık, sadaka, tasdik"
+},
+{
+"k": "gyr",
+"ar": "غ ي ر",
+"a": "başka; değiştirmek",
+"n": 154,
+"ornek": "gayrı, gayret, tağyir, mugayir"
+},
+{
+"k": "v'd",
+"ar": "و ع د",
+"a": "vaat etmek, söz vermek",
+"n": 151,
+"ornek": "vaat, mevut"
+},
+{
+"k": "bsr",
+"ar": "ب ص ر",
+"a": "görmek, basiret",
+"n": 148,
+"ornek": "basar, basiret"
+},
+{
+"k": "rvd",
+"ar": "ر و د",
+"a": "istemek, dilemek",
+"n": 148,
+"ornek": "irade, mürit, murat, iradi"
+},
+{
+"k": "lky",
+"ar": "ل ق ي",
+"a": "karşılaşmak; atmak, ilka etmek",
+"n": 146,
+"ornek": "lika, telakki, mülakat"
+},
+{
+"k": "dvn",
+"ar": "د و ن",
+"a": "başka, altında",
+"n": 144,
+"ornek": "dun"
+},
+{
+"k": "n'm",
+"ar": "ن ع م",
+"a": "nimet vermek, iyi olmak",
+"n": 140,
+"ornek": "nimet, enam"
+},
+{
+"k": "slm",
+"ar": "س ل م",
+"a": "esenlik; teslim olmak",
+"n": 140,
+"ornek": "selam, İslam, Müslim, teslim"
+},
+{
+"k": "dnv",
+"ar": "د ن و",
+"a": "yaklaşmak; alçak/yakın",
+"n": 133,
+"ornek": "dünya, edna, tedenni"
+},
+{
+"k": "kdr",
+"ar": "ق د ر",
+"a": "güç yetmek, ölçü koymak",
+"n": 132,
+"ornek": "kader, kudret, kadir, takdir"
+},
+{
+"k": "nzr",
+"ar": "ن ذ ر",
+"a": "adamak; uyarmak",
+"n": 130,
+"ornek": "nezir"
+},
+{
+"k": "cm'",
+"ar": "ج م ع",
+"a": "toplamak",
+"n": 129,
+"ornek": "cem, cuma, cemaat, cami"
+},
+{
+"k": "nzr",
+"ar": "ن ظ ر",
+"a": "bakmak, beklemek",
+"n": 129,
+"ornek": "nazar, nazır, intizar, manzara"
+},
+{
+"k": "s'l",
+"ar": "س أ ل",
+"a": "sormak, istemek",
+"n": 129,
+"ornek": "sual, mesul, mesele"
+},
+{
+"k": "tv'",
+"ar": "ط و ع",
+"a": "itaat etmek, güç yetirmek",
+"n": 129,
+"ornek": "taat, itaat"
+},
+{
+"k": "'zm",
+"ar": "ع ظ م",
+"a": "büyük olmak, yüceltmek",
+"n": 128,
+"ornek": "azim, azamet, tazim, muazzam"
+},
+{
+"k": "'hl",
+"ar": "أ ه ل",
+"a": "aile, ehil",
+"n": 127,
+"ornek": "ehil, ehlikitap, ehliyet, ahali"
+},
+{
+"k": "hlf",
+"ar": "خ ل ف",
+"a": "ardından gelmek; ayrılmak",
+"n": 127,
+"ornek": "halife, hilafet, ihtilaf, muhalif"
+},
+{
+"k": "dhl",
+"ar": "د خ ل",
+"a": "girmek",
+"n": 126,
+"ornek": "dahil, dâhilî, duhul, müdahale"
+},
+{
+"k": "hvf",
+"ar": "خ و ف",
+"a": "korkmak",
+"n": 124,
+"ornek": "havf"
+},
+{
+"k": "bşr",
+"ar": "ب ش ر",
+"a": "müjdelemek; insan, deri",
+"n": 123,
+"ornek": "beşer, beşaret, Büşra, mübeşşir"
+},
+{
+"k": "rzk",
+"ar": "ر ز ق",
+"a": "rızık vermek",
+"n": 123,
+"ornek": "rızık, erzak"
+},
+{
+"k": "ydy",
+"ar": "ي د ي",
+"a": "el",
+"n": 120,
+"ornek": "yed"
+},
+{
+"k": "'mm",
+"ar": "أ م م",
+"a": "ana; ümmet, önder",
+"n": 119,
+"ornek": "ümmet, ümmi, imam"
+},
+{
+"k": "'zz",
+"ar": "ع ز ز",
+"a": "güçlü olmak, aziz kılmak",
+"n": 119,
+"ornek": "izzet, aziz, izaz, muazzez"
+},
+{
+"k": "czy",
+"ar": "ج ز ي",
+"a": "karşılık vermek, cezalandırmak",
+"n": 118,
+"ornek": "ceza, cezai, cizye, mücazat"
+},
+{
+"k": "'bv",
+"ar": "أ ب و",
+"a": "baba, ata",
+"n": 117,
+"ornek": "ebeveyn"
+},
+{
+"k": "nhr",
+"ar": "ن ه ر",
+"a": "gündüz; ırmak; azarlamak",
+"n": 113,
+"ornek": "nehir"
+},
+{
+"k": "nfk",
+"ar": "ن ف ق",
+"a": "infak etmek; münafıklık",
+"n": 111,
+"ornek": "infak, nafaka, nifak, münafık"
+},
+{
+"k": "'kl",
+"ar": "أ ك ل",
+"a": "yemek",
+"n": 109,
+"ornek": "ekl"
+},
+{
+"k": "hsb",
+"ar": "ح س ب",
+"a": "hesap etmek; sanmak",
+"n": 109,
+"ornek": "hesap, muhasebe, hasbi, hasbelkader"
+},
+{
+"k": "'cr",
+"ar": "أ ج ر",
+"a": "ücret, karşılık, mükâfat",
+"n": 108,
+"ornek": "ecir, ücret, icar, müstecir"
+},
+{
+"k": "f'l",
+"ar": "ف ع ل",
+"a": "yapmak",
+"n": 108,
+"ornek": "fiil, fail, faal, meful"
+},
+{
+"k": "vcd",
+"ar": "و ج د",
+"a": "bulmak",
+"n": 107,
+"ornek": "vücut, vicdan, mevcut, icat"
+},
+{
+"k": "'dv",
+"ar": "ع د و",
+"a": "düşmanlık etmek, haddi aşmak; koşmak",
+"n": 106,
+"ornek": "adavet"
+},
+{
+"k": "fdl",
+"ar": "ف ض ل",
+"a": "üstün kılmak, lütfetmek",
+"n": 104,
+"ornek": "fazilet, fazla"
+},
+{
+"k": "rc'",
+"ar": "ر ج ع",
+"a": "dönmek",
+"n": 104,
+"ornek": "rücu, merci, ricat, müracaat"
+},
+{
+"k": "sbr",
+"ar": "ص ب ر",
+"a": "sabretmek",
+"n": 103,
+"ornek": "sabır, sabur"
+},
+{
+"k": "şdd",
+"ar": "ش د د",
+"a": "sağlamlaşmak, şiddetli olmak",
+"n": 102,
+"ornek": "şiddet, şedit, teşdit"
+},
+{
+"k": "'zn",
+"ar": "أ ذ ن",
+"a": "izin vermek, duyurmak; kulak",
+"n": 102,
+"ornek": "izin, ezan, müezzin, istizan"
+},
+{
+"k": "vld",
+"ar": "و ل د",
+"a": "doğurmak",
+"n": 102,
+"ornek": "velet, evlat, valide, mevlit"
+},
+{
+"k": "dyn",
+"ar": "د ي ن",
+"a": "din; borç; ceza",
+"n": 101,
+"ornek": "din, diyanet, medyun"
+},
+{
+"k": "slv",
+"ar": "ص ل و",
+"a": "namaz kılmak, dua etmek",
+"n": 99,
+"ornek": "salat, salavat, musalla, musalli"
+},
+{
+"k": "'ns",
+"ar": "أ ن س",
+"a": "insan; ünsiyet, sezmek",
+"n": 97,
+"ornek": "insan, ünsiyet, istinas"
+},
+{
+"k": "shb",
+"ar": "ص ح ب",
+"a": "arkadaşlık etmek",
+"n": 97,
+"ornek": "sahip, sahabe, ashap, sohbet"
+},
+{
+"k": "'hv",
+"ar": "أ خ و",
+"a": "kardeş",
+"n": 96,
+"ornek": "ahi, ihvan, uhuvvet"
+},
+{
+"k": "bgy",
+"ar": "ب غ ي",
+"a": "istemek; azmak, zulmetmek",
+"n": 96,
+"ornek": "bağy"
+},
+{
+"k": "krb",
+"ar": "ق ر ب",
+"a": "yaklaşmak",
+"n": 96,
+"ornek": "kurban, akraba, takarrüp"
+},
+{
+"k": "hbb",
+"ar": "ح ب ب",
+"a": "sevmek",
+"n": 95,
+"ornek": "muhabbet, habip, ahbap, mahbup"
+},
+{
+"k": "lyl",
+"ar": "ل ي ل",
+"a": "gece",
+"n": 92,
+"ornek": "leyli, Leyle-i Kadir"
+},
+{
+"k": "sbh",
+"ar": "س ب ح",
+"a": "tespih etmek; yüzmek",
+"n": 92,
+"ornek": "tespih"
+},
+{
+"k": "scd",
+"ar": "س ج د",
+"a": "secde etmek",
+"n": 92,
+"ornek": "secde, mescit, sücut, seccade"
+},
+{
+"k": "lys",
+"ar": "ل ي س",
+"a": "değil (olmamak)",
+"n": 89,
+"ornek": "leyse"
+},
+{
+"k": "ştn",
+"ar": "ش ط ن",
+"a": "şeytan",
+"n": 88,
+"ornek": "şeytan, şeytani, şeytanet"
+},
+{
+"k": "kr'",
+"ar": "ق ر أ",
+"a": "okumak",
+"n": 88,
+"ornek": "Kur'an, kıraat, kari"
+},
+{
+"k": "tvb",
+"ar": "ت و ب",
+"a": "tövbe etmek, dönmek",
+"n": 87,
+"ornek": "tövbe"
+},
+{
+"k": "hld",
+"ar": "خ ل د",
+"a": "ebedî kalmak",
+"n": 87,
+"ornek": "Halit"
+},
+{
+"k": "mvl",
+"ar": "م و ل",
+"a": "mal",
+"n": 86,
+"ornek": "mal, emval, mali, maliye"
+},
+{
+"k": "'hd",
+"ar": "أ ح د",
+"a": "bir, tek",
+"n": 85,
+"ornek": "ehad"
+},
+{
+"k": "ncv",
+"ar": "ن ج و",
+"a": "kurtulmak; fısıldaşmak",
+"n": 84,
+"ornek": "necat, münacat"
+},
+{
+"k": "hrm",
+"ar": "ح ر م",
+"a": "haram kılmak, yasaklamak",
+"n": 83,
+"ornek": "haram, hürmet, mahrem, muharrem"
+},
+{
+"k": "kyf",
+"ar": "ك ي ف",
+"a": "nasıl",
+"n": 83,
+"ornek": "keyfiyet, keyif, keyfî"
+},
+{
+"k": "svy",
+"ar": "س و ي",
+"a": "eşit olmak, düzenlemek",
+"n": 83,
+"ornek": "müsavi, tesviye, istiva, seviye"
+},
+{
+"k": "zvc",
+"ar": "ز و ج",
+"a": "eşlemek, evlendirmek",
+"n": 81,
+"ornek": "zevç, zevce, izdivaç"
+},
+{
+"k": "'kb",
+"ar": "ع ق ب",
+"a": "ardından gelmek, sonuç; cezalandırmak",
+"n": 80,
+"ornek": "akıbet, takip"
+},
+{
+"k": "'rd",
+"ar": "ع ر ض",
+"a": "sunmak, arz etmek; yüz çevirmek",
+"n": 79,
+"ornek": "arz, arıza, arızi, itiraz"
+},
+{
+"k": "vhy",
+"ar": "و ح ي",
+"a": "vahyetmek, ilham etmek",
+"n": 78,
+"ornek": "vahiy"
+},
+{
+"k": "vch",
+"ar": "و ج ه",
+"a": "yönelmek; yüz",
+"n": 78,
+"ornek": "vecih, cihet, teveccüh, tevcih"
+},
+{
+"k": "blg",
+"ar": "ب ل غ",
+"a": "ulaşmak, ulaştırmak",
+"n": 77,
+"ornek": "tebliğ, baliğ, belagat, mübalağa"
+},
+{
+"k": "svb",
+"ar": "ص و ب",
+"a": "isabet etmek, başına gelmek",
+"n": 77,
+"ornek": "isabet, musibet"
+},
+{
+"k": "kll",
+"ar": "ق ل ل",
+"a": "az olmak",
+"n": 76,
+"ornek": "istiklal"
+},
+{
+"k": "şkr",
+"ar": "ش ك ر",
+"a": "şükretmek",
+"n": 75,
+"ornek": "şükür, teşekkür"
+},
+{
+"k": "'lm",
+"ar": "أ ل م",
+"a": "acı çekmek, elem",
+"n": 75,
+"ornek": "elem, elim"
+},
+{
+"k": "klm",
+"ar": "ك ل م",
+"a": "konuşmak; söz",
+"n": 75,
+"ornek": "kelam, kelime, mükâleme"
+},
+{
+"k": "drr",
+"ar": "ض ر ر",
+"a": "zarar vermek; zorlamak",
+"n": 74,
+"ornek": "zarar, zaruret, muzır"
+},
+{
+"k": "b's",
+"ar": "ب أ س",
+"a": "şiddet, sıkıntı, kötü olmak",
+"n": 73,
+"ornek": "beis"
+},
+{
+"k": "byt",
+"ar": "ب ي ت",
+"a": "ev; geceyi geçirmek",
+"n": 73,
+"ornek": "beyit"
+},
+{
+"k": "gny",
+"ar": "غ ن ي",
+"a": "zengin olmak, müstağni olmak",
+"n": 73,
+"ornek": "gani, istiğna, müstağni"
+},
+{
+"k": "rdv",
+"ar": "ر ض و",
+"a": "razı olmak",
+"n": 73,
+"ornek": "rıza, razı"
+},
+{
+"k": "rcl",
+"ar": "ر ج ل",
+"a": "adam, erkek; ayak",
+"n": 73,
+"ornek": "rical"
+},
+{
+"k": "frk",
+"ar": "ف ر ق",
+"a": "ayırmak, ayırt etmek",
+"n": 72,
+"ornek": "fark, fırka, Furkan, firak"
+},
+{
+"k": "ymn",
+"ar": "ي م ن",
+"a": "sağ; yemin; bereket",
+"n": 71,
+"ornek": "yemin, meymenet, Yemen"
+},
+{
+"k": "'lv",
+"ar": "ع ل و",
+"a": "yüce olmak",
+"n": 70,
+"ornek": "ali, ulvi, Teâlâ, istila"
+},
+{
+"k": "'rf",
+"ar": "ع ر ف",
+"a": "tanımak, bilmek",
+"n": 70,
+"ornek": "marifet, örf, maruf, arif"
+},
+{
+"k": "mt'",
+"ar": "م ت ع",
+"a": "faydalandırmak, yararlanmak",
+"n": 70,
+"ornek": "meta, temettü"
+},
+{
+"k": "vkl",
+"ar": "و ك ل",
+"a": "vekil kılmak, güvenmek",
+"n": 70,
+"ornek": "tevekkül, vekil, vekâlet, mütevekkil"
+},
+{
+"k": "skn",
+"ar": "س ك ن",
+"a": "durmak, yerleşmek, sükûn bulmak",
+"n": 69,
+"ornek": "sükûn, mesken, sakin, miskin"
+},
+{
+"k": "znn",
+"ar": "ظ ن ن",
+"a": "sanmak, zannetmek",
+"n": 69,
+"ornek": "zan"
+},
+{
+"k": "hlk",
+"ar": "ه ل ك",
+"a": "helak olmak",
+"n": 68,
+"ornek": "helak, tehlike, mühlik"
+},
+{
+"k": "vhd",
+"ar": "و ح د",
+"a": "bir, tek",
+"n": 68,
+"ornek": "vahit, tevhit, vahdet, vahdaniyet"
+},
+{
+"k": "b's",
+"ar": "ب ع ث",
+"a": "diriltmek, göndermek",
+"n": 67,
+"ornek": "mebus"
+},
+{
+"k": "ksb",
+"ar": "ك س ب",
+"a": "kazanmak",
+"n": 67,
+"ornek": "kesp, iktisap, müktesep"
+},
+{
+"k": "crm",
+"ar": "ج ر م",
+"a": "suç işlemek",
+"n": 66,
+"ornek": "cürüm, mücrim, cirim"
+},
+{
+"k": "vfy",
+"ar": "و ف ي",
+"a": "vefa göstermek, tam ödemek; vefat",
+"n": 66,
+"ornek": "vefa, vefat, ifa, müteveffa"
+},
+{
+"k": "'yn",
+"ar": "ع ي ن",
+"a": "göz; pınar",
+"n": 65,
+"ornek": "ayn, aynı, muayene, tayin"
+},
+{
+"k": "hsr",
+"ar": "خ س ر",
+"a": "zarara uğramak",
+"n": 65,
+"ornek": "hüsran, hasar"
+},
+{
+"k": "hml",
+"ar": "ح م ل",
+"a": "taşımak, yüklenmek",
+"n": 64,
+"ornek": "hamal, hamile, hamule, tahammül"
+},
+{
+"k": "cry",
+"ar": "ج ر ي",
+"a": "akmak, koşmak",
+"n": 64,
+"ornek": "cereyan, cari, mecra, cariye"
+},
+{
+"k": "zvk",
+"ar": "ذ و ق",
+"a": "tatmak",
+"n": 63,
+"ornek": "zevk"
+},
+{
+"k": "'vd",
+"ar": "ع و د",
+"a": "dönmek, geri gelmek",
+"n": 63,
+"ornek": "iade, avdet, âdet"
+},
+{
+"k": "hmd",
+"ar": "ح م د",
+"a": "övmek, hamd etmek",
+"n": 63,
+"ornek": "hamt, Ahmet, Muhammed, Mahmut"
+},
+{
+"k": "mvh",
+"ar": "م و ه",
+"a": "su",
+"n": 63,
+"ornek": "mai"
+},
+{
+"k": "kdy",
+"ar": "ق ض ي",
+"a": "hükmetmek, yerine getirmek",
+"n": 63,
+"ornek": "kaza, kadı, kaziye, iktiza"
+},
+{
+"k": "shr",
+"ar": "س ح ر",
+"a": "büyü yapmak; seher",
+"n": 63,
+"ornek": "sihir, seher"
+},
+{
+"k": "tlv",
+"ar": "ت ل و",
+"a": "okumak, izlemek",
+"n": 63,
+"ornek": "tilavet, tali"
+},
+{
+"k": "mss",
+"ar": "م س س",
+"a": "dokunmak",
+"n": 61,
+"ornek": "temas, mümas"
+},
+{
+"k": "zyd",
+"ar": "ز ي د",
+"a": "artmak",
+"n": 61,
+"ornek": "ziyade, müzayede, tezyit"
+},
+{
+"k": "fry",
+"ar": "ف ر ي",
+"a": "uydurmak, iftira etmek",
+"n": 60,
+"ornek": "iftira, müfteri, ferî"
+},
+{
+"k": "ftn",
+"ar": "ف ت ن",
+"a": "sınamak, fitneye düşürmek",
+"n": 60,
+"ornek": "fitne, meftun, fettan"
+},
+{
+"k": "gyb",
+"ar": "غ ي ب",
+"a": "gizli olmak, görünmemek",
+"n": 60,
+"ornek": "gaip, gıybet, gaybubet"
+},
+{
+"k": "nsv",
+"ar": "ن س و",
+"a": "kadınlar",
+"n": 59,
+"ornek": "nisa, nisai"
+},
+{
+"k": "rdd",
+"ar": "ر د د",
+"a": "geri çevirmek",
+"n": 59,
+"ornek": "ret, mürtet, tereddüt"
+},
+{
+"k": "zhr",
+"ar": "ظ ه ر",
+"a": "görünmek; arka; desteklemek",
+"n": 59,
+"ornek": "zuhur, zahir, izhar"
+},
+{
+"k": "zkv",
+"ar": "ز ك و",
+"a": "arınmak, artmak",
+"n": 59,
+"ornek": "zekât, tezkiye"
+},
+{
+"k": "drb",
+"ar": "ض ر ب",
+"a": "vurmak; örnek vermek",
+"n": 58,
+"ornek": "darp, darbe, darbımesel, darphane"
+},
+{
+"k": "'dd",
+"ar": "ع د د",
+"a": "saymak; hazırlamak",
+"n": 57,
+"ornek": "adet, idadi, müteaddit"
+},
+{
+"k": "kry",
+"ar": "ق ر ي",
+"a": "kasaba, şehir",
+"n": 57,
+"ornek": "karye, kura, Ümmülkura"
+},
+{
+"k": "rvh",
+"ar": "ر و ح",
+"a": "ruh; rüzgâr; rahatlamak, akşam vakti gitmek",
+"n": 57,
+"ornek": "ruh, rahat, istirahat, reyhan"
+},
+{
+"k": "zhb",
+"ar": "ذ ه ب",
+"a": "gitmek, götürmek",
+"n": 56,
+"ornek": "zehap, mezhep, müzehhep"
+},
+{
+"k": "'cl",
+"ar": "أ ج ل",
+"a": "belirli süre, ecel",
+"n": 56,
+"ornek": "ecel, müeccel, tecil"
+},
+{
+"k": "nhy",
+"ar": "ن ه ي",
+"a": "yasaklamak; sona ermek",
+"n": 56,
+"ornek": "nehiy, nihayet, intiha, münteha"
+},
+{
+"k": "dvr",
+"ar": "د و ر",
+"a": "dönmek; yurt",
+"n": 55,
+"ornek": "daire, dar, devir, deveran"
+},
+{
+"k": "fsk",
+"ar": "ف س ق",
+"a": "yoldan çıkmak, itaatsizlik",
+"n": 54,
+"ornek": "fasık"
+},
+{
+"k": "ndv",
+"ar": "ن د و",
+"a": "seslenmek",
+"n": 53,
+"ornek": "nida, münadi"
+},
+{
+"k": "d'f",
+"ar": "ض ع ف",
+"a": "zayıf olmak; kat kat artırmak",
+"n": 52,
+"ornek": "zaaf, zayıf"
+},
+{
+"k": "hbr",
+"ar": "خ ب ر",
+"a": "haber",
+"n": 52,
+"ornek": "haber, ihbar, muhabere"
+},
+{
+"k": "hll",
+"ar": "ح ل ل",
+"a": "çözmek, helal olmak; inmek",
+"n": 51,
+"ornek": "helal, mahal, mahalle, tahlil"
+},
+{
+"k": "tht",
+"ar": "ت ح ت",
+"a": "alt",
+"n": 51,
+"ornek": "tahtelbahir"
+},
+{
+"k": "fsd",
+"ar": "ف س د",
+"a": "bozulmak, fesat çıkarmak",
+"n": 50,
+"ornek": "fesat, müfsit, ifsat, fasit"
+},
+{
+"k": "nf'",
+"ar": "ن ف ع",
+"a": "fayda vermek",
+"n": 50,
+"ornek": "menfaat, nafi, intifa"
+},
+{
+"k": "tyb",
+"ar": "ط ي ب",
+"a": "hoş, temiz olmak",
+"n": 50,
+"ornek": "tuba"
+},
+{
+"k": "'kl",
+"ar": "ع ق ل",
+"a": "akletmek, düşünmek",
+"n": 49,
+"ornek": "akıl, makul, akil"
+},
+{
+"k": "sv'",
+"ar": "س و ع",
+"a": "saat, kıyamet",
+"n": 49,
+"ornek": "saat, Süva"
+},
+{
+"k": "'sm",
+"ar": "أ ث م",
+"a": "günah",
+"n": 48,
+"ornek": "esim"
+},
+{
+"k": "kdm",
+"ar": "ق د م",
+"a": "önde olmak, takdim etmek",
+"n": 48,
+"ornek": "kadem, takdim, mukaddime, kadim"
+},
+{
+"k": "t'm",
+"ar": "ط ع م",
+"a": "yemek, doyurmak",
+"n": 48,
+"ornek": "taam"
+},
+{
+"k": "hşy",
+"ar": "خ ش ي",
+"a": "haşyet duymak, korkmak",
+"n": 48,
+"ornek": "haşyet"
+},
+{
+"k": "'cl",
+"ar": "ع ج ل",
+"a": "acele etmek",
+"n": 47,
+"ornek": "acele, acil, acul, tacil"
+},
+{
+"k": "krm",
+"ar": "ك ر م",
+"a": "cömert, şerefli olmak",
+"n": 47,
+"ornek": "kerem, kerim, ikram"
+},
+{
+"k": "'hd",
+"ar": "ع ه د",
+"a": "ahitleşmek, söz vermek",
+"n": 46,
+"ornek": "ahit, taahhüt, muahede, müteahhit"
+},
+{
+"k": "sdr",
+"ar": "ص د ر",
+"a": "çıkmak, kaynaklanmak; göğüs",
+"n": 46,
+"ornek": "sadır, sadrazam, mastar"
+},
+{
+"k": "zyn",
+"ar": "ز ي ن",
+"a": "süslemek",
+"n": 46,
+"ornek": "ziynet, tezyin, müzeyyen"
+},
+{
+"k": "nsy",
+"ar": "ن س ي",
+"a": "unutmak",
+"n": 45,
+"ornek": "nisyan"
+},
+{
+"k": "sbh",
+"ar": "ص ب ح",
+"a": "sabah olmak",
+"n": 45,
+"ornek": "sabah"
+},
+{
+"k": "srt",
+"ar": "ص ر ط",
+"a": "yol",
+"n": 45,
+"ornek": "sırat"
+},
+{
+"k": "vzr",
+"ar": "و ذ ر",
+"a": "bırakmak, terk etmek",
+"n": 45,
+"ornek": "vezr"
+},
+{
+"k": "bdl",
+"ar": "ب د ل",
+"a": "değiştirmek",
+"n": 44,
+"ornek": "bedel, tebdil, mübadele"
+},
+{
+"k": "dbr",
+"ar": "د ب ر",
+"a": "arka; idare etmek, tedbir",
+"n": 44,
+"ornek": "tedbir, müdebbir"
+},
+{
+"k": "hfz",
+"ar": "ح ف ظ",
+"a": "korumak, ezberlemek",
+"n": 44,
+"ornek": "hafız, hafıza, hıfız, muhafaza"
+},
+{
+"k": "srr",
+"ar": "س ر ر",
+"a": "gizlemek; sevinmek",
+"n": 44,
+"ornek": "sır, esrar, sürur"
+},
+{
+"k": "ysr",
+"ar": "ي س ر",
+"a": "kolaylaştırmak",
+"n": 44,
+"ornek": "müyesser"
+},
+{
+"k": "fsl",
+"ar": "ف ص ل",
+"a": "ayırmak, ayrıntılı açıklamak",
+"n": 43,
+"ornek": "fasıl, fasıla, tafsilat, mufassal"
+},
+{
+"k": "fvk",
+"ar": "ف و ق",
+"a": "üst; ayılmak",
+"n": 43,
+"ornek": "fevk, fevkalade, faik, tefevvuk"
+},
+{
+"k": "hşr",
+"ar": "ح ش ر",
+"a": "toplamak, haşretmek",
+"n": 43,
+"ornek": "haşir, mahşer"
+},
+{
+"k": "cvb",
+"ar": "ج و ب",
+"a": "cevap vermek; oymak",
+"n": 43,
+"ornek": "cevap, icap, icabet, mucip"
+},
+{
+"k": "mkr",
+"ar": "م ك ر",
+"a": "tuzak kurmak",
+"n": 43,
+"ornek": "mekr"
+},
+{
+"k": "trk",
+"ar": "ت ر ك",
+"a": "bırakmak",
+"n": 43,
+"ornek": "terk, tereke, metruk, mütareke"
+},
+{
+"k": "bhr",
+"ar": "ب ح ر",
+"a": "deniz",
+"n": 42,
+"ornek": "bahir, bahri, bahriye"
+},
+{
+"k": "hzn",
+"ar": "ح ز ن",
+"a": "üzülmek",
+"n": 42,
+"ornek": "hüzün, hazin, mahzun"
+},
+{
+"k": "kvy",
+"ar": "ق و ي",
+"a": "güçlü olmak",
+"n": 42,
+"ornek": "kuvvet, kavi, takviye, akva"
+},
+{
+"k": "sdd",
+"ar": "ص د د",
+"a": "engellemek, yüz çevirmek",
+"n": 42,
+"ornek": "sadet"
+},
+{
+"k": "shr",
+"ar": "س خ ر",
+"a": "boyun eğdirmek; alay etmek",
+"n": 42,
+"ornek": "teshir, maskara"
+},
+{
+"k": "cbl",
+"ar": "ج ب ل",
+"a": "dağ; yaratılış",
+"n": 41,
+"ornek": "cebel, cibilliyet"
+},
+{
+"k": "chd",
+"ar": "ج ه د",
+"a": "çaba göstermek, savaşmak",
+"n": 41,
+"ornek": "cihat, mücahit, içtihat, ceht"
+},
+{
+"k": "krh",
+"ar": "ك ر ه",
+"a": "hoşlanmamak, iğrenmek",
+"n": 41,
+"ornek": "kerih, ikrah, mekruh, kerahet"
+},
+{
+"k": "l'n",
+"ar": "ل ع ن",
+"a": "lanet etmek",
+"n": 41,
+"ornek": "lanet, lain, melun"
+},
+{
+"k": "tvf",
+"ar": "ط و ف",
+"a": "dolaşmak, tavaf etmek",
+"n": 41,
+"ornek": "tavaf, tufan"
+},
+{
+"k": "ş'r",
+"ar": "ش ع ر",
+"a": "sezmek, farkına varmak; şiir",
+"n": 40,
+"ornek": "şuur, şair, şiir"
+},
+{
+"k": "flh",
+"ar": "ف ل ح",
+"a": "kurtuluşa ermek, başarmak",
+"n": 40,
+"ornek": "felah, iflah, fellah"
+},
+{
+"k": "ml'",
+"ar": "م ل أ",
+"a": "doldurmak; ileri gelenler",
+"n": 40,
+"ornek": "mele'"
+},
+{
+"k": "znb",
+"ar": "ذ ن ب",
+"a": "günah, suç",
+"n": 39,
+"ornek": "zenb"
+},
+{
+"k": "şrb",
+"ar": "ش ر ب",
+"a": "içmek",
+"n": 39,
+"ornek": "şarap, şerbet, meşrep, şurup"
+},
+{
+"k": "slt",
+"ar": "س ل ط",
+"a": "hâkim kılmak",
+"n": 39,
+"ornek": "sultan, saltanat, sulta, musallat"
+},
+{
+"k": "tgy",
+"ar": "ط غ ي",
+"a": "azmak, taşmak",
+"n": 39,
+"ornek": "tuğyan"
+},
+{
+"k": "zrr",
+"ar": "ذ ر ر",
+"a": "zerre; soy",
+"n": 38,
+"ornek": "zerre, zürriyet"
+},
+{
+"k": "blv",
+"ar": "ب ل و",
+"a": "denemek, sınamak",
+"n": 38,
+"ornek": "bela, iptila"
+},
+{
+"k": "fth",
+"ar": "ف ت ح",
+"a": "açmak, fethetmek",
+"n": 38,
+"ornek": "fetih, Fatiha, fatih, miftah"
+},
+{
+"k": "hvy",
+"ar": "ه و ي",
+"a": "arzulamak; düşmek",
+"n": 38,
+"ornek": "hava, havai, Haviye"
+},
+{
+"k": "mr'",
+"ar": "م ر أ",
+"a": "kadın, kişi",
+"n": 38,
+"ornek": "mürüvvet"
+},
+{
+"k": "krr",
+"ar": "ق ر ر",
+"a": "yerleşmek, karar kılmak",
+"n": 38,
+"ornek": "karar, ikrar, istikrar, mukarrer"
+},
+{
+"k": "'lv",
+"ar": "أ ل و",
+"a": "nimet; yemin etmek",
+"n": 37,
+"ornek": "âlâ (nimetler)"
+},
+{
+"k": "nkr",
+"ar": "ن ك ر",
+"a": "tanımamak, inkâr etmek",
+"n": 37,
+"ornek": "inkâr"
+},
+{
+"k": "sbk",
+"ar": "س ب ق",
+"a": "geçmek, öne geçmek",
+"n": 37,
+"ornek": "sabık, sabıka, müsabaka"
+},
+{
+"k": "'ny",
+"ar": "أ ن ي",
+"a": "vakit; beklemek",
+"n": 36,
+"ornek": "an, ani, aniden"
+},
+{
+"k": "'vy",
+"ar": "أ و ي",
+"a": "sığınmak, barınmak",
+"n": 36,
+"ornek": "Cennetülmeva"
+},
+{
+"k": "btl",
+"ar": "ب ط ل",
+"a": "boşa çıkmak, batıl olmak",
+"n": 36,
+"ornek": "batıl, iptal, butlan"
+},
+{
+"k": "hds",
+"ar": "ح د ث",
+"a": "söz söylemek, haber vermek; yeni",
+"n": 36,
+"ornek": "hadis, hadise, muhaddis"
+},
+{
+"k": "krn",
+"ar": "ق ر ن",
+"a": "asır, nesil; yoldaş",
+"n": 36,
+"ornek": "karine, iktiran"
+},
+{
+"k": "kt'",
+"ar": "ق ط ع",
+"a": "kesmek",
+"n": 36,
+"ornek": "kıta, kati, mukataa"
+},
+{
+"k": "ryb",
+"ar": "ر ي ب",
+"a": "şüphelenmek",
+"n": 36,
+"ornek": "rayb"
+},
+{
+"k": "'fv",
+"ar": "ع ف و",
+"a": "affetmek",
+"n": 35,
+"ornek": "af, afiyet, muaf, istifa"
+},
+{
+"k": "gfl",
+"ar": "غ ف ل",
+"a": "gaflet etmek",
+"n": 35,
+"ornek": "gaflet, gafil, tegafül"
+},
+{
+"k": "hyn",
+"ar": "ح ي ن",
+"a": "zaman, vakit",
+"n": 35,
+"ornek": "hîn"
+},
+{
+"k": "kyd",
+"ar": "ك ي د",
+"a": "tuzak kurmak, hile",
+"n": 35,
+"ornek": "keyd"
+},
+{
+"k": "mrr",
+"ar": "م ر ر",
+"a": "geçmek, sürmek",
+"n": 35,
+"ornek": "mürur, müruriye, istimrar"
+},
+{
+"k": "vrs",
+"ar": "و ر ث",
+"a": "mirasçı olmak",
+"n": 35,
+"ornek": "miras, varis, verese, tevarüs"
+},
+{
+"k": "hz'",
+"ar": "ه ز أ",
+"a": "alay etmek",
+"n": 34,
+"ornek": "istihza, müstehzi"
+},
+{
+"k": "cnh",
+"ar": "ج ن ح",
+"a": "kanat; meyletmek; günah",
+"n": 34,
+"ornek": "cenah, cünha"
+},
+{
+"k": "vsk",
+"ar": "و ث ق",
+"a": "sağlam bağlamak, ahit almak",
+"n": 34,
+"ornek": "misak, vesika, mevsuk"
+},
+{
+"k": "hfy",
+"ar": "خ ف ي",
+"a": "gizlemek",
+"n": 34,
+"ornek": "hafi, hafiye"
+},
+{
+"k": "şms",
+"ar": "ش م س",
+"a": "güneş",
+"n": 33,
+"ornek": "şems, şemsiye, şemsî"
+},
+{
+"k": "'my",
+"ar": "ع م ي",
+"a": "kör olmak",
+"n": 33,
+"ornek": "âmâ"
+},
+{
+"k": "'rş",
+"ar": "ع ر ش",
+"a": "çardak, taht",
+"n": 33,
+"ornek": "arş"
+},
+{
+"k": "hcc",
+"ar": "ح ج ج",
+"a": "hacca gitmek; delil getirmek",
+"n": 33,
+"ornek": "hac, hacı, hüccet"
+},
+{
+"k": "cnb",
+"ar": "ج ن ب",
+"a": "yan; sakınmak",
+"n": 33,
+"ornek": "cenap, cenup, ecnebi, içtinap"
+},
+{
+"k": "kfy",
+"ar": "ك ف ي",
+"a": "yetmek",
+"n": 33,
+"ornek": "kifayet, kâfi, iktifa"
+},
+{
+"k": "ksm",
+"ar": "ق س م",
+"a": "bölmek; yemin etmek",
+"n": 33,
+"ornek": "kısım, kısmet, taksim, kasem"
+},
+{
+"k": "zll",
+"ar": "ظ ل ل",
+"a": "gölgelemek; sürmek",
+"n": 33,
+"ornek": "zıll"
+},
+{
+"k": "brk",
+"ar": "ب ر ك",
+"a": "bereketlendirmek, kutsamak",
+"n": 32,
+"ornek": "bereket, mübarek"
+},
+{
+"k": "brr",
+"ar": "ب ر ر",
+"a": "iyilik, sadakat; kara",
+"n": 32,
+"ornek": "berri"
+},
+{
+"k": "'sy",
+"ar": "ع ص ي",
+"a": "isyan etmek",
+"n": 32,
+"ornek": "isyan, asi"
+},
+{
+"k": "mdd",
+"ar": "م د د",
+"a": "uzatmak, yardım etmek",
+"n": 32,
+"ornek": "medet, imdat, müddet, temdit"
+},
+{
+"k": "nsb",
+"ar": "ن ص ب",
+"a": "dikmek, atamak; yorulmak; pay",
+"n": 32,
+"ornek": "nasip, nasıp, mansıp"
+},
+{
+"k": "sls",
+"ar": "ث ل ث",
+"a": "üç",
+"n": 32,
+"ornek": "sülüs, teslis"
+},
+{
+"k": "vry",
+"ar": "و ر ي",
+"a": "gizlemek; ateş çıkarmak; arka, öte",
+"n": 32,
+"ornek": "tevriye, mavera, Maveraünnehir"
+},
+{
+"k": "vs'",
+"ar": "و س ع",
+"a": "genişlemek, kuşatmak",
+"n": 32,
+"ornek": "vüsat, tevsi"
+},
+{
+"k": "vsy",
+"ar": "و ص ي",
+"a": "tavsiye etmek, vasiyet etmek",
+"n": 32,
+"ornek": "vasiyet, tavsiye, vasi, vesayet"
+},
+{
+"k": "şf'",
+"ar": "ش ف ع",
+"a": "şefaat etmek; çift",
+"n": 31,
+"ornek": "şefaat, şufa"
+},
+{
+"k": "şrr",
+"ar": "ش ر ر",
+"a": "kötülük; kıvılcım",
+"n": 31,
+"ornek": "şer, şerir, şerare"
+},
+{
+"k": "bdv",
+"ar": "ب د و",
+"a": "görünmek, açığa çıkmak",
+"n": 31,
+"ornek": "bedevi, badiye"
+},
+{
+"k": "br'",
+"ar": "ب ر أ",
+"a": "yaratmak; uzak olmak, aklanmak",
+"n": 31,
+"ornek": "beraat, berat, beri, Bâri"
+},
+{
+"k": "glb",
+"ar": "غ ل ب",
+"a": "galip gelmek",
+"n": 31,
+"ornek": "galip, galebe, mağlup, galibiyet"
+},
+{
+"k": "hcr",
+"ar": "ه ج ر",
+"a": "terk etmek, hicret etmek",
+"n": 31,
+"ornek": "hicret, hicran, muhacir"
+},
+{
+"k": "hys",
+"ar": "ح ي ث",
+"a": "yer; -dığı yer",
+"n": 31,
+"ornek": "haysiyet"
+},
+{
+"k": "lbs",
+"ar": "ل ب ث",
+"a": "kalmak, beklemek, oyalanmak",
+"n": 31,
+"ornek": "lübs"
+},
+{
+"k": "k'd",
+"ar": "ق ع د",
+"a": "oturmak",
+"n": 31,
+"ornek": "kaide, kuut, makat, mütekait"
+},
+{
+"k": "thr",
+"ar": "ط ه ر",
+"a": "temiz olmak",
+"n": 31,
+"ornek": "taharet"
+},
+{
+"k": "hls",
+"ar": "خ ل ص",
+"a": "halis olmak, ihlas",
+"n": 31,
+"ornek": "ihlas, halis, muhlis, halas"
+},
+{
+"k": "'fk",
+"ar": "أ ف ك",
+"a": "yalan, iftira; altüst etmek",
+"n": 30,
+"ornek": "ifk"
+},
+{
+"k": "'ns",
+"ar": "أ ن ث",
+"a": "dişi",
+"n": 30,
+"ornek": "müennes"
+},
+{
+"k": "'sy",
+"ar": "ع س ي",
+"a": "umulur ki, belki",
+"n": 30,
+"ornek": "asâ (umulur ki)"
+},
+{
+"k": "kss",
+"ar": "ق ص ص",
+"a": "anlatmak, izini sürmek",
+"n": 30,
+"ornek": "kıssa, kısas"
+},
+{
+"k": "s'y",
+"ar": "س ع ي",
+"a": "koşmak, çalışmak",
+"n": 30,
+"ornek": "say, mesai"
+},
+{
+"k": "srf",
+"ar": "ص ر ف",
+"a": "çevirmek, döndürmek",
+"n": 30,
+"ornek": "sarf, masraf, tasarruf"
+},
+{
+"k": "dry",
+"ar": "د ر ي",
+"a": "bilmek, haberdar olmak",
+"n": 29,
+"ornek": "dirayet, müdara"
+},
+{
+"k": "fvz",
+"ar": "ف و ز",
+"a": "kurtuluşa ermek, başarmak",
+"n": 29,
+"ornek": "faiz, Fevzi"
+},
+{
+"k": "gşv",
+"ar": "غ ش و",
+"a": "örtmek, bürümek",
+"n": 29,
+"ornek": "gaşiy"
+},
+{
+"k": "cdl",
+"ar": "ج د ل",
+"a": "tartışmak",
+"n": 29,
+"ornek": "cedel, mücadele, cidal"
+},
+{
+"k": "cnd",
+"ar": "ج ن د",
+"a": "asker, ordu",
+"n": 29,
+"ornek": "cünd"
+},
+{
+"k": "rf'",
+"ar": "ر ف ع",
+"a": "yükseltmek",
+"n": 29,
+"ornek": "terfi, irtifa"
+},
+{
+"k": "syr",
+"ar": "ص ي ر",
+"a": "dönüşmek, varmak",
+"n": 29,
+"ornek": "masir"
+},
+{
+"k": "tyr",
+"ar": "ط ي ر",
+"a": "uçmak; uğursuzluk saymak",
+"n": 29,
+"ornek": "tayyare"
+},
+{
+"k": "sny",
+"ar": "ث ن ي",
+"a": "iki; katlamak; istisna",
+"n": 29,
+"ornek": "saniye, istisna"
+},
+{
+"k": "vdd",
+"ar": "و د د",
+"a": "sevmek, istemek",
+"n": 29,
+"ornek": "meveddet"
+},
+{
+"k": "şkk",
+"ar": "ش ق ق",
+"a": "yarmak, güçlük; muhalefet",
+"n": 28,
+"ornek": "meşakkat"
+},
+{
+"k": "'bd",
+"ar": "أ ب د",
+"a": "sonsuzluk",
+"n": 28,
+"ornek": "ebet, ebedî, ebediyet"
+},
+{
+"k": "'dl",
+"ar": "ع د ل",
+"a": "adil olmak, denk tutmak",
+"n": 28,
+"ornek": "adalet, adil, itidal, mutedil"
+},
+{
+"k": "hvt",
+"ar": "ح و ط",
+"a": "kuşatmak",
+"n": 28,
+"ornek": "ihata, muhit, ihtiyat, muhat"
+},
+{
+"k": "nş'",
+"ar": "ن ش أ",
+"a": "yetiştirmek, inşa etmek",
+"n": 28,
+"ornek": "inşa, neşe, neşet, münşi"
+},
+{
+"k": "rcv",
+"ar": "ر ج و",
+"a": "ummak; ertelemek",
+"n": 28,
+"ornek": "rica, Mürcie"
+},
+{
+"k": "sb'",
+"ar": "س ب ع",
+"a": "yedi; yırtıcı hayvan",
+"n": 28,
+"ornek": "seb'"
+},
+{
+"k": "skl",
+"ar": "ث ق ل",
+"a": "ağır olmak",
+"n": 28,
+"ornek": "sıklet, sakil, miskal"
+},
+{
+"k": "svb",
+"ar": "ث و ب",
+"a": "sevap vermek; elbise",
+"n": 28,
+"ornek": "sevap, esvap, mesabe"
+},
+{
+"k": "hlv",
+"ar": "خ ل و",
+"a": "geçmek; boş olmak",
+"n": 28,
+"ornek": "hali, halvet, tahliye, hela"
+},
+{
+"k": "ykn",
+"ar": "ي ق ن",
+"a": "kesin bilmek",
+"n": 28,
+"ornek": "yakin, yakinen"
+},
+{
+"k": "şcr",
+"ar": "ش ج ر",
+"a": "ağaç; çekişmek",
+"n": 27,
+"ornek": "şecere"
+},
+{
+"k": "bvb",
+"ar": "ب و ب",
+"a": "kapı",
+"n": 27,
+"ornek": "bap, bevvap"
+},
+{
+"k": "'şr",
+"ar": "ع ش ر",
+"a": "on; birlikte yaşamak",
+"n": 27,
+"ornek": "aşure, aşiret, muaşeret"
+},
+{
+"k": "'cb",
+"ar": "ع ج ب",
+"a": "şaşmak, beğenmek",
+"n": 27,
+"ornek": "acayip, ucube, taaccüp"
+},
+{
+"k": "grr",
+"ar": "غ ر ر",
+"a": "aldatmak",
+"n": 27,
+"ornek": "gurur, mağrur"
+},
+{
+"k": "mnn",
+"ar": "م ن ن",
+"a": "lütfetmek, minnet",
+"n": 27,
+"ornek": "minnet, memnun"
+},
+{
+"k": "msk",
+"ar": "م س ك",
+"a": "tutmak, tutunmak",
+"n": 27,
+"ornek": "imsak, misk"
+},
+{
+"k": "kmr",
+"ar": "ق م ر",
+"a": "ay",
+"n": 27,
+"ornek": "kamer, kamerî"
+},
+{
+"k": "syr",
+"ar": "س ي ر",
+"a": "yürümek, gezmek",
+"n": 27,
+"ornek": "seyir, seyahat, seyyah, siyer"
+},
+{
+"k": "vzr",
+"ar": "و ز ر",
+"a": "yük taşımak",
+"n": 27,
+"ornek": "vezir, vezaret"
+},
+{
+"k": "'cz",
+"ar": "ع ج ز",
+"a": "âciz olmak, aciz bırakmak",
+"n": 26,
+"ornek": "aciz, âciz, mucize, icaz"
+},
+{
+"k": "hvn",
+"ar": "ه و ن",
+"a": "hor görmek, kolay olmak",
+"n": 26,
+"ornek": "ihanet, ehven, ehvenişer"
+},
+{
+"k": "chm",
+"ar": "ج ح م",
+"a": "cehennem ateşi",
+"n": 26,
+"ornek": "cahim"
+},
+{
+"k": "nbt",
+"ar": "ن ب ت",
+"a": "bitmek, bitirmek",
+"n": 26,
+"ornek": "nebat, nebati"
+},
+{
+"k": "vd'",
+"ar": "و ض ع",
+"a": "koymak, doğurmak",
+"n": 26,
+"ornek": "vaziyet, mevzu, mevzi, tevazu"
+},
+{
+"k": "hzy",
+"ar": "خ ز ي",
+"a": "rezil olmak",
+"n": 26,
+"ornek": "hizy"
+},
+{
+"k": "şry",
+"ar": "ش ر ي",
+"a": "satın almak, satmak",
+"n": 25,
+"ornek": "iştira, müşteri"
+},
+{
+"k": "bst",
+"ar": "ب س ط",
+"a": "yaymak, açmak",
+"n": 25,
+"ornek": "basit"
+},
+{
+"k": "btn",
+"ar": "ب ط ن",
+"a": "iç, karın; gizli olmak",
+"n": 25,
+"ornek": "batın, bâtıni"
+},
+{
+"k": "flk",
+"ar": "ف ل ك",
+"a": "yörünge; gemi",
+"n": 25,
+"ornek": "felek, felekiyat"
+},
+{
+"k": "hdd",
+"ar": "ح د د",
+"a": "sınır; demir; karşı gelmek",
+"n": 25,
+"ornek": "had, hudut, hiddet"
+},
+{
+"k": "hdr",
+"ar": "ح ض ر",
+"a": "hazır bulunmak",
+"n": 25,
+"ornek": "hazır, huzur, hazret, ihzar"
+},
+{
+"k": "hvl",
+"ar": "ح و ل",
+"a": "dönmek, değişmek; çevre",
+"n": 25,
+"ornek": "hal, havale, hile, tahvil"
+},
+{
+"k": "lsn",
+"ar": "ل س ن",
+"a": "dil, lisan",
+"n": 25,
+"ornek": "lisan, lisani"
+},
+{
+"k": "kst",
+"ar": "ق س ط",
+"a": "adaletle davranmak; pay",
+"n": 25,
+"ornek": "kıstas, taksit"
+},
+{
+"k": "sly",
+"ar": "ص ل ي",
+"a": "yaslanmak (ateşe), yanmak",
+"n": 25,
+"ornek": "ıstıla"
+},
+{
+"k": "sky",
+"ar": "س ق ي",
+"a": "su vermek, sulamak",
+"n": 25,
+"ornek": "saki, saka"
+},
+{
+"k": "v'z",
+"ar": "و ع ظ",
+"a": "öğüt vermek",
+"n": 25,
+"ornek": "vaaz, mevize, vaiz"
+},
+{
+"k": "vhb",
+"ar": "و ه ب",
+"a": "bağışlamak",
+"n": 25,
+"ornek": "hibe, mevhibe"
+},
+{
+"k": "zll",
+"ar": "ذ ل ل",
+"a": "alçalmak, boyun eğmek",
+"n": 24,
+"ornek": "zillet, zelil, tezellül"
+},
+{
+"k": "'zy",
+"ar": "أ ذ ي",
+"a": "eziyet etmek, incitmek",
+"n": 24,
+"ornek": "eza, eziyet"
+},
+{
+"k": "'mr",
+"ar": "ع م ر",
+"a": "ömür; imar etmek; umre",
+"n": 24,
+"ornek": "ömür, imar, umre, mamur"
+},
+{
+"k": "fhş",
+"ar": "ف ح ش",
+"a": "çirkin iş, hayasızlık",
+"n": 24,
+"ornek": "fahiş, fahişe, fuhuş"
+},
+{
+"k": "fcr",
+"ar": "ف ج ر",
+"a": "yarmak, fışkırmak; günaha dalmak",
+"n": 24,
+"ornek": "fecir, tefcir"
+},
+{
+"k": "gdb",
+"ar": "غ ض ب",
+"a": "öfkelenmek",
+"n": 24,
+"ornek": "gazap"
+},
+{
+"k": "chl",
+"ar": "ج ه ل",
+"a": "bilmemek, cahil olmak",
+"n": 24,
+"ornek": "cehalet, cahil, meçhul"
+},
+{
+"k": "kvd",
+"ar": "ك و د",
+"a": "az kalmak, neredeyse",
+"n": 24,
+"ornek": "kâde"
+},
+{
+"k": "mrd",
+"ar": "م ر ض",
+"a": "hasta olmak",
+"n": 24,
+"ornek": "maraz, marazi, emraz"
+},
+{
+"k": "rkb",
+"ar": "ر ق ب",
+"a": "gözetmek",
+"n": 24,
+"ornek": "murakabe, rakip"
+},
+{
+"k": "smr",
+"ar": "ث م ر",
+"a": "meyve vermek",
+"n": 24,
+"ornek": "semere, müsmir"
+},
+{
+"k": "vk'",
+"ar": "و ق ع",
+"a": "vuku bulmak, düşmek",
+"n": 24,
+"ornek": "vukuat, vaka, vakıa, mevki"
+},
+{
+"k": "grk",
+"ar": "غ ر ق",
+"a": "boğulmak",
+"n": 23,
+"ornek": "gark, istiğrak"
+},
+{
+"k": "lbs",
+"ar": "ل ب س",
+"a": "giymek; karıştırmak",
+"n": 23,
+"ornek": "libas, iltibas"
+},
+{
+"k": "mşy",
+"ar": "م ش ي",
+"a": "yürümek",
+"n": 23,
+"ornek": "meşy"
+},
+{
+"k": "nkh",
+"ar": "ن ك ح",
+"a": "nikâhlanmak",
+"n": 23,
+"ornek": "nikâh"
+},
+{
+"k": "sr'",
+"ar": "س ر ع",
+"a": "acele etmek, hızlı olmak",
+"n": 23,
+"ornek": "sürat, seri"
+},
+{
+"k": "srf",
+"ar": "س ر ف",
+"a": "israf etmek, haddi aşmak",
+"n": 23,
+"ornek": "israf, müsrif"
+},
+{
+"k": "tlk",
+"ar": "ط ل ق",
+"a": "boşamak; serbest bırakmak",
+"n": 23,
+"ornek": "talak, mutlak, ıtlak"
+},
+{
+"k": "vzn",
+"ar": "و ز ن",
+"a": "tartmak",
+"n": 23,
+"ornek": "vezin, mizan, mevzun, muvazene"
+},
+{
+"k": "ytm",
+"ar": "ي ت م",
+"a": "yetim",
+"n": 23,
+"ornek": "yetim, eytam, yetimhane"
+},
+{
+"k": "'lf",
+"ar": "أ ل ف",
+"a": "bin; ünsiyet, kaynaştırma",
+"n": 22,
+"ornek": "ülfet, telif, müellif"
+},
+{
+"k": "'rb",
+"ar": "ع ر ب",
+"a": "Arap; bedevi",
+"n": 22,
+"ornek": "Arap, Arabi, irap"
+},
+{
+"k": "frh",
+"ar": "ف ر ح",
+"a": "sevinmek",
+"n": 22,
+"ornek": "ferah, ferih"
+},
+{
+"k": "gvy",
+"ar": "غ و ي",
+"a": "azmak, sapmak",
+"n": 22,
+"ornek": "gavi"
+},
+{
+"k": "rb'",
+"ar": "ر ب ع",
+"a": "dört",
+"n": 22,
+"ornek": "erbaa, erbain, murabba"
+},
+{
+"k": "tmm",
+"ar": "ت م م",
+"a": "tamamlamak",
+"n": 22,
+"ornek": "tamam, itmam, mütemmim"
+},
+{
+"k": "trb",
+"ar": "ت ر ب",
+"a": "toprak",
+"n": 22,
+"ornek": "türap, türbe"
+},
+{
+"k": "ht'",
+"ar": "خ ط أ",
+"a": "hata etmek",
+"n": 22,
+"ornek": "hata"
+},
+{
+"k": "şhr",
+"ar": "ش ه ر",
+"a": "ay; duyurmak",
+"n": 21,
+"ornek": "şöhret, meşhur, teşhir"
+},
+{
+"k": "'sr",
+"ar": "أ ث ر",
+"a": "iz; tercih etmek",
+"n": 21,
+"ornek": "eser, asar, tesir"
+},
+{
+"k": "bky",
+"ar": "ب ق ي",
+"a": "kalmak, baki olmak",
+"n": 21,
+"ornek": "beka, baki, bakiye"
+},
+{
+"k": "fty",
+"ar": "ف ت ي",
+"a": "fetva vermek; genç",
+"n": 21,
+"ornek": "fetva, müftü, fütüvvet"
+},
+{
+"k": "hzr",
+"ar": "ح ذ ر",
+"a": "sakınmak, çekinmek",
+"n": 21,
+"ornek": "mahzur"
+},
+{
+"k": "hcr",
+"ar": "ح ج ر",
+"a": "taş; engel",
+"n": 21,
+"ornek": "hücre, hacir, Hicr"
+},
+{
+"k": "hlm",
+"ar": "ح ل م",
+"a": "yumuşak huyluluk; rüya",
+"n": 21,
+"ornek": "halim, ihtilam"
+},
+{
+"k": "hmm",
+"ar": "ح م م",
+"a": "kaynar su; yakın dost",
+"n": 21,
+"ornek": "hamam, humma"
+},
+{
+"k": "hvd",
+"ar": "ه و د",
+"a": "Yahudi olmak; tevbe edip dönmek",
+"n": 21,
+"ornek": "Yahudi"
+},
+{
+"k": "ktm",
+"ar": "ك ت م",
+"a": "gizlemek",
+"n": 21,
+"ornek": "ketum"
+},
+{
+"k": "mny",
+"ar": "م ن ي",
+"a": "temenni etmek; meni",
+"n": 21,
+"ornek": "temenni, meni, Mina"
+},
+{
+"k": "nşr",
+"ar": "ن ش ر",
+"a": "yaymak, diriltmek",
+"n": 21,
+"ornek": "neşir, neşriyat, intişar"
+},
+{
+"k": "snn",
+"ar": "س ن ن",
+"a": "sünnet, yol; yaş; diş",
+"n": 21,
+"ornek": "sünnet"
+},
+{
+"k": "drc",
+"ar": "د ر ج",
+"a": "derece; yavaş yavaş götürmek",
+"n": 20,
+"ornek": "derece, tedricen, derç"
+},
+{
+"k": "fkh",
+"ar": "ف ق ه",
+"a": "derinlemesine anlamak",
+"n": 20,
+"ornek": "fıkıh, fakih"
+},
+{
+"k": "ftr",
+"ar": "ف ط ر",
+"a": "yaratmak; yarmak",
+"n": 20,
+"ornek": "fıtrat, Fâtır, iftar"
+},
+{
+"k": "hzb",
+"ar": "ح ز ب",
+"a": "grup, parti",
+"n": 20,
+"ornek": "hizip"
+},
+{
+"k": "kşf",
+"ar": "ك ش ف",
+"a": "açmak, gidermek",
+"n": 20,
+"ornek": "keşif, keşşaf, inkişaf"
+},
+{
+"k": "l'b",
+"ar": "ل ع ب",
+"a": "oynamak",
+"n": 20,
+"ornek": "la'b"
+},
+{
+"k": "mry",
+"ar": "م ر ي",
+"a": "şüphe etmek, tartışmak",
+"n": 20,
+"ornek": "mirye"
+},
+{
+"k": "nfh",
+"ar": "ن ف خ",
+"a": "üflemek",
+"n": 20,
+"ornek": "nefha"
+},
+{
+"k": "nhl",
+"ar": "ن خ ل",
+"a": "hurma ağacı",
+"n": 20,
+"ornek": "nahl"
+},
+{
+"k": "nz'",
+"ar": "ن ز ع",
+"a": "söküp almak; çekişmek",
+"n": 20,
+"ornek": "niza, münazaa"
+},
+{
+"k": "rbv",
+"ar": "ر ب و",
+"a": "artmak; yetiştirmek",
+"n": 20,
+"ornek": "terbiye, mürebbi"
+},
+{
+"k": "sn'",
+"ar": "ص ن ع",
+"a": "yapmak, sanat",
+"n": 20,
+"ornek": "sanat, masnu, sanayi"
+},
+{
+"k": "snv",
+"ar": "س ن و",
+"a": "yıl",
+"n": 20,
+"ornek": "sene, senevi"
+},
+{
+"k": "bld",
+"ar": "ب ل د",
+"a": "şehir, memleket",
+"n": 19,
+"ornek": "belde, belediye"
+},
+{
+"k": "fkh",
+"ar": "ف ك ه",
+"a": "meyve; neşelenmek",
+"n": 19,
+"ornek": "fakihe"
+},
+{
+"k": "grb",
+"ar": "غ ر ب",
+"a": "batmak (güneş); garip",
+"n": 19,
+"ornek": "garp, garip, gurbet, gurup"
+},
+{
+"k": "rşd",
+"ar": "ر ش د",
+"a": "doğru yolu bulmak",
+"n": 19,
+"ornek": "rüşt, reşit, irşat, mürşit"
+},
+{
+"k": "s'r",
+"ar": "س ع ر",
+"a": "alevlendirmek",
+"n": 19,
+"ornek": "tesir"
+},
+{
+"k": "svr",
+"ar": "ص و ر",
+"a": "şekil vermek; Sur",
+"n": 19,
+"ornek": "suret, tasvir, tasavvur"
+},
+{
+"k": "tl'",
+"ar": "ط ل ع",
+"a": "doğmak, çıkmak; bilgilenmek",
+"n": 19,
+"ornek": "tulu, matla, ıttıla, talih"
+},
+{
+"k": "smn",
+"ar": "ث م ن",
+"a": "sekiz; bedel",
+"n": 19,
+"ornek": "semen (bedel)"
+},
+{
+"k": "dbb",
+"ar": "د ب ب",
+"a": "yürüyen canlı",
+"n": 18,
+"ornek": "Dabbetülarz"
+},
+{
+"k": "fkr",
+"ar": "ف ك ر",
+"a": "düşünmek",
+"n": 18,
+"ornek": "fikir, tefekkür, efkâr"
+},
+{
+"k": "frd",
+"ar": "ف ر ض",
+"a": "farz kılmak, takdir etmek",
+"n": 18,
+"ornek": "farz, fariza, faraza"
+},
+{
+"k": "hsn",
+"ar": "ح ص ن",
+"a": "korunmak, iffetli olmak",
+"n": 18,
+"ornek": "tahassun"
+},
+{
+"k": "ldn",
+"ar": "ل د ن",
+"a": "katında, yanında",
+"n": 18,
+"ornek": "ledün"
+},
+{
+"k": "mkn",
+"ar": "م ك ن",
+"a": "yerleştirmek, imkân vermek",
+"n": 18,
+"ornek": "imkân, mümkün, temkin"
+},
+{
+"k": "mll",
+"ar": "م ل ل",
+"a": "yazdırmak; din",
+"n": 18,
+"ornek": "millet, imla, milel"
+},
+{
+"k": "nfr",
+"ar": "ن ف ر",
+"a": "savaşa çıkmak, uzaklaşmak",
+"n": 18,
+"ornek": "nefer, nefret, nefir"
+},
+{
+"k": "nvb",
+"ar": "ن و ب",
+"a": "yönelmek, Allah'a dönmek",
+"n": 18,
+"ornek": "nöbet"
+},
+{
+"k": "r's",
+"ar": "ر أ س",
+"a": "baş",
+"n": 18,
+"ornek": "reis, riyaset"
+},
+{
+"k": "sbt",
+"ar": "ث ب ت",
+"a": "sabit olmak, sağlamlaştırmak",
+"n": 18,
+"ornek": "sebat, sabit, ispat, tespit"
+},
+{
+"k": "hsm",
+"ar": "خ ص م",
+"a": "davalaşmak",
+"n": 18,
+"ornek": "hasım, husumet, muhasım"
+},
+{
+"k": "şrk",
+"ar": "ش ر ق",
+"a": "doğmak (güneş), parlamak",
+"n": 17,
+"ornek": "şark, Şarki"
+},
+{
+"k": "'vb",
+"ar": "أ و ب",
+"a": "dönmek, yönelmek",
+"n": 17,
+"ornek": "evvâb"
+},
+{
+"k": "bv'",
+"ar": "ب و أ",
+"a": "dönmek; yerleştirmek",
+"n": 17,
+"ornek": "tebvi'e"
+},
+{
+"k": "'vz",
+"ar": "ع و ذ",
+"a": "sığınmak",
+"n": 17,
+"ornek": "maazallah"
+},
+{
+"k": "mdn",
+"ar": "م د ن",
+"a": "şehir",
+"n": 17,
+"ornek": "medeniyet"
+},
+{
+"k": "mn'",
+"ar": "م ن ع",
+"a": "engellemek",
+"n": 17,
+"ornek": "men, mani, memnu, imtina"
+},
+{
+"k": "nkm",
+"ar": "ن ق م",
+"a": "intikam almak",
+"n": 17,
+"ornek": "intikam"
+},
+{
+"k": "rbs",
+"ar": "ر ب ص",
+"a": "beklemek, gözetmek",
+"n": 17,
+"ornek": "terebbüs"
+},
+{
+"k": "sfv",
+"ar": "ص ف و",
+"a": "seçmek, saf kılmak",
+"n": 17,
+"ornek": "safa, Mustafa, ıstıfa"
+},
+{
+"k": "svk",
+"ar": "س و ق",
+"a": "sürmek; bacak; çarşı",
+"n": 17,
+"ornek": "sevk, sevkiyat, saik"
+},
+{
+"k": "svr",
+"ar": "س و ر",
+"a": "tırmanmak; sure, sur",
+"n": 17,
+"ornek": "sure, sur"
+},
+{
+"k": "hş'",
+"ar": "خ ش ع",
+"a": "huşu duymak",
+"n": 17,
+"ornek": "huşu"
+},
+{
+"k": "hff",
+"ar": "خ ف ف",
+"a": "hafif olmak",
+"n": 17,
+"ornek": "hafif, tahfif, istihfaf"
+},
+{
+"k": "z'm",
+"ar": "ز ع م",
+"a": "iddia etmek, sanmak",
+"n": 17,
+"ornek": "zeamet"
+},
+{
+"k": "'ln",
+"ar": "ع ل ن",
+"a": "açığa vurmak, ilan etmek",
+"n": 16,
+"ornek": "ilan, alenen, aleni"
+},
+{
+"k": "'td",
+"ar": "ع ت د",
+"a": "hazırlamak",
+"n": 16,
+"ornek": "atîd"
+},
+{
+"k": "f'd",
+"ar": "ف أ د",
+"a": "kalp, gönül",
+"n": 16,
+"ornek": "fuad"
+},
+{
+"k": "gdv",
+"ar": "غ د و",
+"a": "sabah erken; yarın",
+"n": 16,
+"ornek": "gade"
+},
+{
+"k": "gll",
+"ar": "غ ل ل",
+"a": "kin; zincir; hıyanet",
+"n": 16,
+"ornek": "gıll"
+},
+{
+"k": "hbt",
+"ar": "ح ب ط",
+"a": "boşa gitmek",
+"n": 16,
+"ornek": "habt"
+},
+{
+"k": "chr",
+"ar": "ج ه ر",
+"a": "açıktan söylemek",
+"n": 16,
+"ornek": "cehr"
+},
+{
+"k": "kyl",
+"ar": "ك ي ل",
+"a": "ölçmek",
+"n": 16,
+"ornek": "kile"
+},
+{
+"k": "lbb",
+"ar": "ل ب ب",
+"a": "öz, akıl",
+"n": 16,
+"ornek": "lüp"
+},
+{
+"k": "lhv",
+"ar": "ل ه و",
+"a": "oyalanmak, eğlenmek",
+"n": 16,
+"ornek": "lehv"
+},
+{
+"k": "mhd",
+"ar": "م ه د",
+"a": "döşemek, hazırlamak",
+"n": 16,
+"ornek": "mehd (beşik)"
+},
+{
+"k": "str",
+"ar": "س ط ر",
+"a": "satır yazmak",
+"n": 16,
+"ornek": "satır, esatir"
+},
+{
+"k": "hbs",
+"ar": "خ ب ث",
+"a": "pis olmak",
+"n": 16,
+"ornek": "habis, habaset"
+},
+{
+"k": "hvn",
+"ar": "خ و ن",
+"a": "hıyanet etmek",
+"n": 16,
+"ornek": "hıyanet, hain"
+},
+{
+"k": "şkk",
+"ar": "ش ك ك",
+"a": "şüphe etmek",
+"n": 15,
+"ornek": "şek, meşkûk"
+},
+{
+"k": "bd'",
+"ar": "ب د أ",
+"a": "başlamak, yaratmaya başlamak",
+"n": 15,
+"ornek": "iptida, iptidai, mebde, bidayet"
+},
+{
+"k": "by'",
+"ar": "ب ي ع",
+"a": "satmak; biat etmek",
+"n": 15,
+"ornek": "biat, mübayaa, bayi"
+},
+{
+"k": "hrc",
+"ar": "ح ر ج",
+"a": "güçlük, darlık",
+"n": 15,
+"ornek": "harec"
+},
+{
+"k": "hrr",
+"ar": "ح ر ر",
+"a": "sıcaklık; hür; ipek",
+"n": 15,
+"ornek": "hararet, hür, hürriyet, harir"
+},
+{
+"k": "kff",
+"ar": "ك ف ف",
+"a": "alıkoymak, men etmek",
+"n": 15,
+"ornek": "keff"
+},
+{
+"k": "mtr",
+"ar": "م ط ر",
+"a": "yağmur yağdırmak",
+"n": 15,
+"ornek": "matar"
+},
+{
+"k": "rkb",
+"ar": "ر ك ب",
+"a": "binmek",
+"n": 15,
+"ornek": "merkep, mürekkep, terkip"
+},
+{
+"k": "smm",
+"ar": "ص م م",
+"a": "sağır olmak",
+"n": 15,
+"ornek": "esamm"
+},
+{
+"k": "svm",
+"ar": "س و م",
+"a": "salmak, nişanlamak",
+"n": 15,
+"ornek": "sima"
+},
+{
+"k": "'şv",
+"ar": "ع ش و",
+"a": "akşam; görmemek",
+"n": 14,
+"ornek": "yatsı (işa)"
+},
+{
+"k": "'tv",
+"ar": "ع ط و",
+"a": "vermek",
+"n": 14,
+"ornek": "ata, ita"
+},
+{
+"k": "fkr",
+"ar": "ف ق ر",
+"a": "yoksulluk",
+"n": 14,
+"ornek": "fakir, fakr, fukara"
+},
+{
+"k": "hrs",
+"ar": "ح ر ث",
+"a": "ekin ekmek",
+"n": 14,
+"ornek": "hars"
+},
+{
+"k": "lvm",
+"ar": "ل و م",
+"a": "kınamak",
+"n": 14,
+"ornek": "melamet, melami"
+},
+{
+"k": "rcm",
+"ar": "ر ج م",
+"a": "taşlamak",
+"n": 14,
+"ornek": "recim"
+},
+{
+"k": "rsv",
+"ar": "ر س و",
+"a": "sabitlemek, demirlemek",
+"n": 14,
+"ornek": "revasi"
+},
+{
+"k": "sff",
+"ar": "ص ف ف",
+"a": "saf, sıra",
+"n": 14,
+"ornek": "saf"
+},
+{
+"k": "svm",
+"ar": "ص و م",
+"a": "oruç tutmak",
+"n": 14,
+"ornek": "savm"
+},
+{
+"k": "svy",
+"ar": "ث و ي",
+"a": "kalmak, konaklamak",
+"n": 14,
+"ornek": "mesva"
+},
+{
+"k": "vlc",
+"ar": "و ل ج",
+"a": "girmek, sokmak",
+"n": 14,
+"ornek": "vulüc"
+},
+{
+"k": "vsf",
+"ar": "و ص ف",
+"a": "nitelemek",
+"n": 14,
+"ornek": "vasıf, sıfat, tavsif, mevsuf"
+},
+{
+"k": "zr'",
+"ar": "ز ر ع",
+"a": "ekmek",
+"n": 14,
+"ornek": "ziraat, zirai"
+},
+{
+"k": "şhv",
+"ar": "ش ه و",
+"a": "arzulamak, iştah duymak",
+"n": 13,
+"ornek": "şehvet, iştiha, müştehi"
+},
+{
+"k": "'by",
+"ar": "أ ب ي",
+"a": "kabul etmemek, diretmek",
+"n": 13,
+"ornek": "ibâ"
+},
+{
+"k": "bgt",
+"ar": "ب غ ت",
+"a": "ansızın",
+"n": 13,
+"ornek": "bagteten"
+},
+{
+"k": "dyk",
+"ar": "ض ي ق",
+"a": "daralmak, sıkılmak",
+"n": 13,
+"ornek": "tazyik"
+},
+{
+"k": "'sm",
+"ar": "ع ص م",
+"a": "korumak, sımsıkı tutunmak",
+"n": 13,
+"ornek": "ismet, masum, Asım"
+},
+{
+"k": "fdy",
+"ar": "ف د ي",
+"a": "fidye vermek, feda etmek",
+"n": 13,
+"ornek": "fidye, feda, fedai"
+},
+{
+"k": "fvh",
+"ar": "ف و ه",
+"a": "ağız",
+"n": 13,
+"ornek": "efvah"
+},
+{
+"k": "glm",
+"ar": "غ ل م",
+"a": "oğlan, genç",
+"n": 13,
+"ornek": "gulam"
+},
+{
+"k": "glz",
+"ar": "غ ل ظ",
+"a": "kaba, katı olmak",
+"n": 13,
+"ornek": "galiz"
+},
+{
+"k": "hlf",
+"ar": "ح ل ف",
+"a": "yemin etmek",
+"n": 13,
+"ornek": "tahlif"
+},
+{
+"k": "hvr",
+"ar": "ح و ر",
+"a": "dönmek; konuşmak",
+"n": 13,
+"ornek": "havari, huri, muhavere, mihver"
+},
+{
+"k": "cld",
+"ar": "ج ل د",
+"a": "deri; kırbaçlamak",
+"n": 13,
+"ornek": "cilt, celadet, mücellit"
+},
+{
+"k": "cvr",
+"ar": "ج و ر",
+"a": "komşu olmak, himaye etmek",
+"n": 13,
+"ornek": "civar, mücavir"
+},
+{
+"k": "ncm",
+"ar": "ن ج م",
+"a": "yıldız",
+"n": 13,
+"ornek": "müneccim"
+},
+{
+"k": "nsh",
+"ar": "ن ص ح",
+"a": "öğüt vermek",
+"n": 13,
+"ornek": "nasihat"
+},
+{
+"k": "knt",
+"ar": "ق ن ت",
+"a": "itaat etmek",
+"n": 13,
+"ornek": "kunut"
+},
+{
+"k": "krd",
+"ar": "ق ر ض",
+"a": "borç vermek; kesip geçmek",
+"n": 13,
+"ornek": "ikraz"
+},
+{
+"k": "r'f",
+"ar": "ر أ ف",
+"a": "şefkat",
+"n": 13,
+"ornek": "Rafet"
+},
+{
+"k": "rk'",
+"ar": "ر ك ع",
+"a": "rükû etmek",
+"n": 13,
+"ornek": "rükû, rekât"
+},
+{
+"k": "sgr",
+"ar": "ص غ ر",
+"a": "küçük olmak",
+"n": 13,
+"ornek": "asgari, tasgir"
+},
+{
+"k": "syh",
+"ar": "ص ي ح",
+"a": "çığlık, korkunç ses",
+"n": 13,
+"ornek": "sayha"
+},
+{
+"k": "tmn",
+"ar": "ط م ن",
+"a": "içi rahat etmek",
+"n": 13,
+"ornek": "itminan, mutmain"
+},
+{
+"k": "vkt",
+"ar": "و ق ت",
+"a": "vakit belirlemek",
+"n": 13,
+"ornek": "vakit, muvakkat, mevkut"
+},
+{
+"k": "hll",
+"ar": "خ ل ل",
+"a": "dostluk; ara",
+"n": 13,
+"ornek": "halel, ihlal"
+},
+{
+"k": "hzn",
+"ar": "خ ز ن",
+"a": "hazine",
+"n": 13,
+"ornek": "hazine, mahzen, hazinedar"
+},
+{
+"k": "y's",
+"ar": "ي أ س",
+"a": "ümitsizliğe düşmek",
+"n": 13,
+"ornek": "yeis, meyus"
+},
+{
+"k": "şbh",
+"ar": "ش ب ه",
+"a": "benzemek, benzer olmak",
+"n": 12,
+"ornek": "şüphe, teşbih"
+},
+{
+"k": "şml",
+"ar": "ش م ل",
+"a": "kapsamak; sol yan",
+"n": 12,
+"ornek": "şümul, şimal, şamil"
+},
+{
+"k": "şkv",
+"ar": "ش ق و",
+"a": "bedbaht olmak",
+"n": 12,
+"ornek": "şaki, eşkıya"
+},
+{
+"k": "şy'",
+"ar": "ش ي ع",
+"a": "yayılmak; taraftar",
+"n": 12,
+"ornek": "şia, şayia"
+},
+{
+"k": "bkr",
+"ar": "ب ك ر",
+"a": "sabah erkeni; bakire",
+"n": 12,
+"ornek": "bikir, bakire, bekâret"
+},
+{
+"k": "bhl",
+"ar": "ب خ ل",
+"a": "cimrilik etmek",
+"n": 12,
+"ornek": "buhl"
+},
+{
+"k": "byd",
+"ar": "ب ي ض",
+"a": "beyaz olmak; yumurta",
+"n": 12,
+"ornek": "beyaz, beyzi"
+},
+{
+"k": "drk",
+"ar": "د ر ك",
+"a": "yetişmek, kavramak",
+"n": 12,
+"ornek": "idrak, derk, tedarik, müdrik"
+},
+{
+"k": "'zr",
+"ar": "ع ذ ر",
+"a": "özür dilemek",
+"n": 12,
+"ornek": "özür, mazeret, mazur, itizar"
+},
+{
+"k": "'sr",
+"ar": "ع س ر",
+"a": "güçlük",
+"n": 12,
+"ornek": "usr"
+},
+{
+"k": "'sv",
+"ar": "ع ص و",
+"a": "asa, değnek",
+"n": 12,
+"ornek": "asa"
+},
+{
+"k": "hnf",
+"ar": "ح ن ف",
+"a": "hakka yönelmek",
+"n": 12,
+"ornek": "hanefi"
+},
+{
+"k": "hsr",
+"ar": "ح س ر",
+"a": "hasret çekmek, yorulmak",
+"n": 12,
+"ornek": "hasret, tahassür"
+},
+{
+"k": "cby",
+"ar": "ج ب ي",
+"a": "seçmek; toplamak",
+"n": 12,
+"ornek": "içtiba"
+},
+{
+"k": "chd",
+"ar": "ج ح د",
+"a": "inkâr etmek",
+"n": 12,
+"ornek": "cuhud"
+},
+{
+"k": "knn",
+"ar": "ك ن ن",
+"a": "gizlemek, saklamak",
+"n": 12,
+"ornek": "meknun"
+},
+{
+"k": "lhm",
+"ar": "ل ح م",
+"a": "et",
+"n": 12,
+"ornek": "lahmacun, lehim"
+},
+{
+"k": "nbz",
+"ar": "ن ب ذ",
+"a": "atmak, bırakmak",
+"n": 12,
+"ornek": "nebz"
+},
+{
+"k": "ntf",
+"ar": "ن ط ف",
+"a": "meni damlası",
+"n": 12,
+"ornek": "nutfe"
+},
+{
+"k": "ntk",
+"ar": "ن ط ق",
+"a": "konuşmak",
+"n": 12,
+"ornek": "nutuk, mantık, istintak"
+},
+{
+"k": "nyl",
+"ar": "ن ي ل",
+"a": "ele geçirmek, erişmek",
+"n": 12,
+"ornek": "nail"
+},
+{
+"k": "rhb",
+"ar": "ر ه ب",
+"a": "korkmak",
+"n": 12,
+"ornek": "ruhban, rahip"
+},
+{
+"k": "sfr",
+"ar": "س ف ر",
+"a": "yolculuk; aydınlanmak; kitap",
+"n": 12,
+"ornek": "sefer, misafir, sefir"
+},
+{
+"k": "scn",
+"ar": "س ج ن",
+"a": "hapsetmek",
+"n": 12,
+"ornek": "sicn"
+},
+{
+"k": "slk",
+"ar": "س ل ك",
+"a": "girmek, sokmak",
+"n": 12,
+"ornek": "sülük, meslek, salik"
+},
+{
+"k": "tm'",
+"ar": "ط م ع",
+"a": "tamah etmek, ümit etmek",
+"n": 12,
+"ornek": "tamah, tamahkâr"
+},
+{
+"k": "tyn",
+"ar": "ط ي ن",
+"a": "çamur",
+"n": 12,
+"ornek": "tin, tıynet"
+},
+{
+"k": "vdy",
+"ar": "و د ي",
+"a": "vadi; diyet",
+"n": 12,
+"ornek": "vadi, diyet"
+},
+{
+"k": "vsl",
+"ar": "و ص ل",
+"a": "ulaşmak, ulaştırmak",
+"n": 12,
+"ornek": "vasıl, visal, vuslat, ittisal"
+},
+{
+"k": "hrr",
+"ar": "خ ر ر",
+"a": "yere kapanmak",
+"n": 12,
+"ornek": "harr"
+},
+{
+"k": "htb",
+"ar": "خ ط ب",
+"a": "hitap etmek",
+"n": 12,
+"ornek": "hitap, hutbe, hatip, muhatap"
+},
+{
+"k": "hvd",
+"ar": "خ و ض",
+"a": "boş söze dalmak",
+"n": 12,
+"ornek": "havz (dalma)"
+},
+{
+"k": "şfk",
+"ar": "ش ف ق",
+"a": "korkup titremek, acımak",
+"n": 11,
+"ornek": "şefkat, müşfik, şafak"
+},
+{
+"k": "'yd",
+"ar": "أ ي د",
+"a": "desteklemek, güçlendirmek",
+"n": 11,
+"ornek": "teyit, müeyyide"
+},
+{
+"k": "'nb",
+"ar": "ع ن ب",
+"a": "üzüm",
+"n": 11,
+"ornek": "ineb"
+},
+{
+"k": "'vn",
+"ar": "ع و ن",
+"a": "yardım etmek",
+"n": 11,
+"ornek": "iane, muavin, teavün, muavenet"
+},
+{
+"k": "f'y",
+"ar": "ف أ ي",
+"a": "topluluk, grup",
+"n": 11,
+"ornek": "fie"
+},
+{
+"k": "frr",
+"ar": "ف ر ر",
+"a": "kaçmak",
+"n": 11,
+"ornek": "firar, firari"
+},
+{
+"k": "gmm",
+"ar": "غ م م",
+"a": "tasa, keder; bulut",
+"n": 11,
+"ornek": "gam"
+},
+{
+"k": "gyz",
+"ar": "غ ي ظ",
+"a": "öfkelendirmek",
+"n": 11,
+"ornek": "gayz"
+},
+{
+"k": "hrb",
+"ar": "ح ر ب",
+"a": "savaşmak",
+"n": 11,
+"ornek": "harp, mihrap, muharebe, harbi"
+},
+{
+"k": "hsy",
+"ar": "ح ص ي",
+"a": "saymak, kuşatmak",
+"n": 11,
+"ornek": "ihsa"
+},
+{
+"k": "cml",
+"ar": "ج م ل",
+"a": "güzellik; deve",
+"n": 11,
+"ornek": "cemal, cemil, cümle"
+},
+{
+"k": "lgv",
+"ar": "ل غ و",
+"a": "boş söz",
+"n": 11,
+"ornek": "lağıv, ilga, lügat, lağvetmek"
+},
+{
+"k": "ksr",
+"ar": "ق ص ر",
+"a": "kısaltmak; köşk",
+"n": 11,
+"ornek": "kasır, kusur, taksir, maksure"
+},
+{
+"k": "rd'",
+"ar": "ر ض ع",
+"a": "emzirmek",
+"n": 11,
+"ornek": "rada"
+},
+{
+"k": "sbb",
+"ar": "س ب ب",
+"a": "sövmek; sebep",
+"n": 11,
+"ornek": "sebep, esbap, müsebbip"
+},
+{
+"k": "s'k",
+"ar": "ص ع ق",
+"a": "yıldırım; bayılmak",
+"n": 11,
+"ornek": "saika"
+},
+{
+"k": "sfh",
+"ar": "س ف ه",
+"a": "beyinsiz olmak",
+"n": 11,
+"ornek": "sefih, sefahat"
+},
+{
+"k": "shb",
+"ar": "س ح ب",
+"a": "sürüklemek; bulut",
+"n": 11,
+"ornek": "sehab"
+},
+{
+"k": "tb'",
+"ar": "ط ب ع",
+"a": "mühürlemek; tabiat",
+"n": 11,
+"ornek": "tab, tabiat, tabii, matbaa"
+},
+{
+"k": "trf",
+"ar": "ط ر ف",
+"a": "göz; kenar",
+"n": 11,
+"ornek": "taraf, etraf"
+},
+{
+"k": "trk",
+"ar": "ط ر ق",
+"a": "yol; gece gelen",
+"n": 11,
+"ornek": "tarik, tarikat, Tarık"
+},
+{
+"k": "tvr",
+"ar": "ط و ر",
+"a": "dağ; aşama",
+"n": 11,
+"ornek": "Tur, tavır, Tur-i Sina"
+},
+{
+"k": "vk'",
+"ar": "و ك أ",
+"a": "dayanmak, yaslanmak",
+"n": 11,
+"ornek": "müttekâ"
+},
+{
+"k": "vkd",
+"ar": "و ق د",
+"a": "tutuşturmak",
+"n": 11,
+"ornek": "vekud"
+},
+{
+"k": "vrd",
+"ar": "و ر د",
+"a": "gelmek, varmak",
+"n": 11,
+"ornek": "vürut, virt, varit, varidat"
+},
+{
+"k": "ymm",
+"ar": "ي م م",
+"a": "yönelmek; deniz",
+"n": 11,
+"ornek": "yem, teyemmüm"
+},
+{
+"k": "zbr",
+"ar": "ز ب ر",
+"a": "kitap, sahife; demir parçası",
+"n": 11,
+"ornek": "zebur"
+},
+{
+"k": "'sl",
+"ar": "أ ص ل",
+"a": "kök, asıl; akşam üstü",
+"n": 10,
+"ornek": "asıl, usul, asalet, asil"
+},
+{
+"k": "btş",
+"ar": "ب ط ش",
+"a": "şiddetle yakalamak",
+"n": 10,
+"ornek": "batş"
+},
+{
+"k": "df'",
+"ar": "د ف ع",
+"a": "itmek, savunmak",
+"n": 10,
+"ornek": "def, defi, müdafaa"
+},
+{
+"k": "dhk",
+"ar": "ض ح ك",
+"a": "gülmek",
+"n": 10,
+"ornek": "dahk"
+},
+{
+"k": "dmr",
+"ar": "د م ر",
+"a": "helak etmek",
+"n": 10,
+"ornek": "tedmir"
+},
+{
+"k": "dmv",
+"ar": "د م و",
+"a": "kan",
+"n": 10,
+"ornek": "dem, demevi"
+},
+{
+"k": "dy'",
+"ar": "ض ي ع",
+"a": "zayi etmek",
+"n": 10,
+"ornek": "zayi, zayiat"
+},
+{
+"k": "'tv",
+"ar": "ع ت و",
+"a": "azmak, kabalık",
+"n": 10,
+"ornek": "utüvv"
+},
+{
+"k": "'zl",
+"ar": "ع ز ل",
+"a": "ayırmak, uzaklaşmak",
+"n": 10,
+"ornek": "azil, uzlet, mutezile"
+},
+{
+"k": "hyk",
+"ar": "ح ي ق",
+"a": "kuşatmak (azap)",
+"n": 10,
+"ornek": "hâka"
+},
+{
+"k": "cbr",
+"ar": "ج ب ر",
+"a": "zorlamak, güç",
+"n": 10,
+"ornek": "cebbar, cebir, cebren, icbar"
+},
+{
+"k": "cdd",
+"ar": "ج د د",
+"a": "yeni; ata; ciddi",
+"n": 10,
+"ornek": "cedit, cet, tecdit, ciddi"
+},
+{
+"k": "kfl",
+"ar": "ك ف ل",
+"a": "kefil olmak, bakımını üstlenmek",
+"n": 10,
+"ornek": "kefil, kefalet, Zülkifl"
+},
+{
+"k": "m'y",
+"ar": "م أ ي",
+"a": "yüz (sayı)",
+"n": 10,
+"ornek": "miat"
+},
+{
+"k": "mlv",
+"ar": "م ل و",
+"a": "mühlet vermek",
+"n": 10,
+"ornek": "imla (mühlet)"
+},
+{
+"k": "nks",
+"ar": "ن ق ص",
+"a": "eksiltmek",
+"n": 10,
+"ornek": "noksan, nakıs, tenkis"
+},
+{
+"k": "kds",
+"ar": "ق د س",
+"a": "kutsamak",
+"n": 10,
+"ornek": "mukaddes, takdis"
+},
+{
+"k": "khr",
+"ar": "ق ه ر",
+"a": "kahretmek, ezmek",
+"n": 10,
+"ornek": "kahır, kahhar, kahir"
+},
+{
+"k": "r'y",
+"ar": "ر ع ي",
+"a": "gütmek, gözetmek",
+"n": 10,
+"ornek": "riayet, reaya, mera"
+},
+{
+"k": "rhk",
+"ar": "ر ه ق",
+"a": "kaplamak, zorlamak",
+"n": 10,
+"ornek": "rehak"
+},
+{
+"k": "rcs",
+"ar": "ر ج س",
+"a": "pislik",
+"n": 10,
+"ornek": "rics"
+},
+{
+"k": "rcz",
+"ar": "ر ج ز",
+"a": "azap; pislik",
+"n": 10,
+"ornek": "ricz"
+},
+{
+"k": "sfl",
+"ar": "س ف ل",
+"a": "aşağı",
+"n": 10,
+"ornek": "süfli, sefil"
+},
+{
+"k": "svd",
+"ar": "س و د",
+"a": "siyah olmak; efendi",
+"n": 10,
+"ornek": "seyit, sevda"
+},
+{
+"k": "tvl",
+"ar": "ط و ل",
+"a": "uzun olmak",
+"n": 10,
+"ornek": "tul"
+},
+{
+"k": "zlf",
+"ar": "ز ل ف",
+"a": "yaklaştırmak",
+"n": 10,
+"ornek": "zülfa"
+},
+{
+"k": "zyl",
+"ar": "ز ي ل",
+"a": "ayrılmak, durmak",
+"n": 10,
+"ornek": "zâle (mâ zâle)"
+},
+{
+"k": "zbh",
+"ar": "ذ ب ح",
+"a": "boğazlamak, kurban kesmek",
+"n": 9,
+"ornek": "mezbaha"
+},
+{
+"k": "bkr",
+"ar": "ب ق ر",
+"a": "inek, sığır",
+"n": 9,
+"ornek": "bakara"
+},
+{
+"k": "brz",
+"ar": "ب ر ز",
+"a": "ortaya çıkmak",
+"n": 9,
+"ornek": "bariz, ibraz, mübareze"
+},
+{
+"k": "bss",
+"ar": "ب ث ث",
+"a": "yaymak, dağıtmak",
+"n": 9,
+"ornek": "bess"
+},
+{
+"k": "dvm",
+"ar": "د و م",
+"a": "devam etmek, sürmek",
+"n": 9,
+"ornek": "devam, daim, müdavim, idame"
+},
+{
+"k": "'br",
+"ar": "ع ب ر",
+"a": "geçmek; ibret almak",
+"n": 9,
+"ornek": "ibret, tabir, ibare, itibar"
+},
+{
+"k": "'kf",
+"ar": "ع ك ف",
+"a": "bir yere kapanıp kalmak",
+"n": 9,
+"ornek": "itikâf, Âkif"
+},
+{
+"k": "'nk",
+"ar": "ع ن ق",
+"a": "boyun",
+"n": 9,
+"ornek": "anka"
+},
+{
+"k": "'rc",
+"ar": "ع ر ج",
+"a": "yükselmek, çıkmak",
+"n": 9,
+"ornek": "miraç"
+},
+{
+"k": "'vc",
+"ar": "ع و ج",
+"a": "eğrilik",
+"n": 9,
+"ornek": "ivec"
+},
+{
+"k": "'vm",
+"ar": "ع و م",
+"a": "yıl",
+"n": 9,
+"ornek": "avam"
+},
+{
+"k": "'zm",
+"ar": "ع ز م",
+"a": "azmetmek, kesin karar vermek",
+"n": 9,
+"ornek": "azim, azimet, azmetmek"
+},
+{
+"k": "fdd",
+"ar": "ف ض ض",
+"a": "dağılmak; gümüş",
+"n": 9,
+"ornek": "fıdda"
+},
+{
+"k": "frc",
+"ar": "ف ر ج",
+"a": "yarık, açıklık; avret yeri, iffet",
+"n": 9,
+"ornek": "ferç"
+},
+{
+"k": "fyd",
+"ar": "ف ي ض",
+"a": "taşmak, akmak",
+"n": 9,
+"ornek": "feyiz, feyezan, feyyaz"
+},
+{
+"k": "gnm",
+"ar": "غ ن م",
+"a": "ganimet almak; koyun",
+"n": 9,
+"ornek": "ganimet, iğtinam"
+},
+{
+"k": "hly",
+"ar": "ح ل ي",
+"a": "süslemek",
+"n": 9,
+"ornek": "hilye"
+},
+{
+"k": "hmm",
+"ar": "ه م م",
+"a": "niyetlenmek, kaygılanmak",
+"n": 9,
+"ornek": "himmet, mühim, ehemmiyet"
+},
+{
+"k": "hrk",
+"ar": "ح ر ق",
+"a": "yakmak",
+"n": 9,
+"ornek": "muhrik"
+},
+{
+"k": "knz",
+"ar": "ك ن ز",
+"a": "hazine biriktirmek",
+"n": 9,
+"ornek": "kenz"
+},
+{
+"k": "lvn",
+"ar": "ل و ن",
+"a": "renk",
+"n": 9,
+"ornek": "elvan"
+},
+{
+"k": "nkd",
+"ar": "ن ق ض",
+"a": "bozmak",
+"n": 9,
+"ornek": "nakız, tenakuz"
+},
+{
+"k": "nvm",
+"ar": "ن و م",
+"a": "uyumak",
+"n": 9,
+"ornek": "nevm"
+},
+{
+"k": "kzf",
+"ar": "ق ذ ف",
+"a": "atmak, fırlatmak",
+"n": 9,
+"ornek": "kazf"
+},
+{
+"k": "kbd",
+"ar": "ق ب ض",
+"a": "tutmak, kabzetmek, kısmak",
+"n": 9,
+"ornek": "kabız, kabza, makbuz"
+},
+{
+"k": "rmy",
+"ar": "ر م ي",
+"a": "atmak",
+"n": 9,
+"ornek": "mermi, rami"
+},
+{
+"k": "sbt",
+"ar": "س ب ت",
+"a": "cumartesi; dinlenmek",
+"n": 9,
+"ornek": "sebt"
+},
+{
+"k": "s'd",
+"ar": "ص ع د",
+"a": "yükselmek",
+"n": 9,
+"ornek": "suut"
+},
+{
+"k": "shf",
+"ar": "ص ح ف",
+"a": "sayfa, kitap",
+"n": 9,
+"ornek": "sahife, mushaf, sahaf"
+},
+{
+"k": "srk",
+"ar": "س ر ق",
+"a": "çalmak",
+"n": 9,
+"ornek": "sirkat"
+},
+{
+"k": "tcr",
+"ar": "ت ج ر",
+"a": "ticaret yapmak",
+"n": 9,
+"ornek": "ticaret, tacir, ticari"
+},
+{
+"k": "vhn",
+"ar": "و ه ن",
+"a": "zayıf düşmek",
+"n": 9,
+"ornek": "vehn"
+},
+{
+"k": "vkr",
+"ar": "و ق ر",
+"a": "saygı göstermek; ağırlık",
+"n": 9,
+"ornek": "vakar, vakur"
+},
+{
+"k": "hyl",
+"ar": "خ ي ل",
+"a": "hayal etmek; at",
+"n": 9,
+"ornek": "hayal, tahayyül, muhayyile"
+},
+{
+"k": "zny",
+"ar": "ز ن ي",
+"a": "zina etmek",
+"n": 9,
+"ornek": "zina"
+},
+{
+"k": "zyg",
+"ar": "ز ي غ",
+"a": "sapmak, kaymak",
+"n": 9,
+"ornek": "zeyg"
+},
+{
+"k": "bht",
+"ar": "ب ه ت",
+"a": "şaşırmak; iftira",
+"n": 8,
+"ornek": "bühtan"
+},
+{
+"k": "brhn",
+"ar": "ب ر ه ن",
+"a": "kesin delil",
+"n": 8,
+"ornek": "burhan"
+},
+{
+"k": "dll",
+"ar": "د ل ل",
+"a": "yol göstermek, delalet etmek",
+"n": 8,
+"ornek": "delil, delalet, istidlal"
+},
+{
+"k": "dr'",
+"ar": "ض ر ع",
+"a": "yalvarmak, boyun eğmek",
+"n": 8,
+"ornek": "tazarru"
+},
+{
+"k": "'kr",
+"ar": "ع ق ر",
+"a": "topal etmek; kısır",
+"n": 8,
+"ornek": "akir"
+},
+{
+"k": "'yş",
+"ar": "ع ي ش",
+"a": "yaşamak, geçim",
+"n": 8,
+"ornek": "maişet, maaş, Ayşe"
+},
+{
+"k": "frt",
+"ar": "ف ر ط",
+"a": "aşırı gitmek, ihmal etmek",
+"n": 8,
+"ornek": "ifrat, tefrit, müfrit"
+},
+{
+"k": "gbr",
+"ar": "غ ب ر",
+"a": "toz; geride kalan",
+"n": 8,
+"ornek": "gubar"
+},
+{
+"k": "hbt",
+"ar": "ه ب ط",
+"a": "inmek",
+"n": 8,
+"ornek": "hubut"
+},
+{
+"k": "hcb",
+"ar": "ح ج ب",
+"a": "perde, örtü",
+"n": 8,
+"ornek": "hicap, mahcup"
+},
+{
+"k": "klf",
+"ar": "ك ل ف",
+"a": "yükümlü kılmak",
+"n": 8,
+"ornek": "teklif, mükellef, tekellüf, külfet"
+},
+{
+"k": "ltf",
+"ar": "ل ط ف",
+"a": "nazik olmak, ince davranmak",
+"n": 8,
+"ornek": "lütuf, latif, letafet, latife"
+},
+{
+"k": "kbr",
+"ar": "ق ب ر",
+"a": "kabir",
+"n": 8,
+"ornek": "kabir, makber"
+},
+{
+"k": "rgb",
+"ar": "ر غ ب",
+"a": "rağbet etmek",
+"n": 8,
+"ornek": "rağbet, Rağıp, mergup"
+},
+{
+"k": "rcf",
+"ar": "ر ج ف",
+"a": "sarsılmak",
+"n": 8,
+"ornek": "recfe"
+},
+{
+"k": "sfh",
+"ar": "ص ف ح",
+"a": "affetmek, yüz çevirmek",
+"n": 8,
+"ornek": "safha"
+},
+{
+"k": "slb",
+"ar": "ص ل ب",
+"a": "asmak (çarmıha); bel kemiği",
+"n": 8,
+"ornek": "salip, sulp"
+},
+{
+"k": "slf",
+"ar": "س ل ف",
+"a": "geçmiş olmak, önceden göndermek",
+"n": 8,
+"ornek": "selef, eslaf"
+},
+{
+"k": "skt",
+"ar": "س ق ط",
+"a": "düşmek",
+"n": 8,
+"ornek": "sukut, sakıt"
+},
+{
+"k": "sry",
+"ar": "س ر ي",
+"a": "gece yürümek",
+"n": 8,
+"ornek": "sâri"
+},
+{
+"k": "stt",
+"ar": "س ت ت",
+"a": "altı",
+"n": 8,
+"ornek": "sitte"
+},
+{
+"k": "svt",
+"ar": "ص و ت",
+"a": "ses",
+"n": 8,
+"ornek": "savt"
+},
+{
+"k": "trf",
+"ar": "ت ر ف",
+"a": "bolluk içinde şımarmak",
+"n": 8,
+"ornek": "mütref"
+},
+{
+"k": "vbl",
+"ar": "و ب ل",
+"a": "vebal; sağanak",
+"n": 8,
+"ornek": "vebal"
+},
+{
+"k": "hdr",
+"ar": "خ ض ر",
+"a": "yeşil olmak",
+"n": 8,
+"ornek": "Hızır, Hıdrellez"
+},
+{
+"k": "hms",
+"ar": "خ م س",
+"a": "beş",
+"n": 8,
+"ornek": "hamse, humus, hamsin, muhammes"
+},
+{
+"k": "hsf",
+"ar": "خ س ف",
+"a": "yere geçirmek",
+"n": 8,
+"ornek": "husuf"
+},
+{
+"k": "htm",
+"ar": "خ ت م",
+"a": "mühürlemek",
+"n": 8,
+"ornek": "hatim, hitam, hatime"
+},
+{
+"k": "hvl",
+"ar": "خ و ل",
+"a": "vermek; dayı",
+"n": 8,
+"ornek": "hala"
+},
+{
+"k": "'sv",
+"ar": "أ س و",
+"a": "örnek; üzülmek",
+"n": 7,
+"ornek": "üsve (örnek)"
+},
+{
+"k": "bd'",
+"ar": "ب ض ع",
+"a": "sermaye, mal; birkaç",
+"n": 7,
+"ornek": "bidâa (sermaye)"
+},
+{
+"k": "b'l",
+"ar": "ب ع ل",
+"a": "koca, eş; Baal",
+"n": 7,
+"ornek": "Ba'l (put)"
+},
+{
+"k": "bky",
+"ar": "ب ك ي",
+"a": "ağlamak",
+"n": 7,
+"ornek": "büka"
+},
+{
+"k": "brc",
+"ar": "ب ر ج",
+"a": "burç; süslenip açılmak",
+"n": 7,
+"ornek": "burç"
+},
+{
+"k": "bhs",
+"ar": "ب خ س",
+"a": "eksik vermek",
+"n": 7,
+"ornek": "bahs (eksik)"
+},
+{
+"k": "dhv",
+"ar": "ض ح و",
+"a": "kuşluk vakti",
+"n": 7,
+"ornek": "duha"
+},
+{
+"k": "dkk",
+"ar": "د ك ك",
+"a": "dümdüz etmek, yıkmak",
+"n": 7,
+"ornek": "dekk"
+},
+{
+"k": "'lk",
+"ar": "ع ل ق",
+"a": "asılmak; kan pıhtısı",
+"n": 7,
+"ornek": "alaka, muallak, taalluk"
+},
+{
+"k": "'md",
+"ar": "ع م د",
+"a": "kasıt; direk",
+"n": 7,
+"ornek": "amut, amudi, taammüt"
+},
+{
+"k": "'mh",
+"ar": "ع م ه",
+"a": "bocalamak, kör gibi dolaşmak",
+"n": 7,
+"ornek": "amh"
+},
+{
+"k": "'kd",
+"ar": "ع ق د",
+"a": "düğümlemek, akit yapmak",
+"n": 7,
+"ornek": "akit, ukde, akide"
+},
+{
+"k": "'sf",
+"ar": "ع ص ف",
+"a": "şiddetle esmek",
+"n": 7,
+"ornek": "asıf"
+},
+{
+"k": "fy'",
+"ar": "ف ي أ",
+"a": "dönmek; savaşsız ganimet",
+"n": 7,
+"ornek": "fey"
+},
+{
+"k": "grf",
+"ar": "غ ر ف",
+"a": "avuçlamak; oda",
+"n": 7,
+"ornek": "gurfe"
+},
+{
+"k": "hbl",
+"ar": "ح ب ل",
+"a": "ip; damar",
+"n": 7,
+"ornek": "habl"
+},
+{
+"k": "hzz",
+"ar": "ح ظ ظ",
+"a": "pay, nasip",
+"n": 7,
+"ornek": "haz"
+},
+{
+"k": "mks",
+"ar": "م ك ث",
+"a": "kalmak, beklemek",
+"n": 7,
+"ornek": "mekse"
+},
+{
+"k": "mvc",
+"ar": "م و ج",
+"a": "dalgalanmak",
+"n": 7,
+"ornek": "temevvüç"
+},
+{
+"k": "ndm",
+"ar": "ن د م",
+"a": "pişman olmak",
+"n": 7,
+"ornek": "nedamet, nadim, nedim"
+},
+{
+"k": "nks",
+"ar": "ن ك ث",
+"a": "bozmak (ahit)",
+"n": 7,
+"ornek": "nekis"
+},
+{
+"k": "nsf",
+"ar": "ن ص ف",
+"a": "yarı",
+"n": 7,
+"ornek": "nısıf, insaf"
+},
+{
+"k": "nsk",
+"ar": "ن س ك",
+"a": "ibadet, kurban",
+"n": 7,
+"ornek": "nüsük"
+},
+{
+"k": "nvk",
+"ar": "ن و ق",
+"a": "dişi deve",
+"n": 7,
+"ornek": "nâka"
+},
+{
+"k": "ksv",
+"ar": "ق س و",
+"a": "katılaşmak",
+"n": 7,
+"ornek": "kasvet, kasavet"
+},
+{
+"k": "skr",
+"ar": "س ك ر",
+"a": "sarhoş olmak",
+"n": 7,
+"ornek": "müskirat"
+},
+{
+"k": "srh",
+"ar": "س ر ح",
+"a": "salıvermek",
+"n": 7,
+"ornek": "serah"
+},
+{
+"k": "ts'",
+"ar": "ت س ع",
+"a": "dokuz",
+"n": 7,
+"ornek": "tis'a"
+},
+{
+"k": "v'y",
+"ar": "و ع ي",
+"a": "akılda tutmak, biriktirmek",
+"n": 7,
+"ornek": "vaî"
+},
+{
+"k": "hmr",
+"ar": "خ م ر",
+"a": "örtü; şarap",
+"n": 7,
+"ornek": "hamur, mahmur"
+},
+{
+"k": "htf",
+"ar": "خ ط ف",
+"a": "kapmak",
+"n": 7,
+"ornek": "hatf"
+},
+{
+"k": "zyt",
+"ar": "ز ي ت",
+"a": "zeytin",
+"n": 7,
+"ornek": "zeytin, zeytinyağı"
+},
+{
+"k": "zr'",
+"ar": "ذ ر أ",
+"a": "yaratıp yaymak, çoğaltmak",
+"n": 6,
+"ornek": "zürriyet"
+},
+{
+"k": "şfy",
+"ar": "ش ف ي",
+"a": "şifa vermek",
+"n": 6,
+"ornek": "şifa"
+},
+{
+"k": "'dy",
+"ar": "أ د ي",
+"a": "edâ etmek, teslim etmek",
+"n": 6,
+"ornek": "eda, tediye, edat"
+},
+{
+"k": "'sr",
+"ar": "أ س ر",
+"a": "esir almak; bağ",
+"n": 6,
+"ornek": "esir, esaret, üsera"
+},
+{
+"k": "bkm",
+"ar": "ب ك م",
+"a": "dilsiz olmak",
+"n": 6,
+"ornek": "ebkem"
+},
+{
+"k": "brk",
+"ar": "ب ر ق",
+"a": "şimşek; parlamak",
+"n": 6,
+"ornek": "berk, berrak, ibrik"
+},
+{
+"k": "d'b",
+"ar": "د أ ب",
+"a": "âdet, alışkanlık; azim",
+"n": 6,
+"ornek": "de'b"
+},
+{
+"k": "drs",
+"ar": "د ر س",
+"a": "okumak, ders almak",
+"n": 6,
+"ornek": "ders, medrese, müderris"
+},
+{
+"k": "dv'",
+"ar": "ض و أ",
+"a": "ışık saçmak",
+"n": 6,
+"ornek": "ziya, ziyalı"
+},
+{
+"k": "dyf",
+"ar": "ض ي ف",
+"a": "misafir etmek",
+"n": 6,
+"ornek": "ziyafet"
+},
+{
+"k": "frş",
+"ar": "ف ر ش",
+"a": "yaymak, döşemek",
+"n": 6,
+"ornek": "mefruşat"
+},
+{
+"k": "frg",
+"ar": "ف ر غ",
+"a": "boşalmak, bitirmek",
+"n": 6,
+"ornek": "feragat, ferağ, fariğ, ifrağ"
+},
+{
+"k": "fhr",
+"ar": "ف خ ر",
+"a": "övünmek",
+"n": 6,
+"ornek": "fahri, iftihar, müftehir"
+},
+{
+"k": "fz'",
+"ar": "ف ز ع",
+"a": "korkmak, dehşete düşmek",
+"n": 6,
+"ornek": "feza' (dehşet)"
+},
+{
+"k": "grm",
+"ar": "غ ر م",
+"a": "borç, ceza",
+"n": 6,
+"ornek": "garamet"
+},
+{
+"k": "hbr",
+"ar": "ح ب ر",
+"a": "sevindirilmek; âlim",
+"n": 6,
+"ornek": "ahbar"
+},
+{
+"k": "hmr",
+"ar": "ح م ر",
+"a": "eşek",
+"n": 6,
+"ornek": "himar"
+},
+{
+"k": "hmy",
+"ar": "ح م ي",
+"a": "kızmak, sıcak olmak; korumak",
+"n": 6,
+"ornek": "hamiyet, hami, himaye"
+},
+{
+"k": "hrf",
+"ar": "ح ر ف",
+"a": "eğip bükmek, tahrif etmek",
+"n": 6,
+"ornek": "tahrif, harf, inhiraf"
+},
+{
+"k": "hsd",
+"ar": "ح ص د",
+"a": "biçmek, hasat etmek",
+"n": 6,
+"ornek": "hasat"
+},
+{
+"k": "hsr",
+"ar": "ح ص ر",
+"a": "kuşatmak, hapsetmek",
+"n": 6,
+"ornek": "hasır, hisar, muhasara"
+},
+{
+"k": "hss",
+"ar": "ح س س",
+"a": "hissetmek, sezmek",
+"n": 6,
+"ornek": "his, hassas, ihsas, tahassüs"
+},
+{
+"k": "htm",
+"ar": "ح ط م",
+"a": "kırıp parçalamak",
+"n": 6,
+"ornek": "hutam"
+},
+{
+"k": "k's",
+"ar": "ك أ س",
+"a": "kadeh",
+"n": 6,
+"ornek": "ke's (kadeh)"
+},
+{
+"k": "khf",
+"ar": "ك ه ف",
+"a": "mağara",
+"n": 6,
+"ornek": "Ashab-ı Kehf"
+},
+{
+"k": "klb",
+"ar": "ك ل ب",
+"a": "köpek",
+"n": 6,
+"ornek": "kelb"
+},
+{
+"k": "krr",
+"ar": "ك ر ر",
+"a": "tekrar, dönüş",
+"n": 6,
+"ornek": "kere, kerrat, tekrar, mükerrer"
+},
+{
+"k": "kzm",
+"ar": "ك ظ م",
+"a": "öfkeyi yutmak",
+"n": 6,
+"ornek": "Kâzım"
+},
+{
+"k": "l'l'",
+"ar": "ل أ ل أ",
+"a": "inci",
+"n": 6,
+"ornek": "lü'lü'"
+},
+{
+"k": "lhd",
+"ar": "ل ح د",
+"a": "sapmak, inkâra dönmek",
+"n": 6,
+"ornek": "mülhit, lahit"
+},
+{
+"k": "lhk",
+"ar": "ل ح ق",
+"a": "katılmak, yetişmek",
+"n": 6,
+"ornek": "ilhak, mülhak"
+},
+{
+"k": "lvh",
+"ar": "ل و ح",
+"a": "levha; kavurmak",
+"n": 6,
+"ornek": "levha, Levh-i Mahfuz"
+},
+{
+"k": "mhl",
+"ar": "م ه ل",
+"a": "mühlet vermek",
+"n": 6,
+"ornek": "mühlet, mehil"
+},
+{
+"k": "mkt",
+"ar": "م ق ت",
+"a": "nefret, öfke",
+"n": 6,
+"ornek": "makt"
+},
+{
+"k": "mrc",
+"ar": "م ر ج",
+"a": "salıvermek, karıştırmak",
+"n": 6,
+"ornek": "mercan"
+},
+{
+"k": "myl",
+"ar": "م ي ل",
+"a": "meyletmek",
+"n": 6,
+"ornek": "meyil, temayül, mail"
+},
+{
+"k": "ndd",
+"ar": "ن د د",
+"a": "eş, denk",
+"n": 6,
+"ornek": "nidd"
+},
+{
+"k": "nzg",
+"ar": "ن ز غ",
+"a": "kışkırtmak, fesat sokmak",
+"n": 6,
+"ornek": "nezg"
+},
+{
+"k": "kms",
+"ar": "ق م ص",
+"a": "gömlek",
+"n": 6,
+"ornek": "kamis"
+},
+{
+"k": "knt",
+"ar": "ق ن ط",
+"a": "ümitsizliğe düşmek",
+"n": 6,
+"ornek": "kunut (ümitsizlik)"
+},
+{
+"k": "ksd",
+"ar": "ق ص د",
+"a": "yöneltmek, orta yol",
+"n": 6,
+"ornek": "kasıt, maksat, iktisat, muktesit"
+},
+{
+"k": "rdy",
+"ar": "ر د ي",
+"a": "düşmek, helak olmak",
+"n": 6,
+"ornek": "tereddi"
+},
+{
+"k": "rsd",
+"ar": "ر ص د",
+"a": "gözetlemek",
+"n": 6,
+"ornek": "rasat, rasathane"
+},
+{
+"k": "sdd",
+"ar": "س د د",
+"a": "set; doğru",
+"n": 6,
+"ornek": "set"
+},
+{
+"k": "srr",
+"ar": "ص ر ر",
+"a": "ısrar etmek; şiddetli soğuk",
+"n": 6,
+"ornek": "ısrar, musır"
+},
+{
+"k": "syd",
+"ar": "ص ي د",
+"a": "avlamak",
+"n": 6,
+"ornek": "sayd"
+},
+{
+"k": "tbr",
+"ar": "ت ب ر",
+"a": "helak etmek",
+"n": 6,
+"ornek": "tebar"
+},
+{
+"k": "skf",
+"ar": "ث ق ف",
+"a": "yakalamak, ele geçirmek",
+"n": 6,
+"ornek": "sekâfe"
+},
+{
+"k": "vt'",
+"ar": "و ط أ",
+"a": "ayakla basmak, çiğnemek",
+"n": 6,
+"ornek": "vatâ'"
+},
+{
+"k": "hlt",
+"ar": "خ ل ط",
+"a": "karıştırmak",
+"n": 6,
+"ornek": "halt, ihtilat, halita, muhtelit"
+},
+{
+"k": "zcr",
+"ar": "ز ج ر",
+"a": "men etmek, azarlamak",
+"n": 6,
+"ornek": "zecir"
+},
+{
+"k": "zlzl",
+"ar": "ز ل ز ل",
+"a": "sarsmak",
+"n": 6,
+"ornek": "zelzele"
+},
+{
+"k": "zvr",
+"ar": "ز و ر",
+"a": "ziyaret etmek; yalan",
+"n": 6,
+"ornek": "ziyaret, mezar"
+},
+{
+"k": "zmm",
+"ar": "ذ م م",
+"a": "kınamak, ahit/himaye",
+"n": 5,
+"ornek": "zem, zimmet, zimmi"
+},
+{
+"k": "zr'",
+"ar": "ذ ر ع",
+"a": "kol, arşın",
+"n": 5,
+"ornek": "zira (arşın)"
+},
+{
+"k": "şhb",
+"ar": "ش ه ب",
+"a": "alev, akan yıldız",
+"n": 5,
+"ornek": "şihab"
+},
+{
+"k": "şhh",
+"ar": "ش ح ح",
+"a": "cimrilik, hırs",
+"n": 5,
+"ornek": "şuhh"
+},
+{
+"k": "şr'",
+"ar": "ش ر ع",
+"a": "yol açmak, kanun koymak",
+"n": 5,
+"ornek": "şeriat, meşru, teşri"
+},
+{
+"k": "şrh",
+"ar": "ش ر ح",
+"a": "açmak, genişletmek",
+"n": 5,
+"ornek": "şerh, inşirah, teşrih"
+},
+{
+"k": "ştr",
+"ar": "ش ط ر",
+"a": "yön, taraf",
+"n": 5,
+"ornek": "şatr"
+},
+{
+"k": "ştt",
+"ar": "ش ت ت",
+"a": "dağınık olmak",
+"n": 5,
+"ornek": "şetât"
+},
+{
+"k": "'rk",
+"ar": "أ ر ك",
+"a": "tahtlar, koltuklar",
+"n": 5,
+"ornek": "erâik"
+},
+{
+"k": "'sf",
+"ar": "أ س ف",
+"a": "üzülmek, kızmak",
+"n": 5,
+"ornek": "esef, teessüf, müteessif"
+},
+{
+"k": "bgd",
+"ar": "ب غ ض",
+"a": "nefret, buğz",
+"n": 5,
+"ornek": "buğuz"
+},
+{
+"k": "bls",
+"ar": "ب ل س",
+"a": "ümitsiz olmak",
+"n": 5,
+"ornek": "iblis"
+},
+{
+"k": "brd",
+"ar": "ب ر د",
+"a": "soğuk; dolu",
+"n": 5,
+"ornek": "bürudet"
+},
+{
+"k": "bvr",
+"ar": "ب و ر",
+"a": "helak olmak",
+"n": 5,
+"ornek": "bevar"
+},
+{
+"k": "dhn",
+"ar": "د ه ن",
+"a": "yağ; yaltaklanmak",
+"n": 5,
+"ornek": "dühn"
+},
+{
+"k": "dr'",
+"ar": "د ر أ",
+"a": "defetmek; atışmak",
+"n": 5,
+"ornek": "der'"
+},
+{
+"k": "'mm",
+"ar": "ع م م",
+"a": "amca; hala; genel olmak",
+"n": 5,
+"ornek": "amca, umum, umumi"
+},
+{
+"k": "'nt",
+"ar": "ع ن ت",
+"a": "sıkıntıya düşmek",
+"n": 5,
+"ornek": "anet"
+},
+{
+"k": "'sb",
+"ar": "ع ص ب",
+"a": "topluluk, grup",
+"n": 5,
+"ornek": "asabiyet, asabi, asap"
+},
+{
+"k": "'sr",
+"ar": "ع ص ر",
+"a": "sıkmak; asır",
+"n": 5,
+"ornek": "asır, asri, muasır, usare"
+},
+{
+"k": "'tb",
+"ar": "ع ت ب",
+"a": "hoşnutluk dilemek; sitem etmek",
+"n": 5,
+"ornek": "itap"
+},
+{
+"k": "'sv",
+"ar": "ع ث و",
+"a": "bozgunculuk yapmak",
+"n": 5,
+"ornek": "ays (fesat)"
+},
+{
+"k": "frd",
+"ar": "ف ر د",
+"a": "tek olmak",
+"n": 5,
+"ornek": "fert, ferdî, münferit, müfret"
+},
+{
+"k": "fvc",
+"ar": "ف و ج",
+"a": "bölük, grup",
+"n": 5,
+"ornek": "fevç"
+},
+{
+"k": "fvt",
+"ar": "ف و ت",
+"a": "kaçırmak, elden çıkmak",
+"n": 5,
+"ornek": "fevt, tefavüt"
+},
+{
+"k": "gvs",
+"ar": "غ و ث",
+"a": "yardım istemek",
+"n": 5,
+"ornek": "gavs"
+},
+{
+"k": "hll",
+"ar": "ه ل ل",
+"a": "adına seslenmek (kesimde); hilal",
+"n": 5,
+"ornek": "hilal"
+},
+{
+"k": "hrs",
+"ar": "ح ر ص",
+"a": "hırslı olmak",
+"n": 5,
+"ornek": "hırs, haris"
+},
+{
+"k": "hsb",
+"ar": "ح ص ب",
+"a": "cehennem yakıtı; taş yağmuru",
+"n": 5,
+"ornek": "hasab"
+},
+{
+"k": "hsd",
+"ar": "ح س د",
+"a": "kıskanmak",
+"n": 5,
+"ornek": "haset, hasut"
+},
+{
+"k": "hvt",
+"ar": "ح و ت",
+"a": "balık",
+"n": 5,
+"ornek": "Hut (burç)"
+},
+{
+"k": "hys",
+"ar": "ح ي ص",
+"a": "kaçış yeri",
+"n": 5,
+"ornek": "mahîs"
+},
+{
+"k": "hzz",
+"ar": "ه ز ز",
+"a": "sallamak, titremek",
+"n": 5,
+"ornek": "ihtizaz"
+},
+{
+"k": "clv",
+"ar": "ج ل و",
+"a": "açılmak, tecelli etmek",
+"n": 5,
+"ornek": "tecelli, cila, mücella"
+},
+{
+"k": "csm",
+"ar": "ج ث م",
+"a": "diz üstü çökmek",
+"n": 5,
+"ornek": "casimin"
+},
+{
+"k": "cv'",
+"ar": "ج و ع",
+"a": "acıkmak",
+"n": 5,
+"ornek": "cû'"
+},
+{
+"k": "cvz",
+"ar": "ج و ز",
+"a": "geçmek, aşmak",
+"n": 5,
+"ornek": "caiz, icazet, tecavüz, mecaz"
+},
+{
+"k": "kml",
+"ar": "ك م ل",
+"a": "tamamlamak",
+"n": 5,
+"ornek": "kemal, kâmil, tekmil, mükemmel"
+},
+{
+"k": "ksf",
+"ar": "ك س ف",
+"a": "parça; tutulma",
+"n": 5,
+"ornek": "küsuf"
+},
+{
+"k": "ksv",
+"ar": "ك س و",
+"a": "giydirmek",
+"n": 5,
+"ornek": "kisve"
+},
+{
+"k": "kvkb",
+"ar": "ك و ك ب",
+"a": "yıldız",
+"n": 5,
+"ornek": "kevkep"
+},
+{
+"k": "lms",
+"ar": "ل م س",
+"a": "dokunmak, aramak",
+"n": 5,
+"ornek": "lemis, iltimas"
+},
+{
+"k": "lvy",
+"ar": "ل و ي",
+"a": "bükmek, çevirmek",
+"n": 5,
+"ornek": "liva"
+},
+{
+"k": "lyn",
+"ar": "ل ي ن",
+"a": "yumuşak olmak",
+"n": 5,
+"ornek": "lîn"
+},
+{
+"k": "lzm",
+"ar": "ل ز م",
+"a": "gerekli kılmak",
+"n": 5,
+"ornek": "lüzum, ilzam, lazım, mülazım"
+},
+{
+"k": "mdy",
+"ar": "م ض ي",
+"a": "geçip gitmek",
+"n": 5,
+"ornek": "mazi, imza"
+},
+{
+"k": "mrd",
+"ar": "م ر د",
+"a": "direnmek, azgın olmak",
+"n": 5,
+"ornek": "temerrüt"
+},
+{
+"k": "msr",
+"ar": "م ص ر",
+"a": "Mısır, şehir",
+"n": 5,
+"ornek": "Mısır"
+},
+{
+"k": "myd",
+"ar": "م ي د",
+"a": "sallanmak; sofra",
+"n": 5,
+"ornek": "maide"
+},
+{
+"k": "nşz",
+"ar": "ن ش ز",
+"a": "yükselmek; geçimsizlik",
+"n": 5,
+"ornek": "nüşuz"
+},
+{
+"k": "nfd",
+"ar": "ن ف د",
+"a": "tükenmek",
+"n": 5,
+"ornek": "nefad"
+},
+{
+"k": "nkl",
+"ar": "ن ك ل",
+"a": "ibret verici ceza",
+"n": 5,
+"ornek": "tenkil"
+},
+{
+"k": "nkz",
+"ar": "ن ق ذ",
+"a": "kurtarmak",
+"n": 5,
+"ornek": "inkaz"
+},
+{
+"k": "nsf",
+"ar": "ن س ف",
+"a": "savurup dağıtmak",
+"n": 5,
+"ornek": "nesf"
+},
+{
+"k": "kdd",
+"ar": "ق د د",
+"a": "yırtmak",
+"n": 5,
+"ornek": "kadd"
+},
+{
+"k": "kfv",
+"ar": "ق ف و",
+"a": "izinden gitmek",
+"n": 5,
+"ornek": "kafiye, kafa (ense)"
+},
+{
+"k": "kr'",
+"ar": "ق ر ع",
+"a": "çarpmak, kapı çalmak",
+"n": 5,
+"ornek": "kura"
+},
+{
+"k": "krf",
+"ar": "ق ر ف",
+"a": "işlemek (suç), kazanmak",
+"n": 5,
+"ornek": "iktiraf"
+},
+{
+"k": "ksv",
+"ar": "ق ص و",
+"a": "en uzak",
+"n": 5,
+"ornek": "Aksa, Mescid-i Aksa"
+},
+{
+"k": "ktr",
+"ar": "ق ت ر",
+"a": "cimrilik etmek",
+"n": 5,
+"ornek": "katur"
+},
+{
+"k": "ktr",
+"ar": "ق ط ر",
+"a": "çevre; erimiş bakır",
+"n": 5,
+"ornek": "kutur, katran, katre"
+},
+{
+"k": "rbt",
+"ar": "ر ب ط",
+"a": "bağlamak, güçlendirmek",
+"n": 5,
+"ornek": "rabıta, irtibat, merbut"
+},
+{
+"k": "r'b",
+"ar": "ر ع ب",
+"a": "korku, dehşet",
+"n": 5,
+"ornek": "ru'b"
+},
+{
+"k": "rfk",
+"ar": "ر ف ق",
+"a": "yumuşak davranmak; arkadaş",
+"n": 5,
+"ornek": "refik, refakat"
+},
+{
+"k": "sbb",
+"ar": "ص ب ب",
+"a": "dökmek",
+"n": 5,
+"ornek": "sabb"
+},
+{
+"k": "sbt",
+"ar": "س ب ط",
+"a": "torunlar, kabileler",
+"n": 5,
+"ornek": "esbat"
+},
+{
+"k": "sd'",
+"ar": "ص د ع",
+"a": "yarmak; açıkça bildirmek",
+"n": 5,
+"ornek": "sad'"
+},
+{
+"k": "sdf",
+"ar": "ص د ف",
+"a": "yüz çevirmek; dağ yamacı",
+"n": 5,
+"ornek": "sedef"
+},
+{
+"k": "sds",
+"ar": "س د س",
+"a": "altı, altıda bir",
+"n": 5,
+"ornek": "müseddes"
+},
+{
+"k": "sfr",
+"ar": "ص ف ر",
+"a": "sarı",
+"n": 5,
+"ornek": "safra"
+},
+{
+"k": "snbl",
+"ar": "س ن ب ل",
+"a": "başak",
+"n": 5,
+"ornek": "sünbüle"
+},
+{
+"k": "snm",
+"ar": "ص ن م",
+"a": "put",
+"n": 5,
+"ornek": "sanem"
+},
+{
+"k": "srh",
+"ar": "ص ر خ",
+"a": "feryat etmek",
+"n": 5,
+"ornek": "sarîh (imdada koşan)"
+},
+{
+"k": "tms",
+"ar": "ط م س",
+"a": "silmek, yok etmek",
+"n": 5,
+"ornek": "tams"
+},
+{
+"k": "trd",
+"ar": "ط ر د",
+"a": "kovmak",
+"n": 5,
+"ornek": "tart, matrut"
+},
+{
+"k": "tvy",
+"ar": "ط و ي",
+"a": "dürmek",
+"n": 5,
+"ornek": "Tuvâ"
+},
+{
+"k": "sbr",
+"ar": "ث ب ر",
+"a": "helak, yok oluş",
+"n": 5,
+"ornek": "sübur"
+},
+{
+"k": "svr",
+"ar": "ث و ر",
+"a": "kaldırmak, sürmek",
+"n": 5,
+"ornek": "Sevr Dağı"
+},
+{
+"k": "vcl",
+"ar": "و ج ل",
+"a": "korkup titremek",
+"n": 5,
+"ornek": "vecel"
+},
+{
+"k": "vst",
+"ar": "و س ط",
+"a": "orta",
+"n": 5,
+"ornek": "vasat, vasıta"
+},
+{
+"k": "vsvs",
+"ar": "و س و س",
+"a": "vesvese vermek",
+"n": 5,
+"ornek": "vesvese"
+},
+{
+"k": "vz'",
+"ar": "و ز ع",
+"a": "sıraya dizmek, dağıtmak; ilham etmek",
+"n": 5,
+"ornek": "tevzi, tevziat, müvezzi"
+},
+{
+"k": "hd'",
+"ar": "خ د ع",
+"a": "aldatmak",
+"n": 5,
+"ornek": "hud'a"
+},
+{
+"k": "hnzr",
+"ar": "خ ن ز ر",
+"a": "domuz",
+"n": 5,
+"ornek": "hınzır"
+},
+{
+"k": "hrs",
+"ar": "خ ر ص",
+"a": "tahmin etmek, yalan söylemek",
+"n": 5,
+"ornek": "hars"
+},
+{
+"k": "htv",
+"ar": "خ ط و",
+"a": "adım",
+"n": 5,
+"ornek": "hatve"
+},
+{
+"k": "hvy",
+"ar": "خ و ي",
+"a": "çökmüş, boş",
+"n": 5,
+"ornek": "hâviye (çökmüş, ıssız)"
+},
+{
+"k": "hyb",
+"ar": "خ ي ب",
+"a": "ümidi boşa çıkmak",
+"n": 5,
+"ornek": "hayb"
+},
+{
+"k": "zhk",
+"ar": "ز ه ق",
+"a": "yok olup gitmek",
+"n": 5,
+"ornek": "zehuk"
+}
+]

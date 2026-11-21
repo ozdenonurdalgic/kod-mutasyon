@@ -1,0 +1,1927 @@
+[
+ {
+  "k": "AA",
+  "a": "Anadolu Ajansı",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "AA",
+  "a": "Alcoholics Anonymous — Adsız Alkolikler",
+  "n": "EN · kurum"
+ },
+ {
+  "k": "AB",
+  "a": "Avrupa Birliği",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "AC",
+  "a": "Alternating Current — alternatif akım",
+  "n": "EN · elektrik"
+ },
+ {
+  "k": "AC",
+  "a": "Air Conditioning — klima",
+  "n": "EN · teknik"
+ },
+ {
+  "k": "AD",
+  "a": "Anno Domini — Milattan Sonra (Latince)",
+  "n": "EN · tarih"
+ },
+ {
+  "k": "AD",
+  "a": "Active Directory — Microsoft dizin hizmeti",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "AF",
+  "a": "Atrial Fibrillation — atriyal fibrilasyon",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "AF",
+  "a": "Autofocus — otomatik odaklama",
+  "n": "EN · fotoğraf"
+ },
+ {
+  "k": "AG",
+  "a": "Alçak Gerilim",
+  "n": "TR · elektrik"
+ },
+ {
+  "k": "Ag",
+  "a": "Argentum — gümüş (element simgesi)",
+  "n": "EN · kimya"
+ },
+ {
+  "k": "Ah",
+  "a": "Ampere-hour — amper-saat",
+  "n": "EN · birim"
+ },
+ {
+  "k": "AI",
+  "a": "Artificial Intelligence — yapay zekâ",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "AI",
+  "a": "Amnesty International — Uluslararası Af Örgütü",
+  "n": "EN · kurum"
+ },
+ {
+  "k": "AK",
+  "a": "Adalet ve Kalkınma (AK Parti)",
+  "n": "TR · siyaset"
+ },
+ {
+  "k": "Al",
+  "a": "Alüminyum (element simgesi)",
+  "n": "TR · kimya"
+ },
+ {
+  "k": "AM",
+  "a": "Amplitude Modulation — genlik modülasyonu",
+  "n": "EN · elektronik"
+ },
+ {
+  "k": "AM",
+  "a": "Ante Meridiem — öğleden önce (Latince)",
+  "n": "EN · zaman"
+ },
+ {
+  "k": "AP",
+  "a": "Associated Press — ABD haber ajansı",
+  "n": "EN · medya"
+ },
+ {
+  "k": "AP",
+  "a": "Adalet Partisi",
+  "n": "TR · siyaset"
+ },
+ {
+  "k": "AR",
+  "a": "Augmented Reality — artırılmış gerçeklik",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "Ar",
+  "a": "Argon (element simgesi)",
+  "n": "TR · kimya"
+ },
+ {
+  "k": "Ar",
+  "a": "Arapça",
+  "n": "TR · dil"
+ },
+ {
+  "k": "AŞ",
+  "a": "Anonim Şirket",
+  "n": "TR · hukuk"
+ },
+ {
+  "k": "AT",
+  "a": "Avrupa Topluluğu",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "AU",
+  "a": "Astronomical Unit — astronomik birim",
+  "n": "EN · astronomi"
+ },
+ {
+  "k": "AU",
+  "a": "African Union — Afrika Birliği",
+  "n": "EN · kurum"
+ },
+ {
+  "k": "Au",
+  "a": "Aurum — altın (element simgesi)",
+  "n": "EN · kimya"
+ },
+ {
+  "k": "Av",
+  "a": "Avukat",
+  "n": "TR · unvan"
+ },
+ {
+  "k": "AÜ",
+  "a": "Ankara Üniversitesi",
+  "n": "TR · üniversite"
+ },
+ {
+  "k": "as",
+  "a": "aleyhisselâm",
+  "n": "TR · din"
+ },
+ {
+  "k": "BA",
+  "a": "Bachelor of Arts — sosyal/beşerî bilimler lisans derecesi",
+  "n": "EN · eğitim"
+ },
+ {
+  "k": "BA",
+  "a": "British Airways — İngiliz havayolu şirketi",
+  "n": "EN · marka"
+ },
+ {
+  "k": "Ba",
+  "a": "Baryum (element simgesi)",
+  "n": "TR · kimya"
+ },
+ {
+  "k": "BC",
+  "a": "Before Christ — Milattan Önce",
+  "n": "EN · tarih"
+ },
+ {
+  "k": "Be",
+  "a": "Berilyum (element simgesi)",
+  "n": "TR · kimya"
+ },
+ {
+  "k": "BF",
+  "a": "Boyfriend — erkek arkadaş",
+  "n": "EN · argo"
+ },
+ {
+  "k": "BI",
+  "a": "Business Intelligence — iş zekâsı",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "BK",
+  "a": "Burger King",
+  "n": "EN · marka"
+ },
+ {
+  "k": "bk",
+  "a": "bakınız",
+  "n": "TR · dil"
+ },
+ {
+  "k": "BM",
+  "a": "Birleşmiş Milletler",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "BP",
+  "a": "Blood Pressure — kan basıncı",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "BP",
+  "a": "British Petroleum — petrol şirketi",
+  "n": "EN · marka"
+ },
+ {
+  "k": "Br",
+  "a": "Brom (element simgesi)",
+  "n": "TR · kimya"
+ },
+ {
+  "k": "BS",
+  "a": "Bachelor of Science — fen/mühendislik lisans derecesi",
+  "n": "EN · eğitim"
+ },
+ {
+  "k": "BT",
+  "a": "Bilgisayarlı Tomografi",
+  "n": "TR · tıp"
+ },
+ {
+  "k": "BT",
+  "a": "Bilgi Teknolojileri",
+  "n": "TR · bilişim"
+ },
+ {
+  "k": "BÜ",
+  "a": "Boğaziçi Üniversitesi",
+  "n": "TR · üniversite"
+ },
+ {
+  "k": "CA",
+  "a": "California (ABD eyalet kodu)",
+  "n": "EN · coğrafya"
+ },
+ {
+  "k": "Ca",
+  "a": "Kalsiyum (element simgesi)",
+  "n": "TR · kimya"
+ },
+ {
+  "k": "CB",
+  "a": "Citizens Band — halk bandı telsizi",
+  "n": "EN · iletişim"
+ },
+ {
+  "k": "CC",
+  "a": "Carbon Copy — bilgi kopyası (e-posta)",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "CC",
+  "a": "Creative Commons — açık lisans sistemi",
+  "n": "EN · hukuk"
+ },
+ {
+  "k": "cc",
+  "a": "Cubic centimetre — santimetreküp",
+  "n": "EN · birim"
+ },
+ {
+  "k": "cc",
+  "a": "celle celâlühû",
+  "n": "TR · din"
+ },
+ {
+  "k": "CD",
+  "a": "Compact Disc — kompakt disk",
+  "n": "EN · teknoloji"
+ },
+ {
+  "k": "CD",
+  "a": "Corps Diplomatique — kordiplomatik, diplomatik temsilci (plaka)",
+  "n": "EN · diplomasi"
+ },
+ {
+  "k": "Cd",
+  "a": "Kadmiyum (element simgesi)",
+  "n": "TR · kimya"
+ },
+ {
+  "k": "CE",
+  "a": "Conformité Européenne — Avrupa uygunluk işareti",
+  "n": "EN · standart"
+ },
+ {
+  "k": "CE",
+  "a": "Common Era — ortak çağ (Milattan Sonra)",
+  "n": "EN · tarih"
+ },
+ {
+  "k": "CF",
+  "a": "Cystic Fibrosis — kistik fibrozis",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "CH",
+  "a": "Confoederatio Helvetica — İsviçre (ülke kodu)",
+  "n": "EN · coğrafya"
+ },
+ {
+  "k": "CI",
+  "a": "Confidence Interval — güven aralığı",
+  "n": "EN · istatistik"
+ },
+ {
+  "k": "CI",
+  "a": "Continuous Integration — sürekli entegrasyon",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "CK",
+  "a": "Calvin Klein",
+  "n": "EN · marka"
+ },
+ {
+  "k": "Cl",
+  "a": "Klor (element simgesi)",
+  "n": "TR · kimya"
+ },
+ {
+  "k": "cm",
+  "a": "santimetre",
+  "n": "TR · birim"
+ },
+ {
+  "k": "CO",
+  "a": "Karbon monoksit (kimyasal formül)",
+  "n": "TR · kimya"
+ },
+ {
+  "k": "Co",
+  "a": "Kobalt (element simgesi)",
+  "n": "TR · kimya"
+ },
+ {
+  "k": "CP",
+  "a": "Cerebral Palsy — serebral palsi",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "Cr",
+  "a": "Krom (element simgesi)",
+  "n": "TR · kimya"
+ },
+ {
+  "k": "CS",
+  "a": "Computer Science — bilgisayar bilimi",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "CS",
+  "a": "Counter-Strike — bilgisayar oyunu",
+  "n": "EN · oyun"
+ },
+ {
+  "k": "CT",
+  "a": "Computed Tomography — bilgisayarlı tomografi",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "Cu",
+  "a": "Cuprum — bakır (element simgesi)",
+  "n": "EN · kimya"
+ },
+ {
+  "k": "CV",
+  "a": "Curriculum Vitae — özgeçmiş (Latince)",
+  "n": "EN · iş"
+ },
+ {
+  "k": "DB",
+  "a": "Database — veritabanı",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "dB",
+  "a": "desibel",
+  "n": "TR · birim"
+ },
+ {
+  "k": "DC",
+  "a": "Direct Current — doğru akım",
+  "n": "EN · elektrik"
+ },
+ {
+  "k": "DC",
+  "a": "District of Columbia — Washington D.C.",
+  "n": "EN · coğrafya"
+ },
+ {
+  "k": "DC",
+  "a": "Detective Comics — çizgi roman yayıncısı DC Comics",
+  "n": "EN · marka"
+ },
+ {
+  "k": "DE",
+  "a": "Deutschland — Almanya (ülke kodu)",
+  "n": "EN · coğrafya"
+ },
+ {
+  "k": "DJ",
+  "a": "Disc Jockey — diskjokey",
+  "n": "EN · müzik"
+ },
+ {
+  "k": "dk",
+  "a": "dakika",
+  "n": "TR · birim"
+ },
+ {
+  "k": "DM",
+  "a": "Direct Message — özel mesaj",
+  "n": "EN · sosyal medya"
+ },
+ {
+  "k": "DM",
+  "a": "Deutsche Mark — Alman markı",
+  "n": "EN · para birimi"
+ },
+ {
+  "k": "DP",
+  "a": "Demokrat Parti",
+  "n": "TR · siyaset"
+ },
+ {
+  "k": "Dr",
+  "a": "Doktor",
+  "n": "TR · unvan"
+ },
+ {
+  "k": "DW",
+  "a": "Deutsche Welle — Alman kamu yayıncısı",
+  "n": "EN · medya"
+ },
+ {
+  "k": "EA",
+  "a": "Electronic Arts — oyun şirketi",
+  "n": "EN · marka"
+ },
+ {
+  "k": "ED",
+  "a": "Erectile Dysfunction — erektil disfonksiyon",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "ED",
+  "a": "Emergency Department — acil servis",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "eg",
+  "a": "exempli gratia — örneğin (Latince, e.g.)",
+  "n": "EN · dil"
+ },
+ {
+  "k": "EM",
+  "a": "Electromagnetic — elektromanyetik",
+  "n": "EN · fizik"
+ },
+ {
+  "k": "EN",
+  "a": "English — İngilizce (dil kodu)",
+  "n": "EN · dil"
+ },
+ {
+  "k": "EP",
+  "a": "Extended Play — mini albüm",
+  "n": "EN · müzik"
+ },
+ {
+  "k": "EQ",
+  "a": "Emotional Quotient — duygusal zekâ",
+  "n": "EN · psikoloji"
+ },
+ {
+  "k": "EQ",
+  "a": "Equalizer — ekolayzır",
+  "n": "EN · ses"
+ },
+ {
+  "k": "ER",
+  "a": "Emergency Room — acil servis",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "ET",
+  "a": "Extra-Terrestrial — dünya dışı varlık",
+  "n": "EN · bilim"
+ },
+ {
+  "k": "EU",
+  "a": "European Union — Avrupa Birliği",
+  "n": "EN · kurum"
+ },
+ {
+  "k": "EV",
+  "a": "Electric Vehicle — elektrikli araç",
+  "n": "EN · otomotiv"
+ },
+ {
+  "k": "eV",
+  "a": "elektronvolt",
+  "n": "TR · birim"
+ },
+ {
+  "k": "EY",
+  "a": "Ernst & Young — denetim şirketi",
+  "n": "EN · marka"
+ },
+ {
+  "k": "EÜ",
+  "a": "Ege Üniversitesi",
+  "n": "TR · üniversite"
+ },
+ {
+  "k": "FA",
+  "a": "Football Association — İngiltere Futbol Federasyonu",
+  "n": "EN · spor"
+ },
+ {
+  "k": "FB",
+  "a": "Fenerbahçe",
+  "n": "TR · spor"
+ },
+ {
+  "k": "FB",
+  "a": "Facebook",
+  "n": "EN · sosyal medya"
+ },
+ {
+  "k": "FC",
+  "a": "Football Club — futbol kulübü",
+  "n": "EN · spor"
+ },
+ {
+  "k": "Fe",
+  "a": "Ferrum — demir (element simgesi)",
+  "n": "EN · kimya"
+ },
+ {
+  "k": "FK",
+  "a": "Futbol Kulübü",
+  "n": "TR · spor"
+ },
+ {
+  "k": "FK",
+  "a": "Foreign Key — yabancı anahtar",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "FM",
+  "a": "Frequency Modulation — frekans modülasyonu",
+  "n": "EN · elektronik"
+ },
+ {
+  "k": "Fr",
+  "a": "Fransızca",
+  "n": "TR · dil"
+ },
+ {
+  "k": "FT",
+  "a": "Financial Times — İngiliz gazetesi",
+  "n": "EN · medya"
+ },
+ {
+  "k": "ft",
+  "a": "foot — ayak (uzunluk birimi)",
+  "n": "EN · birim"
+ },
+ {
+  "k": "GB",
+  "a": "Gigabyte — gigabayt",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "GB",
+  "a": "Great Britain — Büyük Britanya",
+  "n": "EN · coğrafya"
+ },
+ {
+  "k": "GE",
+  "a": "General Electric",
+  "n": "EN · marka"
+ },
+ {
+  "k": "GF",
+  "a": "Girlfriend — kız arkadaş",
+  "n": "EN · argo"
+ },
+ {
+  "k": "GG",
+  "a": "Good Game — iyi oyundu",
+  "n": "EN · oyun"
+ },
+ {
+  "k": "GM",
+  "a": "General Motors",
+  "n": "EN · marka"
+ },
+ {
+  "k": "GM",
+  "a": "General Manager — genel müdür",
+  "n": "EN · iş"
+ },
+ {
+  "k": "GM",
+  "a": "Grandmaster — büyükusta (satranç)",
+  "n": "EN · satranç"
+ },
+ {
+  "k": "GP",
+  "a": "Grand Prix — büyük ödül (yarış)",
+  "n": "EN · spor"
+ },
+ {
+  "k": "GP",
+  "a": "General Practitioner — pratisyen hekim",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "GQ",
+  "a": "Gentlemen's Quarterly — erkek dergisi",
+  "n": "EN · medya"
+ },
+ {
+  "k": "GS",
+  "a": "Galatasaray",
+  "n": "TR · spor"
+ },
+ {
+  "k": "GT",
+  "a": "Gran Turismo — grand tourer otomobil",
+  "n": "EN · otomotiv"
+ },
+ {
+  "k": "GÜ",
+  "a": "Gazi Üniversitesi",
+  "n": "TR · üniversite"
+ },
+ {
+  "k": "ha",
+  "a": "hektar",
+  "n": "TR · birim"
+ },
+ {
+  "k": "Hb",
+  "a": "Hemoglobin",
+  "n": "TR · tıp"
+ },
+ {
+  "k": "HD",
+  "a": "High Definition — yüksek çözünürlük",
+  "n": "EN · teknoloji"
+ },
+ {
+  "k": "He",
+  "a": "Helyum (element simgesi)",
+  "n": "TR · kimya"
+ },
+ {
+  "k": "Hg",
+  "a": "Hydrargyrum — cıva (element simgesi)",
+  "n": "EN · kimya"
+ },
+ {
+  "k": "HK",
+  "a": "Hong Kong",
+  "n": "EN · coğrafya"
+ },
+ {
+  "k": "HP",
+  "a": "Hewlett-Packard",
+  "n": "EN · marka"
+ },
+ {
+  "k": "hp",
+  "a": "Horsepower — beygir gücü",
+  "n": "EN · birim"
+ },
+ {
+  "k": "HQ",
+  "a": "Headquarters — genel merkez",
+  "n": "EN · kurum"
+ },
+ {
+  "k": "HR",
+  "a": "Human Resources — insan kaynakları",
+  "n": "EN · iş"
+ },
+ {
+  "k": "HR",
+  "a": "Heart Rate — kalp atış hızı",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "Hz",
+  "a": "hertz",
+  "n": "TR · birim"
+ },
+ {
+  "k": "Hz",
+  "a": "Hazreti",
+  "n": "TR · din"
+ },
+ {
+  "k": "HÜ",
+  "a": "Hacettepe Üniversitesi",
+  "n": "TR · üniversite"
+ },
+ {
+  "k": "AAC",
+  "a": "Advanced Audio Coding — ses sıkıştırma biçimi",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "ABC",
+  "a": "American Broadcasting Company — ABD televizyon ağı",
+  "n": "EN · medya"
+ },
+ {
+  "k": "ABD",
+  "a": "Amerika Birleşik Devletleri",
+  "n": "TR · ülke"
+ },
+ {
+  "k": "ABS",
+  "a": "Anti-lock Braking System — kilitlenme önleyici fren sistemi",
+  "n": "EN · otomotiv"
+ },
+ {
+  "k": "ABS",
+  "a": "Acrylonitrile Butadiene Styrene — bir plastik türü",
+  "n": "EN · kimya"
+ },
+ {
+  "k": "ACE",
+  "a": "Angiotensin-Converting Enzyme — anjiyotensin dönüştürücü enzim",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "ACL",
+  "a": "Anterior Cruciate Ligament — ön çapraz bağ",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "ADH",
+  "a": "Antidiuretic Hormone — antidiüretik hormon",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "ADP",
+  "a": "Adenosine Diphosphate — adenozin difosfat",
+  "n": "EN · biyoloji"
+ },
+ {
+  "k": "AET",
+  "a": "Avrupa Ekonomik Topluluğu",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "AFK",
+  "a": "Away From Keyboard — klavye başında değil",
+  "n": "EN · argo"
+ },
+ {
+  "k": "AFP",
+  "a": "Agence France-Presse — Fransız haber ajansı",
+  "n": "EN · medya"
+ },
+ {
+  "k": "AGI",
+  "a": "Artificial General Intelligence — yapay genel zekâ",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "AKA",
+  "a": "Also Known As — diğer adıyla",
+  "n": "EN · dil"
+ },
+ {
+  "k": "AKM",
+  "a": "Atatürk Kültür Merkezi",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "AKP",
+  "a": "Adalet ve Kalkınma Partisi",
+  "n": "TR · siyaset"
+ },
+ {
+  "k": "Alb",
+  "a": "Albay",
+  "n": "TR · askerî"
+ },
+ {
+  "k": "Alm",
+  "a": "Almanca",
+  "n": "TR · dil"
+ },
+ {
+  "k": "ALS",
+  "a": "Amyotrophic Lateral Sclerosis — amiyotrofik lateral skleroz",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "ALT",
+  "a": "Alanine Aminotransferase — alanin aminotransferaz (karaciğer enzimi)",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "AMA",
+  "a": "Ask Me Anything — bana her şeyi sor",
+  "n": "EN · sosyal medya"
+ },
+ {
+  "k": "AMA",
+  "a": "American Medical Association — Amerikan Tabipler Birliği",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "AMD",
+  "a": "Advanced Micro Devices — işlemci üreticisi",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "AMD",
+  "a": "Age-related Macular Degeneration — yaşa bağlı makula dejenerasyonu",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "AML",
+  "a": "Acute Myeloid Leukemia — akut miyeloid lösemi",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "AOÇ",
+  "a": "Atatürk Orman Çiftliği",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "AOL",
+  "a": "America Online",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "AÖF",
+  "a": "Açıköğretim Fakültesi",
+  "n": "TR · eğitim"
+ },
+ {
+  "k": "AÖL",
+  "a": "Açık Öğretim Lisesi",
+  "n": "TR · eğitim"
+ },
+ {
+  "k": "API",
+  "a": "Application Programming Interface — uygulama programlama arayüzü",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "Apt",
+  "a": "Apartman",
+  "n": "TR · adres"
+ },
+ {
+  "k": "ARM",
+  "a": "Advanced RISC Machines — işlemci mimarisi",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "ASD",
+  "a": "Autism Spectrum Disorder — otizm spektrum bozukluğu",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "ASM",
+  "a": "Aile Sağlığı Merkezi",
+  "n": "TR · sağlık"
+ },
+ {
+  "k": "AST",
+  "a": "Aspartate Aminotransferase — aspartat aminotransferaz (karaciğer enzimi)",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "ATK",
+  "a": "Adli Tıp Kurumu",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "ATM",
+  "a": "Automated Teller Machine — bankamatik",
+  "n": "EN · finans"
+ },
+ {
+  "k": "atm",
+  "a": "atmosfer (basınç birimi)",
+  "n": "TR · birim"
+ },
+ {
+  "k": "ATO",
+  "a": "Ankara Ticaret Odası",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "ATP",
+  "a": "Adenosine Triphosphate — adenozin trifosfat",
+  "n": "EN · biyoloji"
+ },
+ {
+  "k": "ATP",
+  "a": "Association of Tennis Professionals — Profesyonel Tenisçiler Birliği",
+  "n": "EN · spor"
+ },
+ {
+  "k": "ATV",
+  "a": "All-Terrain Vehicle — arazi aracı",
+  "n": "EN · otomotiv"
+ },
+ {
+  "k": "AUD",
+  "a": "Australian Dollar — Avustralya doları",
+  "n": "EN · para birimi"
+ },
+ {
+  "k": "AVI",
+  "a": "Audio Video Interleave — video dosya biçimi",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "AVM",
+  "a": "Alışveriş Merkezi",
+  "n": "TR · ticaret"
+ },
+ {
+  "k": "AWD",
+  "a": "All-Wheel Drive — tüm tekerlekten çekiş",
+  "n": "EN · otomotiv"
+ },
+ {
+  "k": "AWS",
+  "a": "Amazon Web Services",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "AYM",
+  "a": "Anayasa Mahkemesi",
+  "n": "TR · hukuk"
+ },
+ {
+  "k": "AYT",
+  "a": "Alan Yeterlilik Testi",
+  "n": "TR · eğitim"
+ },
+ {
+  "k": "B2B",
+  "a": "Business to Business — işletmeden işletmeye",
+  "n": "EN · ticaret"
+ },
+ {
+  "k": "B2C",
+  "a": "Business to Consumer — işletmeden tüketiciye",
+  "n": "EN · ticaret"
+ },
+ {
+  "k": "BAE",
+  "a": "Birleşik Arap Emirlikleri",
+  "n": "TR · ülke"
+ },
+ {
+  "k": "BBC",
+  "a": "British Broadcasting Corporation — İngiliz kamu yayıncısı",
+  "n": "EN · medya"
+ },
+ {
+  "k": "BBP",
+  "a": "Büyük Birlik Partisi",
+  "n": "TR · siyaset"
+ },
+ {
+  "k": "BBQ",
+  "a": "Barbecue — mangal",
+  "n": "EN · yemek"
+ },
+ {
+  "k": "BCE",
+  "a": "Before Common Era — ortak çağdan önce (Milattan Önce)",
+  "n": "EN · tarih"
+ },
+ {
+  "k": "BCG",
+  "a": "Bacillus Calmette–Guérin — verem aşısı",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "BDP",
+  "a": "Barış ve Demokrasi Partisi",
+  "n": "TR · siyaset"
+ },
+ {
+  "k": "BDT",
+  "a": "Bağımsız Devletler Topluluğu",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "BES",
+  "a": "Bireysel Emeklilik Sistemi",
+  "n": "TR · finans"
+ },
+ {
+  "k": "BFF",
+  "a": "Best Friends Forever — en yakın arkadaş",
+  "n": "EN · argo"
+ },
+ {
+  "k": "BİM",
+  "a": "Birleşik Mağazalar",
+  "n": "TR · ticaret"
+ },
+ {
+  "k": "BJK",
+  "a": "Beşiktaş Jimnastik Kulübü",
+  "n": "TR · spor"
+ },
+ {
+  "k": "BKM",
+  "a": "Bankalararası Kart Merkezi",
+  "n": "TR · finans"
+ },
+ {
+  "k": "bkz",
+  "a": "bakınız",
+  "n": "TR · dil"
+ },
+ {
+  "k": "BMI",
+  "a": "Body Mass Index — vücut kitle indeksi",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "BMR",
+  "a": "Basal Metabolic Rate — bazal metabolizma hızı",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "BMW",
+  "a": "Bayerische Motoren Werke — Bavyera Motor Fabrikaları",
+  "n": "EN · marka"
+ },
+ {
+  "k": "BOT",
+  "a": "Build–Operate–Transfer — Yap-İşlet-Devret",
+  "n": "EN · ekonomi"
+ },
+ {
+  "k": "BPM",
+  "a": "Beats Per Minute — dakikadaki vuruş sayısı",
+  "n": "EN · müzik"
+ },
+ {
+  "k": "BRB",
+  "a": "Be Right Back — hemen dönüyorum",
+  "n": "EN · argo"
+ },
+ {
+  "k": "BTC",
+  "a": "Bitcoin",
+  "n": "EN · finans"
+ },
+ {
+  "k": "BTC",
+  "a": "Bakü-Tiflis-Ceyhan (petrol boru hattı)",
+  "n": "TR · enerji"
+ },
+ {
+  "k": "BTK",
+  "a": "Bilgi Teknolojileri ve İletişim Kurumu",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "BTW",
+  "a": "By The Way — bu arada",
+  "n": "EN · argo"
+ },
+ {
+  "k": "Bul",
+  "a": "Bulvar",
+  "n": "TR · adres"
+ },
+ {
+  "k": "Cad",
+  "a": "Cadde",
+  "n": "TR · adres"
+ },
+ {
+  "k": "CAD",
+  "a": "Computer-Aided Design — bilgisayar destekli tasarım",
+  "n": "EN · mühendislik"
+ },
+ {
+  "k": "CAD",
+  "a": "Canadian Dollar — Kanada doları",
+  "n": "EN · para birimi"
+ },
+ {
+  "k": "cal",
+  "a": "kalori",
+  "n": "TR · birim"
+ },
+ {
+  "k": "CBC",
+  "a": "Complete Blood Count — tam kan sayımı",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "CBS",
+  "a": "Columbia Broadcasting System — ABD televizyon ağı",
+  "n": "EN · medya"
+ },
+ {
+  "k": "CDC",
+  "a": "Centers for Disease Control and Prevention — ABD Hastalık Kontrol ve Önleme Merkezleri",
+  "n": "EN · kurum"
+ },
+ {
+  "k": "CDN",
+  "a": "Content Delivery Network — içerik dağıtım ağı",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "CEO",
+  "a": "Chief Executive Officer — genel müdür / icra kurulu başkanı",
+  "n": "EN · iş"
+ },
+ {
+  "k": "CET",
+  "a": "Central European Time — Orta Avrupa Saati",
+  "n": "EN · zaman"
+ },
+ {
+  "k": "CFC",
+  "a": "Chlorofluorocarbon — kloroflorokarbon",
+  "n": "EN · kimya"
+ },
+ {
+  "k": "CFO",
+  "a": "Chief Financial Officer — finans direktörü",
+  "n": "EN · iş"
+ },
+ {
+  "k": "CHF",
+  "a": "Swiss Franc — İsviçre frangı",
+  "n": "EN · para birimi"
+ },
+ {
+  "k": "CHP",
+  "a": "Cumhuriyet Halk Partisi",
+  "n": "TR · siyaset"
+ },
+ {
+  "k": "CIA",
+  "a": "Central Intelligence Agency — ABD Merkezi İstihbarat Teşkilatı",
+  "n": "EN · kurum"
+ },
+ {
+  "k": "CLI",
+  "a": "Command-Line Interface — komut satırı arayüzü",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "CMK",
+  "a": "Ceza Muhakemesi Kanunu",
+  "n": "TR · hukuk"
+ },
+ {
+  "k": "CMS",
+  "a": "Content Management System — içerik yönetim sistemi",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "CNC",
+  "a": "Computer Numerical Control — bilgisayarlı sayısal denetim",
+  "n": "EN · mühendislik"
+ },
+ {
+  "k": "CNN",
+  "a": "Cable News Network — ABD haber kanalı",
+  "n": "EN · medya"
+ },
+ {
+  "k": "CNN",
+  "a": "Convolutional Neural Network — evrişimli sinir ağı",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "CNS",
+  "a": "Central Nervous System — merkezi sinir sistemi",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "CNY",
+  "a": "Chinese Yuan — Çin yuanı",
+  "n": "EN · para birimi"
+ },
+ {
+  "k": "COP",
+  "a": "Conference of the Parties — Taraflar Konferansı (BM iklim zirvesi)",
+  "n": "EN · kurum"
+ },
+ {
+  "k": "CPR",
+  "a": "Cardiopulmonary Resuscitation — kalp-akciğer canlandırma",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "CPU",
+  "a": "Central Processing Unit — merkezi işlem birimi",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "CRM",
+  "a": "Customer Relationship Management — müşteri ilişkileri yönetimi",
+  "n": "EN · iş"
+ },
+ {
+  "k": "CRP",
+  "a": "C-Reactive Protein — C-reaktif protein",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "CRT",
+  "a": "Cathode Ray Tube — katot ışınlı tüp",
+  "n": "EN · teknoloji"
+ },
+ {
+  "k": "CSF",
+  "a": "Cerebrospinal Fluid — beyin omurilik sıvısı",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "CSS",
+  "a": "Cascading Style Sheets — basamaklı stil sayfaları",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "CSV",
+  "a": "Comma-Separated Values — virgülle ayrılmış değerler",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "CTA",
+  "a": "Call To Action — eylem çağrısı",
+  "n": "EN · pazarlama"
+ },
+ {
+  "k": "CTO",
+  "a": "Chief Technology Officer — teknoloji direktörü",
+  "n": "EN · iş"
+ },
+ {
+  "k": "DDR",
+  "a": "Double Data Rate — çift veri hızlı bellek",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "DDT",
+  "a": "Dichlorodiphenyltrichloroethane — bir böcek ilacı",
+  "n": "EN · kimya"
+ },
+ {
+  "k": "DEÜ",
+  "a": "Dokuz Eylül Üniversitesi",
+  "n": "TR · üniversite"
+ },
+ {
+  "k": "DGS",
+  "a": "Dikey Geçiş Sınavı",
+  "n": "TR · eğitim"
+ },
+ {
+  "k": "DHA",
+  "a": "Demirören Haber Ajansı (eski adıyla Doğan Haber Ajansı)",
+  "n": "TR · medya"
+ },
+ {
+  "k": "DHA",
+  "a": "Docosahexaenoic Acid — dokosaheksaenoik asit (omega-3)",
+  "n": "EN · biyokimya"
+ },
+ {
+  "k": "DHL",
+  "a": "Dalsey, Hillblom and Lynn — kargo şirketi",
+  "n": "EN · marka"
+ },
+ {
+  "k": "DİE",
+  "a": "Devlet İstatistik Enstitüsü (bugünkü TÜİK)",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "DIY",
+  "a": "Do It Yourself — kendin yap",
+  "n": "EN · gündelik"
+ },
+ {
+  "k": "DLC",
+  "a": "Downloadable Content — indirilebilir içerik",
+  "n": "EN · oyun"
+ },
+ {
+  "k": "DMO",
+  "a": "Devlet Malzeme Ofisi",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "DNA",
+  "a": "Deoxyribonucleic Acid — deoksiribonükleik asit",
+  "n": "EN · biyoloji"
+ },
+ {
+  "k": "DNS",
+  "a": "Domain Name System — alan adı sistemi",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "DOI",
+  "a": "Digital Object Identifier — sayısal nesne tanımlayıcı",
+  "n": "EN · akademi"
+ },
+ {
+  "k": "DOM",
+  "a": "Document Object Model — belge nesne modeli",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "DPI",
+  "a": "Dots Per Inch — inç başına nokta",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "DPT",
+  "a": "Devlet Planlama Teşkilatı",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "DPT",
+  "a": "Difteri-Pertussis-Tetanoz aşısı",
+  "n": "TR · tıp"
+ },
+ {
+  "k": "DRM",
+  "a": "Digital Rights Management — sayısal hak yönetimi",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "DSİ",
+  "a": "Devlet Su İşleri",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "DSL",
+  "a": "Digital Subscriber Line — sayısal abone hattı",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "DSÖ",
+  "a": "Dünya Sağlık Örgütü",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "DSP",
+  "a": "Demokratik Sol Parti",
+  "n": "TR · siyaset"
+ },
+ {
+  "k": "DSP",
+  "a": "Digital Signal Processing — sayısal sinyal işleme",
+  "n": "EN · mühendislik"
+ },
+ {
+  "k": "DST",
+  "a": "Daylight Saving Time — yaz saati uygulaması",
+  "n": "EN · zaman"
+ },
+ {
+  "k": "DTÖ",
+  "a": "Dünya Ticaret Örgütü",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "DTP",
+  "a": "Demokratik Toplum Partisi",
+  "n": "TR · siyaset"
+ },
+ {
+  "k": "DVD",
+  "a": "Digital Versatile Disc (ilk adıyla Digital Video Disc) — sayısal çok yönlü disk",
+  "n": "EN · teknoloji"
+ },
+ {
+  "k": "DVT",
+  "a": "Deep Vein Thrombosis — derin ven trombozu",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "DYP",
+  "a": "Doğru Yol Partisi",
+  "n": "TR · siyaset"
+ },
+ {
+  "k": "EBA",
+  "a": "Eğitim Bilişim Ağı",
+  "n": "TR · eğitim"
+ },
+ {
+  "k": "ECB",
+  "a": "European Central Bank — Avrupa Merkez Bankası",
+  "n": "EN · kurum"
+ },
+ {
+  "k": "ECG",
+  "a": "Electrocardiogram — elektrokardiyogram",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "ECO",
+  "a": "Economic Cooperation Organization — Ekonomik İşbirliği Teşkilatı",
+  "n": "EN · kurum"
+ },
+ {
+  "k": "ECT",
+  "a": "Electroconvulsive Therapy — elektrokonvülsif tedavi",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "Ecz",
+  "a": "Eczacı",
+  "n": "TR · unvan"
+ },
+ {
+  "k": "EEG",
+  "a": "Elektroensefalografi",
+  "n": "TR · tıp"
+ },
+ {
+  "k": "EET",
+  "a": "Eastern European Time — Doğu Avrupa Saati",
+  "n": "EN · zaman"
+ },
+ {
+  "k": "EFL",
+  "a": "English as a Foreign Language — yabancı dil olarak İngilizce",
+  "n": "EN · eğitim"
+ },
+ {
+  "k": "EFT",
+  "a": "Elektronik Fon Transferi",
+  "n": "TR · finans"
+ },
+ {
+  "k": "EGM",
+  "a": "Emniyet Genel Müdürlüğü",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "EGO",
+  "a": "Elektrik, Havagazı ve Otobüs İşletme Müessesesi (Ankara)",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "EKG",
+  "a": "Elektrokardiyografi",
+  "n": "TR · tıp"
+ },
+ {
+  "k": "ELT",
+  "a": "English Language Teaching — İngiliz dili eğitimi",
+  "n": "EN · eğitim"
+ },
+ {
+  "k": "EMF",
+  "a": "Electromotive Force — elektromotor kuvvet",
+  "n": "EN · fizik"
+ },
+ {
+  "k": "EMG",
+  "a": "Elektromiyografi",
+  "n": "TR · tıp"
+ },
+ {
+  "k": "EMO",
+  "a": "Elektrik Mühendisleri Odası",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "ENT",
+  "a": "Ear, Nose and Throat — kulak burun boğaz (KBB)",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "EPA",
+  "a": "Environmental Protection Agency — ABD Çevre Koruma Ajansı",
+  "n": "EN · kurum"
+ },
+ {
+  "k": "EPS",
+  "a": "Earnings Per Share — hisse başına kazanç",
+  "n": "EN · finans"
+ },
+ {
+  "k": "ERP",
+  "a": "Enterprise Resource Planning — kurumsal kaynak planlaması",
+  "n": "EN · iş"
+ },
+ {
+  "k": "ESA",
+  "a": "European Space Agency — Avrupa Uzay Ajansı",
+  "n": "EN · kurum"
+ },
+ {
+  "k": "ESG",
+  "a": "Environmental, Social and Governance — çevresel, sosyal ve yönetişim",
+  "n": "EN · finans"
+ },
+ {
+  "k": "ESL",
+  "a": "English as a Second Language — ikinci dil olarak İngilizce",
+  "n": "EN · eğitim"
+ },
+ {
+  "k": "EST",
+  "a": "Eastern Standard Time — ABD Doğu Standart Saati",
+  "n": "EN · zaman"
+ },
+ {
+  "k": "ETA",
+  "a": "Estimated Time of Arrival — tahmini varış zamanı",
+  "n": "EN · ulaşım"
+ },
+ {
+  "k": "ETF",
+  "a": "Exchange-Traded Fund — borsa yatırım fonu",
+  "n": "EN · finans"
+ },
+ {
+  "k": "EUR",
+  "a": "Euro",
+  "n": "EN · para birimi"
+ },
+ {
+  "k": "EYT",
+  "a": "Emeklilikte Yaşa Takılanlar",
+  "n": "TR · toplum"
+ },
+ {
+  "k": "Fak",
+  "a": "Fakülte",
+  "n": "TR · eğitim"
+ },
+ {
+  "k": "FAO",
+  "a": "Food and Agriculture Organization — BM Gıda ve Tarım Örgütü",
+  "n": "EN · kurum"
+ },
+ {
+  "k": "FAQ",
+  "a": "Frequently Asked Questions — sıkça sorulan sorular",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "FBI",
+  "a": "Federal Bureau of Investigation — ABD Federal Soruşturma Bürosu",
+  "n": "EN · kurum"
+ },
+ {
+  "k": "FDA",
+  "a": "Food and Drug Administration — ABD Gıda ve İlaç Dairesi",
+  "n": "EN · kurum"
+ },
+ {
+  "k": "Fed",
+  "a": "Federal Reserve — ABD Merkez Bankası",
+  "n": "EN · finans"
+ },
+ {
+  "k": "FIA",
+  "a": "Fédération Internationale de l'Automobile — Uluslararası Otomobil Federasyonu",
+  "n": "EN · spor"
+ },
+ {
+  "k": "FPS",
+  "a": "Frames Per Second — saniyedeki kare sayısı",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "FPS",
+  "a": "First-Person Shooter — birinci şahıs nişancı oyunu",
+  "n": "EN · oyun"
+ },
+ {
+  "k": "FSH",
+  "a": "Follicle-Stimulating Hormone — folikül uyarıcı hormon",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "FTP",
+  "a": "File Transfer Protocol — dosya aktarım protokolü",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "FYI",
+  "a": "For Your Information — bilginize",
+  "n": "EN · iş"
+ },
+ {
+  "k": "GAP",
+  "a": "Güneydoğu Anadolu Projesi",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "GBP",
+  "a": "Pound Sterling — İngiliz sterlini",
+  "n": "EN · para birimi"
+ },
+ {
+  "k": "GCC",
+  "a": "GNU Compiler Collection — GNU derleyici koleksiyonu",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "GCC",
+  "a": "Gulf Cooperation Council — Körfez İşbirliği Konseyi",
+  "n": "EN · kurum"
+ },
+ {
+  "k": "GDO",
+  "a": "Genetiği Değiştirilmiş Organizma",
+  "n": "TR · biyoloji"
+ },
+ {
+  "k": "GDP",
+  "a": "Gross Domestic Product — gayrisafi yurt içi hasıla",
+  "n": "EN · ekonomi"
+ },
+ {
+  "k": "GES",
+  "a": "Güneş Enerjisi Santrali",
+  "n": "TR · enerji"
+ },
+ {
+  "k": "GFR",
+  "a": "Glomerular Filtration Rate — glomerüler filtrasyon hızı",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "GHz",
+  "a": "gigahertz",
+  "n": "EN · birim"
+ },
+ {
+  "k": "GİB",
+  "a": "Gelir İdaresi Başkanlığı",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "GIF",
+  "a": "Graphics Interchange Format — grafik değişim biçimi",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "GIS",
+  "a": "Geographic Information System — coğrafi bilgi sistemi",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "GMO",
+  "a": "Genetically Modified Organism — genetiği değiştirilmiş organizma",
+  "n": "EN · biyoloji"
+ },
+ {
+  "k": "GMT",
+  "a": "Greenwich Mean Time — Greenwich ortalama saati",
+  "n": "EN · zaman"
+ },
+ {
+  "k": "GNP",
+  "a": "Gross National Product — gayrisafi millî hasıla",
+  "n": "EN · ekonomi"
+ },
+ {
+  "k": "GNU",
+  "a": "GNU's Not Unix — özgür yazılım projesi",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "GOP",
+  "a": "Grand Old Party — ABD Cumhuriyetçi Parti",
+  "n": "EN · siyaset"
+ },
+ {
+  "k": "GPA",
+  "a": "Grade Point Average — not ortalaması",
+  "n": "EN · eğitim"
+ },
+ {
+  "k": "GPL",
+  "a": "GNU General Public License — GNU Genel Kamu Lisansı",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "GPS",
+  "a": "Global Positioning System — küresel konum belirleme sistemi",
+  "n": "EN · teknoloji"
+ },
+ {
+  "k": "GPT",
+  "a": "Generative Pre-trained Transformer — üretken ön eğitimli dönüştürücü",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "GPU",
+  "a": "Graphics Processing Unit — grafik işlem birimi",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "GRE",
+  "a": "Graduate Record Examinations — ABD lisansüstü giriş sınavı",
+  "n": "EN · eğitim"
+ },
+ {
+  "k": "GSB",
+  "a": "Gençlik ve Spor Bakanlığı",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "GSM",
+  "a": "Global System for Mobile Communications — mobil iletişim standardı",
+  "n": "EN · iletişim"
+ },
+ {
+  "k": "GSS",
+  "a": "Genel Sağlık Sigortası",
+  "n": "TR · sağlık"
+ },
+ {
+  "k": "GTA",
+  "a": "Grand Theft Auto — bilgisayar oyunu serisi",
+  "n": "EN · oyun"
+ },
+ {
+  "k": "GUI",
+  "a": "Graphical User Interface — grafik kullanıcı arayüzü",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "hCG",
+  "a": "Human Chorionic Gonadotropin — insan koryonik gonadotropini (gebelik hormonu)",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "HDD",
+  "a": "Hard Disk Drive — sabit disk",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "HDL",
+  "a": "High-Density Lipoprotein — yüksek yoğunluklu lipoprotein (iyi kolesterol)",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "HDP",
+  "a": "Halkların Demokratik Partisi",
+  "n": "TR · siyaset"
+ },
+ {
+  "k": "HDR",
+  "a": "High Dynamic Range — yüksek dinamik aralık",
+  "n": "EN · teknoloji"
+ },
+ {
+  "k": "HES",
+  "a": "Hidroelektrik Santrali",
+  "n": "TR · enerji"
+ },
+ {
+  "k": "HES",
+  "a": "Hayat Eve Sığar (salgın dönemi uygulaması)",
+  "n": "TR · sağlık"
+ },
+ {
+  "k": "HGS",
+  "a": "Hızlı Geçiş Sistemi",
+  "n": "TR · ulaşım"
+ },
+ {
+  "k": "HIV",
+  "a": "Human Immunodeficiency Virus — insan bağışıklık yetmezliği virüsü",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "HMK",
+  "a": "Hukuk Muhakemeleri Kanunu",
+  "n": "TR · hukuk"
+ },
+ {
+  "k": "HMS",
+  "a": "His/Her Majesty's Ship — Kraliyet Donanması gemisi",
+  "n": "EN · askerî"
+ },
+ {
+  "k": "HPV",
+  "a": "Human Papillomavirus — insan papilloma virüsü",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "HSE",
+  "a": "Health, Safety and Environment — sağlık, güvenlik ve çevre",
+  "n": "EN · iş"
+ },
+ {
+  "k": "HSK",
+  "a": "Hâkimler ve Savcılar Kurulu",
+  "n": "TR · hukuk"
+ },
+ {
+  "k": "HSV",
+  "a": "Herpes Simplex Virus — uçuk virüsü",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "HSV",
+  "a": "Hue, Saturation, Value — ton, doygunluk, değer (renk modeli)",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "HUD",
+  "a": "Head-Up Display — göz hizası gösterge",
+  "n": "EN · teknoloji"
+ },
+ {
+  "k": "CB",
+  "a": "Cumhurbaşkanlığı / Cumhurbaşkanı",
+  "n": "TR · siyaset"
+ },
+ {
+  "k": "EM",
+  "a": "Endüstri Mühendisliği",
+  "n": "TR · mühendislik"
+ },
+ {
+  "k": "As",
+  "a": "Arsenik (element simgesi)",
+  "n": "TR · kimya"
+ },
+ {
+  "k": "Doç",
+  "a": "Doçent",
+  "n": "TR · unvan"
+ },
+ {
+  "k": "Gen",
+  "a": "General",
+  "n": "TR · askerî"
+ },
+ {
+  "k": "hk",
+  "a": "hakkında",
+  "n": "TR · dil"
+ },
+ {
+  "k": "age",
+  "a": "adı geçen eser (a.g.e.)",
+  "n": "TR · akademi"
+ },
+ {
+  "k": "ABD",
+  "a": "Anabilim Dalı",
+  "n": "TR · eğitim"
+ },
+ {
+  "k": "AGİ",
+  "a": "Asgari Geçim İndirimi",
+  "n": "TR · finans"
+ },
+ {
+  "k": "DİB",
+  "a": "Diyanet İşleri Başkanlığı",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "DEM",
+  "a": "Halkların Eşitlik ve Demokrasi Partisi (DEM Parti)",
+  "n": "TR · siyaset"
+ },
+ {
+  "k": "BCC",
+  "a": "Blind Carbon Copy — gizli bilgi kopyası (e-posta)",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "CVV",
+  "a": "Card Verification Value — kart doğrulama kodu",
+  "n": "EN · finans"
+ },
+ {
+  "k": "HBO",
+  "a": "Home Box Office — ABD televizyon kanalı",
+  "n": "EN · medya"
+ },
+ {
+  "k": "BTS",
+  "a": "Bangtan Sonyeondan — Güney Koreli müzik grubu",
+  "n": "EN · müzik"
+ }
+]

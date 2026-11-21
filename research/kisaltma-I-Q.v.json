@@ -1,0 +1,2187 @@
+[
+ {
+  "k": "IA",
+  "a": "Iowa — ABD eyaleti",
+  "n": "EN · ABD eyalet kodu"
+ },
+ {
+  "k": "IB",
+  "a": "International Baccalaureate — uluslararası lise diploma programı",
+  "n": "EN · eğitim"
+ },
+ {
+  "k": "IC",
+  "a": "Integrated Circuit — tümleşik devre",
+  "n": "EN · elektronik"
+ },
+ {
+  "k": "ID",
+  "a": "Idaho — ABD eyaleti",
+  "n": "EN · ABD eyalet kodu"
+ },
+ {
+  "k": "ID",
+  "a": "Identity / Identification — kimlik",
+  "n": "EN · genel"
+ },
+ {
+  "k": "ie",
+  "a": "id est — yani, başka bir deyişle (Latince)",
+  "n": "EN · genel"
+ },
+ {
+  "k": "IE",
+  "a": "Industrial Engineering — endüstri mühendisliği",
+  "n": "EN · mühendislik"
+ },
+ {
+  "k": "IE",
+  "a": "Ireland — İrlanda",
+  "n": "EN · ülke kodu"
+ },
+ {
+  "k": "IF",
+  "a": "Impact Factor — etki faktörü (dergi atıf ölçüsü)",
+  "n": "EN · akademi"
+ },
+ {
+  "k": "IG",
+  "a": "Instagram",
+  "n": "EN · internet"
+ },
+ {
+  "k": "IL",
+  "a": "Illinois — ABD eyaleti",
+  "n": "EN · ABD eyalet kodu"
+ },
+ {
+  "k": "IL",
+  "a": "Israel — İsrail",
+  "n": "EN · ülke kodu"
+ },
+ {
+  "k": "IM",
+  "a": "Instant Messaging — anlık mesajlaşma",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "IM",
+  "a": "Intramuscular — kas içi (enjeksiyon)",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "IN",
+  "a": "Indiana — ABD eyaleti",
+  "n": "EN · ABD eyalet kodu"
+ },
+ {
+  "k": "IN",
+  "a": "India — Hindistan",
+  "n": "EN · ülke kodu"
+ },
+ {
+  "k": "IO",
+  "a": "Input/Output (I/O) — giriş/çıkış",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "IP",
+  "a": "Internet Protocol — internet protokolü (IP adresi)",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "IP",
+  "a": "Intellectual Property — fikrî mülkiyet",
+  "n": "EN · hukuk"
+ },
+ {
+  "k": "IQ",
+  "a": "Intelligence Quotient — zekâ bölümü",
+  "n": "EN · psikoloji"
+ },
+ {
+  "k": "IQ",
+  "a": "Iraq — Irak",
+  "n": "EN · ülke kodu"
+ },
+ {
+  "k": "IR",
+  "a": "Infrared — kızılötesi",
+  "n": "EN · fizik"
+ },
+ {
+  "k": "IR",
+  "a": "Iran — İran",
+  "n": "EN · ülke kodu"
+ },
+ {
+  "k": "IS",
+  "a": "Information Systems — bilgi sistemleri",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "IS",
+  "a": "Iceland — İzlanda",
+  "n": "EN · ülke kodu"
+ },
+ {
+  "k": "IT",
+  "a": "Information Technology — bilgi teknolojileri",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "IT",
+  "a": "Italy — İtalya",
+  "n": "EN · ülke kodu"
+ },
+ {
+  "k": "IU",
+  "a": "International Unit — uluslararası birim (ilaç/vitamin dozu)",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "IV",
+  "a": "Intravenous — damar içi (serum, enjeksiyon)",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "İK",
+  "a": "İnsan Kaynakları",
+  "n": "TR · iş"
+ },
+ {
+  "k": "İÖ",
+  "a": "İsa'dan Önce",
+  "n": "TR · tarih"
+ },
+ {
+  "k": "İS",
+  "a": "İsa'dan Sonra",
+  "n": "TR · tarih"
+ },
+ {
+  "k": "İÜ",
+  "a": "İstanbul Üniversitesi",
+  "n": "TR · üniversite"
+ },
+ {
+  "k": "JD",
+  "a": "Juris Doctor — hukuk doktorası (ABD hukuk diploması)",
+  "n": "EN · eğitim"
+ },
+ {
+  "k": "JK",
+  "a": "Just kidding — şaka yapıyorum",
+  "n": "EN · internet"
+ },
+ {
+  "k": "JM",
+  "a": "Jamaica — Jamaika",
+  "n": "EN · ülke kodu"
+ },
+ {
+  "k": "JO",
+  "a": "Jordan — Ürdün",
+  "n": "EN · ülke kodu"
+ },
+ {
+  "k": "JP",
+  "a": "Japan — Japonya",
+  "n": "EN · ülke kodu"
+ },
+ {
+  "k": "Jr",
+  "a": "Junior — oğul, küçük (aynı adı taşıyan babadan ayırmak için)",
+  "n": "EN · genel"
+ },
+ {
+  "k": "JS",
+  "a": "JavaScript",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "JV",
+  "a": "Joint Venture — ortak girişim",
+  "n": "EN · iş"
+ },
+ {
+  "k": "KB",
+  "a": "Kilobyte — kilobayt",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "KB",
+  "a": "Knowledge Base — bilgi tabanı",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "KE",
+  "a": "Kenya",
+  "n": "EN · ülke kodu"
+ },
+ {
+  "k": "KG",
+  "a": "Kyrgyzstan — Kırgızistan",
+  "n": "EN · ülke kodu"
+ },
+ {
+  "k": "kg",
+  "a": "Kilogram",
+  "n": "TR · ölçü"
+ },
+ {
+  "k": "KH",
+  "a": "Cambodia — Kamboçya",
+  "n": "EN · ülke kodu"
+ },
+ {
+  "k": "kJ",
+  "a": "Kilojoule — kilojul",
+  "n": "EN · ölçü"
+ },
+ {
+  "k": "KL",
+  "a": "Kuala Lumpur",
+  "n": "EN · yer"
+ },
+ {
+  "k": "km",
+  "a": "Kilometre",
+  "n": "TR · ölçü"
+ },
+ {
+  "k": "KO",
+  "a": "Knockout — nakavt",
+  "n": "EN · spor"
+ },
+ {
+  "k": "KP",
+  "a": "North Korea — Kuzey Kore",
+  "n": "EN · ülke kodu"
+ },
+ {
+  "k": "KR",
+  "a": "South Korea — Güney Kore",
+  "n": "EN · ülke kodu"
+ },
+ {
+  "k": "KS",
+  "a": "Kansas — ABD eyaleti",
+  "n": "EN · ABD eyalet kodu"
+ },
+ {
+  "k": "kV",
+  "a": "Kilovolt",
+  "n": "EN · ölçü"
+ },
+ {
+  "k": "kW",
+  "a": "Kilowatt — kilovat",
+  "n": "EN · ölçü"
+ },
+ {
+  "k": "KW",
+  "a": "Kuwait — Kuveyt",
+  "n": "EN · ülke kodu"
+ },
+ {
+  "k": "KY",
+  "a": "Kentucky — ABD eyaleti",
+  "n": "EN · ABD eyalet kodu"
+ },
+ {
+  "k": "KZ",
+  "a": "Kazakhstan — Kazakistan",
+  "n": "EN · ülke kodu"
+ },
+ {
+  "k": "LA",
+  "a": "Louisiana — ABD eyaleti",
+  "n": "EN · ABD eyalet kodu"
+ },
+ {
+  "k": "LA",
+  "a": "Los Angeles",
+  "n": "EN · yer"
+ },
+ {
+  "k": "lb",
+  "a": "Libra (pound) — libre, İngiliz ağırlık birimi",
+  "n": "EN · ölçü"
+ },
+ {
+  "k": "LB",
+  "a": "Lebanon — Lübnan",
+  "n": "EN · ülke kodu"
+ },
+ {
+  "k": "LF",
+  "a": "Line Feed — satır besleme karakteri",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "LG",
+  "a": "Lucky GoldStar — Güney Koreli elektronik şirketi",
+  "n": "EN · marka"
+ },
+ {
+  "k": "LH",
+  "a": "Luteinizing Hormone — lüteinleştirici hormon",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "LK",
+  "a": "Sri Lanka",
+  "n": "EN · ülke kodu"
+ },
+ {
+  "k": "ln",
+  "a": "Natural logarithm (logarithmus naturalis) — doğal logaritma",
+  "n": "EN · matematik"
+ },
+ {
+  "k": "LP",
+  "a": "Long Play — uzunçalar plak",
+  "n": "EN · müzik"
+ },
+ {
+  "k": "LP",
+  "a": "Linear Programming — doğrusal programlama",
+  "n": "EN · yöneylem"
+ },
+ {
+  "k": "LT",
+  "a": "Lithuania — Litvanya",
+  "n": "EN · ülke kodu"
+ },
+ {
+  "k": "LU",
+  "a": "Luxembourg — Lüksemburg",
+  "n": "EN · ülke kodu"
+ },
+ {
+  "k": "LV",
+  "a": "Latvia — Letonya",
+  "n": "EN · ülke kodu"
+ },
+ {
+  "k": "lx",
+  "a": "Lux — lüks (aydınlanma birimi)",
+  "n": "EN · ölçü"
+ },
+ {
+  "k": "ly",
+  "a": "Light-year — ışık yılı",
+  "n": "EN · astronomi"
+ },
+ {
+  "k": "LY",
+  "a": "Libya",
+  "n": "EN · ülke kodu"
+ },
+ {
+  "k": "MA",
+  "a": "Massachusetts — ABD eyaleti",
+  "n": "EN · ABD eyalet kodu"
+ },
+ {
+  "k": "MA",
+  "a": "Master of Arts — (sosyal bilimlerde) yüksek lisans",
+  "n": "EN · eğitim"
+ },
+ {
+  "k": "MA",
+  "a": "Morocco — Fas",
+  "n": "EN · ülke kodu"
+ },
+ {
+  "k": "MB",
+  "a": "Megabyte — megabayt",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "MC",
+  "a": "Master of Ceremonies — sunucu, takdimci; (rap'te) şarkıcı",
+  "n": "EN · genel"
+ },
+ {
+  "k": "MD",
+  "a": "Maryland — ABD eyaleti",
+  "n": "EN · ABD eyalet kodu"
+ },
+ {
+  "k": "MD",
+  "a": "Doctor of Medicine (Medicinae Doctor) — tıp doktoru",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "ME",
+  "a": "Maine — ABD eyaleti",
+  "n": "EN · ABD eyalet kodu"
+ },
+ {
+  "k": "mg",
+  "a": "Miligram",
+  "n": "TR · ölçü"
+ },
+ {
+  "k": "MI",
+  "a": "Michigan — ABD eyaleti",
+  "n": "EN · ABD eyalet kodu"
+ },
+ {
+  "k": "MI",
+  "a": "Myocardial Infarction — miyokard enfarktüsü (kalp krizi)",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "MK",
+  "a": "North Macedonia — Kuzey Makedonya",
+  "n": "EN · ülke kodu"
+ },
+ {
+  "k": "ML",
+  "a": "Machine Learning — makine öğrenmesi",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "mL",
+  "a": "Mililitre",
+  "n": "TR · ölçü"
+ },
+ {
+  "k": "mm",
+  "a": "Milimetre",
+  "n": "TR · ölçü"
+ },
+ {
+  "k": "MN",
+  "a": "Minnesota — ABD eyaleti",
+  "n": "EN · ABD eyalet kodu"
+ },
+ {
+  "k": "MN",
+  "a": "Mongolia — Moğolistan",
+  "n": "EN · ülke kodu"
+ },
+ {
+  "k": "MO",
+  "a": "Missouri — ABD eyaleti",
+  "n": "EN · ABD eyalet kodu"
+ },
+ {
+  "k": "MO",
+  "a": "Modus Operandi — çalışma/işleyiş biçimi (Latince)",
+  "n": "EN · genel"
+ },
+ {
+  "k": "MÖ",
+  "a": "Milattan Önce",
+  "n": "TR · tarih"
+ },
+ {
+  "k": "MP",
+  "a": "Member of Parliament — milletvekili",
+  "n": "EN · siyaset"
+ },
+ {
+  "k": "MP",
+  "a": "Megapixel — megapiksel",
+  "n": "EN · teknoloji"
+ },
+ {
+  "k": "Mr",
+  "a": "Mister — Bay",
+  "n": "EN · genel"
+ },
+ {
+  "k": "MR",
+  "a": "Manyetik Rezonans (görüntüleme)",
+  "n": "TR · tıp"
+ },
+ {
+  "k": "MS",
+  "a": "Microsoft",
+  "n": "EN · marka"
+ },
+ {
+  "k": "MS",
+  "a": "Milattan Sonra",
+  "n": "TR · tarih"
+ },
+ {
+  "k": "MS",
+  "a": "Multipl Skleroz",
+  "n": "TR · tıp"
+ },
+ {
+  "k": "MT",
+  "a": "Montana — ABD eyaleti",
+  "n": "EN · ABD eyalet kodu"
+ },
+ {
+  "k": "MT",
+  "a": "Malta",
+  "n": "EN · ülke kodu"
+ },
+ {
+  "k": "MV",
+  "a": "Music Video — müzik klibi",
+  "n": "EN · müzik"
+ },
+ {
+  "k": "MW",
+  "a": "Megawatt — megavat",
+  "n": "EN · ölçü"
+ },
+ {
+  "k": "MX",
+  "a": "Mexico — Meksika",
+  "n": "EN · ülke kodu"
+ },
+ {
+  "k": "MY",
+  "a": "Malaysia — Malezya",
+  "n": "EN · ülke kodu"
+ },
+ {
+  "k": "MÜ",
+  "a": "Marmara Üniversitesi",
+  "n": "TR · üniversite"
+ },
+ {
+  "k": "NA",
+  "a": "Not Applicable / Not Available (N/A) — uygulanamaz / mevcut değil",
+  "n": "EN · genel"
+ },
+ {
+  "k": "NA",
+  "a": "North America — Kuzey Amerika",
+  "n": "EN · yer"
+ },
+ {
+  "k": "NB",
+  "a": "Nota Bene — iyi not edin, dikkat (Latince)",
+  "n": "EN · genel"
+ },
+ {
+  "k": "NC",
+  "a": "North Carolina — ABD eyaleti",
+  "n": "EN · ABD eyalet kodu"
+ },
+ {
+  "k": "ND",
+  "a": "North Dakota — ABD eyaleti",
+  "n": "EN · ABD eyalet kodu"
+ },
+ {
+  "k": "NE",
+  "a": "Nebraska — ABD eyaleti",
+  "n": "EN · ABD eyalet kodu"
+ },
+ {
+  "k": "NE",
+  "a": "Northeast — kuzeydoğu",
+  "n": "EN · yön"
+ },
+ {
+  "k": "NG",
+  "a": "Nigeria — Nijerya",
+  "n": "EN · ülke kodu"
+ },
+ {
+  "k": "NH",
+  "a": "New Hampshire — ABD eyaleti",
+  "n": "EN · ABD eyalet kodu"
+ },
+ {
+  "k": "NJ",
+  "a": "New Jersey — ABD eyaleti",
+  "n": "EN · ABD eyalet kodu"
+ },
+ {
+  "k": "NL",
+  "a": "Netherlands — Hollanda",
+  "n": "EN · ülke kodu"
+ },
+ {
+  "k": "NM",
+  "a": "New Mexico — ABD eyaleti",
+  "n": "EN · ABD eyalet kodu"
+ },
+ {
+  "k": "nm",
+  "a": "Nanometre",
+  "n": "TR · ölçü"
+ },
+ {
+  "k": "NO",
+  "a": "Norway — Norveç",
+  "n": "EN · ülke kodu"
+ },
+ {
+  "k": "No",
+  "a": "Numero — numara",
+  "n": "TR · genel"
+ },
+ {
+  "k": "NP",
+  "a": "Nondeterministic Polynomial time — belirlenimci olmayan polinom zaman (karmaşıklık sınıfı)",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "NP",
+  "a": "Nepal",
+  "n": "EN · ülke kodu"
+ },
+ {
+  "k": "NV",
+  "a": "Nevada — ABD eyaleti",
+  "n": "EN · ABD eyalet kodu"
+ },
+ {
+  "k": "NW",
+  "a": "Northwest — kuzeybatı",
+  "n": "EN · yön"
+ },
+ {
+  "k": "NY",
+  "a": "New York — ABD eyaleti",
+  "n": "EN · ABD eyalet kodu"
+ },
+ {
+  "k": "NZ",
+  "a": "New Zealand — Yeni Zelanda",
+  "n": "EN · ülke kodu"
+ },
+ {
+  "k": "OD",
+  "a": "Overdose — aşırı doz",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "OH",
+  "a": "Ohio — ABD eyaleti",
+  "n": "EN · ABD eyalet kodu"
+ },
+ {
+  "k": "OK",
+  "a": "Oklahoma — ABD eyaleti",
+  "n": "EN · ABD eyalet kodu"
+ },
+ {
+  "k": "OK",
+  "a": "Okay — tamam",
+  "n": "EN · genel"
+ },
+ {
+  "k": "OM",
+  "a": "Oman — Umman",
+  "n": "EN · ülke kodu"
+ },
+ {
+  "k": "OP",
+  "a": "Original Poster — gönderiyi/başlığı açan kişi",
+  "n": "EN · internet"
+ },
+ {
+  "k": "Op",
+  "a": "Opus — eser (bestecinin eser numarası)",
+  "n": "EN · müzik"
+ },
+ {
+  "k": "Op",
+  "a": "Operatör (Op. Dr.: operatör doktor, cerrah)",
+  "n": "TR · tıp"
+ },
+ {
+  "k": "OR",
+  "a": "Oregon — ABD eyaleti",
+  "n": "EN · ABD eyalet kodu"
+ },
+ {
+  "k": "OR",
+  "a": "Operating Room — ameliyathane",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "OR",
+  "a": "Operations Research — yöneylem araştırması",
+  "n": "EN · yöneylem"
+ },
+ {
+  "k": "OS",
+  "a": "Operating System — işletim sistemi",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "OT",
+  "a": "Overtime — fazla mesai; uzatma",
+  "n": "EN · genel"
+ },
+ {
+  "k": "oz",
+  "a": "Ounce — ons",
+  "n": "EN · ölçü"
+ },
+ {
+  "k": "PA",
+  "a": "Pennsylvania — ABD eyaleti",
+  "n": "EN · ABD eyalet kodu"
+ },
+ {
+  "k": "PA",
+  "a": "Public Address (system) — anons/seslendirme sistemi",
+  "n": "EN · teknoloji"
+ },
+ {
+  "k": "Pa",
+  "a": "Pascal — paskal (basınç birimi)",
+  "n": "EN · ölçü"
+ },
+ {
+  "k": "PB",
+  "a": "Petabyte — petabayt",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "PC",
+  "a": "Personal Computer — kişisel bilgisayar",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "PC",
+  "a": "Politically Correct — siyaseten doğru",
+  "n": "EN · genel"
+ },
+ {
+  "k": "PD",
+  "a": "Police Department — polis teşkilatı (ABD)",
+  "n": "EN · kurum"
+ },
+ {
+  "k": "PE",
+  "a": "Physical Education — beden eğitimi",
+  "n": "EN · eğitim"
+ },
+ {
+  "k": "PE",
+  "a": "Peru",
+  "n": "EN · ülke kodu"
+ },
+ {
+  "k": "PG",
+  "a": "Parental Guidance — ebeveyn rehberliği (film sınıflandırması)",
+  "n": "EN · medya"
+ },
+ {
+  "k": "pH",
+  "a": "Potential of Hydrogen — asitlik/bazlık ölçüsü",
+  "n": "EN · kimya"
+ },
+ {
+  "k": "PH",
+  "a": "Philippines — Filipinler",
+  "n": "EN · ülke kodu"
+ },
+ {
+  "k": "PI",
+  "a": "Principal Investigator — proje yürütücüsü (bilimsel araştırma)",
+  "n": "EN · akademi"
+ },
+ {
+  "k": "PI",
+  "a": "Private Investigator — özel dedektif",
+  "n": "EN · genel"
+ },
+ {
+  "k": "PK",
+  "a": "Primary Key — birincil anahtar (veritabanı)",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "PK",
+  "a": "Pakistan",
+  "n": "EN · ülke kodu"
+ },
+ {
+  "k": "PK",
+  "a": "Posta Kutusu",
+  "n": "TR · genel"
+ },
+ {
+  "k": "PL",
+  "a": "Poland — Polonya",
+  "n": "EN · ülke kodu"
+ },
+ {
+  "k": "PM",
+  "a": "Post Meridiem — öğleden sonra (Latince)",
+  "n": "EN · genel"
+ },
+ {
+  "k": "PM",
+  "a": "Prime Minister — başbakan",
+  "n": "EN · siyaset"
+ },
+ {
+  "k": "PM",
+  "a": "Particulate Matter — partikül madde (PM2.5, PM10)",
+  "n": "EN · çevre"
+ },
+ {
+  "k": "PO",
+  "a": "Post Office — postane",
+  "n": "EN · genel"
+ },
+ {
+  "k": "PO",
+  "a": "Purchase Order — satın alma siparişi",
+  "n": "EN · iş"
+ },
+ {
+  "k": "pp",
+  "a": "Pages — sayfalar",
+  "n": "EN · yayın"
+ },
+ {
+  "k": "PR",
+  "a": "Public Relations — halkla ilişkiler",
+  "n": "EN · iş"
+ },
+ {
+  "k": "PS",
+  "a": "Post Scriptum — dipnot, ek not (Latince)",
+  "n": "EN · genel"
+ },
+ {
+  "k": "PS",
+  "a": "PlayStation",
+  "n": "EN · marka"
+ },
+ {
+  "k": "PS",
+  "a": "Palestine — Filistin",
+  "n": "EN · ülke kodu"
+ },
+ {
+  "k": "PT",
+  "a": "Physical Therapy — fizik tedavi",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "PT",
+  "a": "Portugal — Portekiz",
+  "n": "EN · ülke kodu"
+ },
+ {
+  "k": "PV",
+  "a": "Photovoltaic — fotovoltaik (güneş pili)",
+  "n": "EN · enerji"
+ },
+ {
+  "k": "px",
+  "a": "Pixel — piksel",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "PY",
+  "a": "Paraguay",
+  "n": "EN · ülke kodu"
+ },
+ {
+  "k": "QA",
+  "a": "Quality Assurance — kalite güvencesi",
+  "n": "EN · iş"
+ },
+ {
+  "k": "QA",
+  "a": "Qatar — Katar",
+  "n": "EN · ülke kodu"
+ },
+ {
+  "k": "QB",
+  "a": "Quarterback — oyun kurucu (Amerikan futbolu)",
+  "n": "EN · spor"
+ },
+ {
+  "k": "QC",
+  "a": "Quality Control — kalite kontrol",
+  "n": "EN · iş"
+ },
+ {
+  "k": "QC",
+  "a": "Quebec — Kanada eyaleti",
+  "n": "EN · yer"
+ },
+ {
+  "k": "QE",
+  "a": "Quantitative Easing — niceliksel (parasal) genişleme",
+  "n": "EN · ekonomi"
+ },
+ {
+  "k": "QR",
+  "a": "Quick Response (code) — karekod",
+  "n": "EN · teknoloji"
+ },
+ {
+  "k": "IBM",
+  "a": "International Business Machines",
+  "n": "EN · şirket"
+ },
+ {
+  "k": "IBS",
+  "a": "Irritable Bowel Syndrome — irritabl (huzursuz) bağırsak sendromu",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "ICC",
+  "a": "International Criminal Court — Uluslararası Ceza Mahkemesi",
+  "n": "EN · kurum"
+ },
+ {
+  "k": "ICD",
+  "a": "International Classification of Diseases — Uluslararası Hastalık Sınıflandırması",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "ICE",
+  "a": "In Case of Emergency — acil durumda (aranacak kişi)",
+  "n": "EN · genel"
+ },
+ {
+  "k": "ICE",
+  "a": "Internal Combustion Engine — içten yanmalı motor",
+  "n": "EN · mühendislik"
+ },
+ {
+  "k": "ICJ",
+  "a": "International Court of Justice — Uluslararası Adalet Divanı",
+  "n": "EN · kurum"
+ },
+ {
+  "k": "ICT",
+  "a": "Information and Communication Technology — bilgi ve iletişim teknolojileri",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "ICU",
+  "a": "Intensive Care Unit — yoğun bakım ünitesi",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "IDE",
+  "a": "Integrated Development Environment — tümleşik geliştirme ortamı",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "IDF",
+  "a": "Israel Defense Forces — İsrail Savunma Kuvvetleri",
+  "n": "EN · kurum"
+ },
+ {
+  "k": "IDK",
+  "a": "I don't know — bilmiyorum",
+  "n": "EN · internet"
+ },
+ {
+  "k": "IEA",
+  "a": "International Energy Agency — Uluslararası Enerji Ajansı",
+  "n": "EN · kurum"
+ },
+ {
+  "k": "IEC",
+  "a": "International Electrotechnical Commission — Uluslararası Elektroteknik Komisyonu",
+  "n": "EN · kurum"
+ },
+ {
+  "k": "ILO",
+  "a": "International Labour Organization — Uluslararası Çalışma Örgütü",
+  "n": "EN · kurum"
+ },
+ {
+  "k": "IMF",
+  "a": "International Monetary Fund — Uluslararası Para Fonu",
+  "n": "EN · kurum"
+ },
+ {
+  "k": "IMO",
+  "a": "In my opinion — bence",
+  "n": "EN · internet"
+ },
+ {
+  "k": "IMO",
+  "a": "International Maritime Organization — Uluslararası Denizcilik Örgütü",
+  "n": "EN · kurum"
+ },
+ {
+  "k": "Inc",
+  "a": "Incorporated — anonim şirket (ABD)",
+  "n": "EN · iş"
+ },
+ {
+  "k": "IOC",
+  "a": "International Olympic Committee — Uluslararası Olimpiyat Komitesi",
+  "n": "EN · kurum"
+ },
+ {
+  "k": "iOS",
+  "a": "iPhone OS (ilk adı) — Apple'ın mobil işletim sistemi",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "IoT",
+  "a": "Internet of Things — nesnelerin interneti",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "IOU",
+  "a": "I owe you — borç senedi",
+  "n": "EN · iş"
+ },
+ {
+  "k": "IPA",
+  "a": "International Phonetic Alphabet — Uluslararası Fonetik Alfabe",
+  "n": "EN · dil"
+ },
+ {
+  "k": "IPA",
+  "a": "India Pale Ale — bir bira türü",
+  "n": "EN · genel"
+ },
+ {
+  "k": "IPO",
+  "a": "Initial Public Offering — halka arz",
+  "n": "EN · ekonomi"
+ },
+ {
+  "k": "IRA",
+  "a": "Individual Retirement Account — bireysel emeklilik hesabı (ABD)",
+  "n": "EN · ekonomi"
+ },
+ {
+  "k": "IRA",
+  "a": "Irish Republican Army — İrlanda Cumhuriyet Ordusu",
+  "n": "EN · örgüt"
+ },
+ {
+  "k": "IRC",
+  "a": "Internet Relay Chat",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "IRS",
+  "a": "Internal Revenue Service — ABD gelir idaresi",
+  "n": "EN · kurum"
+ },
+ {
+  "k": "ISO",
+  "a": "International Organization for Standardization — Uluslararası Standardizasyon Örgütü",
+  "n": "EN · kurum"
+ },
+ {
+  "k": "ISP",
+  "a": "Internet Service Provider — internet servis sağlayıcısı",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "ISS",
+  "a": "International Space Station — Uluslararası Uzay İstasyonu",
+  "n": "EN · uzay"
+ },
+ {
+  "k": "ITU",
+  "a": "International Telecommunication Union — Uluslararası Telekomünikasyon Birliği",
+  "n": "EN · kurum"
+ },
+ {
+  "k": "IUD",
+  "a": "Intrauterine Device — rahim içi araç (spiral)",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "IVF",
+  "a": "In Vitro Fertilization — tüp bebek",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "İBB",
+  "a": "İstanbul Büyükşehir Belediyesi",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "İDO",
+  "a": "İstanbul Deniz Otobüsleri",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "İHA",
+  "a": "İhlas Haber Ajansı",
+  "n": "TR · medya"
+ },
+ {
+  "k": "İHA",
+  "a": "İnsansız Hava Aracı",
+  "n": "TR · savunma"
+ },
+ {
+  "k": "İHD",
+  "a": "İnsan Hakları Derneği",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "İHH",
+  "a": "İnsan Hak ve Hürriyetleri ve İnsani Yardım Vakfı",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "İİK",
+  "a": "İcra ve İflas Kanunu",
+  "n": "TR · hukuk"
+ },
+ {
+  "k": "İİT",
+  "a": "İslam İşbirliği Teşkilatı",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "İKV",
+  "a": "İktisadi Kalkınma Vakfı",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "İSG",
+  "a": "İş Sağlığı ve Güvenliği",
+  "n": "TR · iş"
+ },
+ {
+  "k": "İSO",
+  "a": "İstanbul Sanayi Odası",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "İTO",
+  "a": "İstanbul Ticaret Odası",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "İTÜ",
+  "a": "İstanbul Teknik Üniversitesi",
+  "n": "TR · üniversite"
+ },
+ {
+  "k": "JDK",
+  "a": "Java Development Kit — Java geliştirme kiti",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "JFK",
+  "a": "John Fitzgerald Kennedy (ve New York'taki havalimanı)",
+  "n": "EN · kişi"
+ },
+ {
+  "k": "JIT",
+  "a": "Just-in-Time — tam zamanında (üretim)",
+  "n": "EN · üretim"
+ },
+ {
+  "k": "JPG",
+  "a": "Joint Photographic Experts Group (JPEG) — görüntü dosya biçimi",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "JPL",
+  "a": "Jet Propulsion Laboratory — NASA Jet İtki Laboratuvarı",
+  "n": "EN · uzay"
+ },
+ {
+  "k": "JRE",
+  "a": "Java Runtime Environment — Java çalışma ortamı",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "JVM",
+  "a": "Java Virtual Machine — Java sanal makinesi",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "JWT",
+  "a": "JSON Web Token",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "KAP",
+  "a": "Kamuyu Aydınlatma Platformu",
+  "n": "TR · ekonomi"
+ },
+ {
+  "k": "KBB",
+  "a": "Kulak Burun Boğaz",
+  "n": "TR · tıp"
+ },
+ {
+  "k": "KDK",
+  "a": "Kamu Denetçiliği Kurumu (Ombudsmanlık)",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "KDV",
+  "a": "Katma Değer Vergisi",
+  "n": "TR · ekonomi"
+ },
+ {
+  "k": "KFC",
+  "a": "Kentucky Fried Chicken",
+  "n": "EN · marka"
+ },
+ {
+  "k": "KGB",
+  "a": "Komitet Gosudarstvennoy Bezopasnosti — Devlet Güvenlik Komitesi (SSCB)",
+  "n": "EN · kurum"
+ },
+ {
+  "k": "KGF",
+  "a": "Kredi Garanti Fonu",
+  "n": "TR · ekonomi"
+ },
+ {
+  "k": "KGM",
+  "a": "Karayolları Genel Müdürlüğü",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "KHK",
+  "a": "Kanun Hükmünde Kararname",
+  "n": "TR · hukuk"
+ },
+ {
+  "k": "kHz",
+  "a": "Kilohertz",
+  "n": "EN · ölçü"
+ },
+ {
+  "k": "KIA",
+  "a": "Killed in Action — çatışmada ölen",
+  "n": "EN · askerî"
+ },
+ {
+  "k": "KİT",
+  "a": "Kamu İktisadi Teşebbüsü",
+  "n": "TR · ekonomi"
+ },
+ {
+  "k": "KKK",
+  "a": "Ku Klux Klan",
+  "n": "EN · örgüt"
+ },
+ {
+  "k": "KKK",
+  "a": "Kara Kuvvetleri Komutanlığı",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "KKM",
+  "a": "Kur Korumalı Mevduat",
+  "n": "TR · ekonomi"
+ },
+ {
+  "k": "KLM",
+  "a": "Koninklijke Luchtvaart Maatschappij — Hollanda Kraliyet Havayolları",
+  "n": "EN · şirket"
+ },
+ {
+  "k": "KPI",
+  "a": "Key Performance Indicator — temel performans göstergesi",
+  "n": "EN · iş"
+ },
+ {
+  "k": "KTB",
+  "a": "Kültür ve Turizm Bakanlığı",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "KTÜ",
+  "a": "Karadeniz Teknik Üniversitesi",
+  "n": "TR · üniversite"
+ },
+ {
+  "k": "KYC",
+  "a": "Know Your Customer — müşterini tanı",
+  "n": "EN · finans"
+ },
+ {
+  "k": "KYK",
+  "a": "Kredi ve Yurtlar Kurumu (bugün: Gençlik ve Spor Bakanlığı Kredi ve Yurtlar Genel Müdürlüğü)",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "LAN",
+  "a": "Local Area Network — yerel ağ",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "LCD",
+  "a": "Liquid Crystal Display — sıvı kristal ekran",
+  "n": "EN · teknoloji"
+ },
+ {
+  "k": "LCM",
+  "a": "Least Common Multiple — en küçük ortak kat (EKOK)",
+  "n": "EN · matematik"
+ },
+ {
+  "k": "LDL",
+  "a": "Low-Density Lipoprotein — düşük yoğunluklu lipoprotein (\"kötü\" kolesterol)",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "LED",
+  "a": "Light-Emitting Diode — ışık yayan diyot",
+  "n": "EN · teknoloji"
+ },
+ {
+  "k": "LEO",
+  "a": "Low Earth Orbit — alçak Dünya yörüngesi",
+  "n": "EN · uzay"
+ },
+ {
+  "k": "LGS",
+  "a": "Liselere Geçiş Sistemi",
+  "n": "TR · eğitim"
+ },
+ {
+  "k": "LHC",
+  "a": "Large Hadron Collider — Büyük Hadron Çarpıştırıcısı",
+  "n": "EN · fizik"
+ },
+ {
+  "k": "LLC",
+  "a": "Limited Liability Company — limited şirket",
+  "n": "EN · iş"
+ },
+ {
+  "k": "LLM",
+  "a": "Large Language Model — büyük dil modeli",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "LLM",
+  "a": "Legum Magister (Master of Laws) — hukuk yüksek lisansı",
+  "n": "EN · eğitim"
+ },
+ {
+  "k": "LMS",
+  "a": "Learning Management System — öğrenme yönetim sistemi",
+  "n": "EN · eğitim"
+ },
+ {
+  "k": "LNG",
+  "a": "Liquefied Natural Gas — sıvılaştırılmış doğal gaz",
+  "n": "EN · enerji"
+ },
+ {
+  "k": "LOL",
+  "a": "Laughing out loud — yüksek sesle gülüyorum",
+  "n": "EN · internet"
+ },
+ {
+  "k": "LPG",
+  "a": "Liquefied Petroleum Gas — sıvılaştırılmış petrol gazı",
+  "n": "EN · enerji"
+ },
+ {
+  "k": "LSD",
+  "a": "Lysergic acid diethylamide — liserjik asit dietilamid",
+  "n": "EN · kimya"
+ },
+ {
+  "k": "LSE",
+  "a": "London School of Economics",
+  "n": "EN · üniversite"
+ },
+ {
+  "k": "Ltd",
+  "a": "Limited (şirket)",
+  "n": "EN · iş"
+ },
+ {
+  "k": "LTE",
+  "a": "Long-Term Evolution — 4G mobil iletişim standardı",
+  "n": "EN · teknoloji"
+ },
+ {
+  "k": "LTS",
+  "a": "Long-Term Support — uzun süreli destek (yazılım sürümü)",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "LYS",
+  "a": "Lisans Yerleştirme Sınavı (eski üniversite sınavı)",
+  "n": "TR · eğitim"
+ },
+ {
+  "k": "MAC",
+  "a": "Media Access Control (adresi) — ortam erişim denetimi",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "MAD",
+  "a": "Mutually Assured Destruction — karşılıklı garantili imha",
+  "n": "EN · siyaset"
+ },
+ {
+  "k": "MBA",
+  "a": "Master of Business Administration — işletme yüksek lisansı",
+  "n": "EN · eğitim"
+ },
+ {
+  "k": "MCU",
+  "a": "Microcontroller Unit — mikrodenetleyici",
+  "n": "EN · elektronik"
+ },
+ {
+  "k": "MCU",
+  "a": "Marvel Cinematic Universe — Marvel Sinematik Evreni",
+  "n": "EN · medya"
+ },
+ {
+  "k": "MDF",
+  "a": "Medium-Density Fibreboard — orta yoğunlukta lif levha",
+  "n": "EN · malzeme"
+ },
+ {
+  "k": "MEB",
+  "a": "Millî Eğitim Bakanlığı",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "MeV",
+  "a": "Megaelectronvolt — megaelektronvolt",
+  "n": "EN · fizik"
+ },
+ {
+  "k": "MFA",
+  "a": "Multi-Factor Authentication — çok faktörlü kimlik doğrulama",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "MFA",
+  "a": "Master of Fine Arts — güzel sanatlar yüksek lisansı",
+  "n": "EN · eğitim"
+ },
+ {
+  "k": "MGK",
+  "a": "Millî Güvenlik Kurulu",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "MGM",
+  "a": "Metro-Goldwyn-Mayer — Amerikan film stüdyosu",
+  "n": "EN · medya"
+ },
+ {
+  "k": "MGM",
+  "a": "Meteoroloji Genel Müdürlüğü",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "MHP",
+  "a": "Milliyetçi Hareket Partisi",
+  "n": "TR · siyaset"
+ },
+ {
+  "k": "MHz",
+  "a": "Megahertz",
+  "n": "EN · ölçü"
+ },
+ {
+  "k": "MIT",
+  "a": "Massachusetts Institute of Technology",
+  "n": "EN · üniversite"
+ },
+ {
+  "k": "MİT",
+  "a": "Millî İstihbarat Teşkilatı",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "MKE",
+  "a": "Makine ve Kimya Endüstrisi (A.Ş.)",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "MLB",
+  "a": "Major League Baseball",
+  "n": "EN · spor"
+ },
+ {
+  "k": "MLE",
+  "a": "Maximum Likelihood Estimation — en çok olabilirlik kestirimi",
+  "n": "EN · istatistik"
+ },
+ {
+  "k": "MLM",
+  "a": "Multi-Level Marketing — çok katlı pazarlama",
+  "n": "EN · iş"
+ },
+ {
+  "k": "MMA",
+  "a": "Mixed Martial Arts — karma dövüş sanatları",
+  "n": "EN · spor"
+ },
+ {
+  "k": "MMO",
+  "a": "Massively Multiplayer Online (game) — çok oyunculu çevrim içi oyun",
+  "n": "EN · oyun"
+ },
+ {
+  "k": "MMR",
+  "a": "Measles, Mumps, Rubella — kızamık, kabakulak, kızamıkçık (aşısı)",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "MMS",
+  "a": "Multimedia Messaging Service — çoklu ortam mesaj servisi",
+  "n": "EN · teknoloji"
+ },
+ {
+  "k": "MoU",
+  "a": "Memorandum of Understanding — mutabakat zaptı",
+  "n": "EN · hukuk"
+ },
+ {
+  "k": "MP3",
+  "a": "MPEG-1 Audio Layer III — ses dosya biçimi",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "MPa",
+  "a": "Megapascal — megapaskal",
+  "n": "EN · ölçü"
+ },
+ {
+  "k": "mph",
+  "a": "Miles per hour — saatte mil",
+  "n": "EN · ölçü"
+ },
+ {
+  "k": "MPS",
+  "a": "Master Production Schedule — ana üretim çizelgesi",
+  "n": "EN · üretim"
+ },
+ {
+  "k": "MRI",
+  "a": "Magnetic Resonance Imaging — manyetik rezonans görüntüleme",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "MRP",
+  "a": "Material Requirements Planning — malzeme ihtiyaç planlaması",
+  "n": "EN · üretim"
+ },
+ {
+  "k": "MSB",
+  "a": "Millî Savunma Bakanlığı",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "MSc",
+  "a": "Master of Science — (fen bilimlerinde) yüksek lisans",
+  "n": "EN · eğitim"
+ },
+ {
+  "k": "MSE",
+  "a": "Mean Squared Error — ortalama kare hata",
+  "n": "EN · istatistik"
+ },
+ {
+  "k": "MSG",
+  "a": "Monosodium Glutamate — monosodyum glutamat",
+  "n": "EN · gıda"
+ },
+ {
+  "k": "MSN",
+  "a": "Microsoft Network",
+  "n": "EN · internet"
+ },
+ {
+  "k": "MSÜ",
+  "a": "Millî Savunma Üniversitesi",
+  "n": "TR · üniversite"
+ },
+ {
+  "k": "MTA",
+  "a": "Maden Tetkik ve Arama (Genel Müdürlüğü)",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "MTV",
+  "a": "Music Television",
+  "n": "EN · medya"
+ },
+ {
+  "k": "MTV",
+  "a": "Motorlu Taşıtlar Vergisi",
+  "n": "TR · ekonomi"
+ },
+ {
+  "k": "MVC",
+  "a": "Model–View–Controller — model-görünüm-denetleyici",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "MVP",
+  "a": "Minimum Viable Product — minimum uygulanabilir ürün",
+  "n": "EN · iş"
+ },
+ {
+  "k": "MVP",
+  "a": "Most Valuable Player — en değerli oyuncu",
+  "n": "EN · spor"
+ },
+ {
+  "k": "MYK",
+  "a": "Mesleki Yeterlilik Kurumu",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "MYK",
+  "a": "Merkez Yürütme Kurulu (parti organı)",
+  "n": "TR · siyaset"
+ },
+ {
+  "k": "NaN",
+  "a": "Not a Number — sayı değil",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "NAS",
+  "a": "Network-Attached Storage — ağa bağlı depolama",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "NAT",
+  "a": "Network Address Translation — ağ adresi çevirisi",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "NBA",
+  "a": "National Basketball Association",
+  "n": "EN · spor"
+ },
+ {
+  "k": "NBC",
+  "a": "National Broadcasting Company",
+  "n": "EN · medya"
+ },
+ {
+  "k": "NDA",
+  "a": "Non-Disclosure Agreement — gizlilik sözleşmesi",
+  "n": "EN · hukuk"
+ },
+ {
+  "k": "NFC",
+  "a": "Near-Field Communication — yakın alan iletişimi",
+  "n": "EN · teknoloji"
+ },
+ {
+  "k": "NFL",
+  "a": "National Football League",
+  "n": "EN · spor"
+ },
+ {
+  "k": "NFT",
+  "a": "Non-Fungible Token — değiştirilemez token",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "NGO",
+  "a": "Non-Governmental Organization — sivil toplum kuruluşu",
+  "n": "EN · kurum"
+ },
+ {
+  "k": "NHK",
+  "a": "Nippon Hōsō Kyōkai — Japonya Yayın Kurumu",
+  "n": "EN · medya"
+ },
+ {
+  "k": "NHL",
+  "a": "National Hockey League",
+  "n": "EN · spor"
+ },
+ {
+  "k": "NHS",
+  "a": "National Health Service — İngiltere ulusal sağlık hizmeti",
+  "n": "EN · kurum"
+ },
+ {
+  "k": "NIC",
+  "a": "Network Interface Card — ağ arayüz kartı",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "NIH",
+  "a": "National Institutes of Health — ABD Ulusal Sağlık Enstitüleri",
+  "n": "EN · kurum"
+ },
+ {
+  "k": "NLP",
+  "a": "Natural Language Processing — doğal dil işleme",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "NMR",
+  "a": "Nuclear Magnetic Resonance — nükleer manyetik rezonans",
+  "n": "EN · kimya"
+ },
+ {
+  "k": "NPC",
+  "a": "Non-Player Character — oyuncu olmayan karakter",
+  "n": "EN · oyun"
+ },
+ {
+  "k": "NPR",
+  "a": "National Public Radio",
+  "n": "EN · medya"
+ },
+ {
+  "k": "NPV",
+  "a": "Net Present Value — net bugünkü değer",
+  "n": "EN · finans"
+ },
+ {
+  "k": "NSA",
+  "a": "National Security Agency — ABD Ulusal Güvenlik Ajansı",
+  "n": "EN · kurum"
+ },
+ {
+  "k": "NSF",
+  "a": "National Science Foundation — ABD Ulusal Bilim Vakfı",
+  "n": "EN · kurum"
+ },
+ {
+  "k": "NTP",
+  "a": "Network Time Protocol — ağ zaman protokolü",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "NYC",
+  "a": "New York City",
+  "n": "EN · yer"
+ },
+ {
+  "k": "NYT",
+  "a": "The New York Times",
+  "n": "EN · medya"
+ },
+ {
+  "k": "OBE",
+  "a": "Officer of the Order of the British Empire — Britanya İmparatorluğu Nişanı (Officer derecesi)",
+  "n": "EN · unvan"
+ },
+ {
+  "k": "OCD",
+  "a": "Obsessive–Compulsive Disorder — obsesif kompulsif bozukluk",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "OCR",
+  "a": "Optical Character Recognition — optik karakter tanıma",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "OEE",
+  "a": "Overall Equipment Effectiveness — toplam ekipman etkinliği",
+  "n": "EN · üretim"
+ },
+ {
+  "k": "OEM",
+  "a": "Original Equipment Manufacturer — orijinal ekipman üreticisi",
+  "n": "EN · iş"
+ },
+ {
+  "k": "OGS",
+  "a": "Otomatik Geçiş Sistemi",
+  "n": "TR · ulaşım"
+ },
+ {
+  "k": "OIC",
+  "a": "Organisation of Islamic Cooperation — İslam İşbirliği Teşkilatı",
+  "n": "EN · kurum"
+ },
+ {
+  "k": "OKR",
+  "a": "Objectives and Key Results — hedefler ve anahtar sonuçlar",
+  "n": "EN · iş"
+ },
+ {
+  "k": "OLS",
+  "a": "Ordinary Least Squares — en küçük kareler yöntemi",
+  "n": "EN · istatistik"
+ },
+ {
+  "k": "OMG",
+  "a": "Oh my God — aman Tanrım",
+  "n": "EN · internet"
+ },
+ {
+  "k": "OMÜ",
+  "a": "Ondokuz Mayıs Üniversitesi",
+  "n": "TR · üniversite"
+ },
+ {
+  "k": "OOP",
+  "a": "Object-Oriented Programming — nesne yönelimli programlama",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "ORM",
+  "a": "Object-Relational Mapping — nesne-ilişkisel eşleme",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "OSB",
+  "a": "Organize Sanayi Bölgesi",
+  "n": "TR · ekonomi"
+ },
+ {
+  "k": "OSI",
+  "a": "Open Systems Interconnection (model) — açık sistemler ara bağlantısı",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "OTC",
+  "a": "Over-the-Counter — reçetesiz (ilaç); tezgâh üstü (piyasa)",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "OTP",
+  "a": "One-Time Password — tek kullanımlık şifre",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "OTT",
+  "a": "Over-the-Top — internet üzerinden yayın (dizi/film platformları)",
+  "n": "EN · medya"
+ },
+ {
+  "k": "ÖSS",
+  "a": "Öğrenci Seçme Sınavı (eski üniversite sınavı)",
+  "n": "TR · eğitim"
+ },
+ {
+  "k": "ÖTV",
+  "a": "Özel Tüketim Vergisi",
+  "n": "TR · ekonomi"
+ },
+ {
+  "k": "PAL",
+  "a": "Phase Alternating Line — analog renkli TV yayın standardı",
+  "n": "EN · teknoloji"
+ },
+ {
+  "k": "PBS",
+  "a": "Public Broadcasting Service",
+  "n": "EN · medya"
+ },
+ {
+  "k": "PCA",
+  "a": "Principal Component Analysis — temel bileşenler analizi",
+  "n": "EN · istatistik"
+ },
+ {
+  "k": "PCB",
+  "a": "Printed Circuit Board — baskılı devre kartı",
+  "n": "EN · elektronik"
+ },
+ {
+  "k": "PCI",
+  "a": "Peripheral Component Interconnect — çevre birim ara bağlantısı",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "PCR",
+  "a": "Polymerase Chain Reaction — polimeraz zincir reaksiyonu",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "PDA",
+  "a": "Personal Digital Assistant — kişisel dijital asistan (cep bilgisayarı)",
+  "n": "EN · teknoloji"
+ },
+ {
+  "k": "PDF",
+  "a": "Portable Document Format — taşınabilir belge biçimi",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "PDR",
+  "a": "Psikolojik Danışma ve Rehberlik (Psikolojik Danışmanlık ve Rehberlik)",
+  "n": "TR · eğitim"
+ },
+ {
+  "k": "PET",
+  "a": "Polyethylene Terephthalate — polietilen tereftalat (plastik)",
+  "n": "EN · malzeme"
+ },
+ {
+  "k": "PET",
+  "a": "Positron Emission Tomography — pozitron emisyon tomografisi",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "PGP",
+  "a": "Pretty Good Privacy — şifreleme yazılımı",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "PhD",
+  "a": "Philosophiae Doctor — doktora",
+  "n": "EN · eğitim"
+ },
+ {
+  "k": "PHP",
+  "a": "PHP: Hypertext Preprocessor (ilk adıyla Personal Home Page)",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "PID",
+  "a": "Proportional–Integral–Derivative (controller) — oransal-integral-türevsel denetleyici",
+  "n": "EN · mühendislik"
+ },
+ {
+  "k": "PIN",
+  "a": "Personal Identification Number — kişisel kimlik numarası (şifre)",
+  "n": "EN · genel"
+ },
+ {
+  "k": "PKK",
+  "a": "Partiya Karkerên Kurdistanê (Kürdistan İşçi Partisi) — terör örgütü",
+  "n": "TR · örgüt"
+ },
+ {
+  "k": "PLA",
+  "a": "People's Liberation Army — Çin Halk Kurtuluş Ordusu",
+  "n": "EN · kurum"
+ },
+ {
+  "k": "PLA",
+  "a": "Polylactic Acid — polilaktik asit (3B yazıcı malzemesi)",
+  "n": "EN · malzeme"
+ },
+ {
+  "k": "PLC",
+  "a": "Programmable Logic Controller — programlanabilir mantık denetleyici",
+  "n": "EN · mühendislik"
+ },
+ {
+  "k": "PMP",
+  "a": "Project Management Professional — proje yönetimi sertifikası",
+  "n": "EN · iş"
+ },
+ {
+  "k": "PMS",
+  "a": "Premenstrual Syndrome — adet öncesi sendromu",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "PNG",
+  "a": "Portable Network Graphics — görüntü dosya biçimi",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "POS",
+  "a": "Point of Sale — satış noktası (kart okuyucu cihaz)",
+  "n": "EN · iş"
+ },
+ {
+  "k": "POV",
+  "a": "Point of View — bakış açısı",
+  "n": "EN · genel"
+ },
+ {
+  "k": "POW",
+  "a": "Prisoner of War — savaş esiri",
+  "n": "EN · askerî"
+ },
+ {
+  "k": "PPE",
+  "a": "Personal Protective Equipment — kişisel koruyucu donanım",
+  "n": "EN · iş güvenliği"
+ },
+ {
+  "k": "ppm",
+  "a": "Parts per million — milyonda bir",
+  "n": "EN · ölçü"
+ },
+ {
+  "k": "PPP",
+  "a": "Purchasing Power Parity — satın alma gücü paritesi",
+  "n": "EN · ekonomi"
+ },
+ {
+  "k": "PPP",
+  "a": "Public–Private Partnership — kamu-özel iş birliği",
+  "n": "EN · ekonomi"
+ },
+ {
+  "k": "PSA",
+  "a": "Public Service Announcement — kamu spotu",
+  "n": "EN · medya"
+ },
+ {
+  "k": "PSA",
+  "a": "Prostate-Specific Antigen — prostata özgü antijen",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "PSG",
+  "a": "Paris Saint-Germain",
+  "n": "EN · spor"
+ },
+ {
+  "k": "psi",
+  "a": "Pounds per square inch — inç kare başına libre (basınç)",
+  "n": "EN · ölçü"
+ },
+ {
+  "k": "PSP",
+  "a": "PlayStation Portable",
+  "n": "EN · marka"
+ },
+ {
+  "k": "PST",
+  "a": "Pacific Standard Time — Pasifik standart saati",
+  "n": "EN · zaman"
+ },
+ {
+  "k": "PTT",
+  "a": "Posta ve Telgraf Teşkilatı (ilk açılımı: Posta, Telgraf ve Telefon)",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "PVC",
+  "a": "Polyvinyl Chloride — polivinil klorür",
+  "n": "EN · malzeme"
+ },
+ {
+  "k": "PvP",
+  "a": "Player versus Player — oyuncuya karşı oyuncu",
+  "n": "EN · oyun"
+ },
+ {
+  "k": "PwC",
+  "a": "PricewaterhouseCoopers",
+  "n": "EN · şirket"
+ },
+ {
+  "k": "QCD",
+  "a": "Quantum Chromodynamics — kuantum renk dinamiği",
+  "n": "EN · fizik"
+ },
+ {
+  "k": "QED",
+  "a": "Quantum Electrodynamics — kuantum elektrodinamiği",
+  "n": "EN · fizik"
+ },
+ {
+  "k": "QED",
+  "a": "Quod Erat Demonstrandum — gösterilmesi gereken buydu (Latince)",
+  "n": "EN · matematik"
+ },
+ {
+  "k": "QFD",
+  "a": "Quality Function Deployment — kalite fonksiyon yayılımı (KFY)",
+  "n": "EN · kalite"
+ },
+ {
+  "k": "QoS",
+  "a": "Quality of Service — hizmet kalitesi",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "IE",
+  "a": "Internet Explorer — Microsoft'un eski web tarayıcısı",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "IRL",
+  "a": "In real life — gerçek hayatta",
+  "n": "EN · internet"
+ },
+ {
+  "k": "MIA",
+  "a": "Missing in Action — çatışmada kayıp",
+  "n": "EN · askerî"
+ },
+ {
+  "k": "MI6",
+  "a": "Military Intelligence, Section 6 — İngiliz Gizli İstihbarat Servisi (SIS)",
+  "n": "EN · kurum"
+ },
+ {
+  "k": "MP4",
+  "a": "MPEG-4 Part 14 — video dosya biçimi",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "NTV",
+  "a": "NTV — Türk haber kanalı",
+  "n": "TR · medya"
+ },
+ {
+  "k": "PYD",
+  "a": "Partiya Yekîtiya Demokrat — Demokratik Birlik Partisi (Suriye)",
+  "n": "TR · örgüt"
+ },
+ {
+  "k": "ÖYS",
+  "a": "Öğrenci Yerleştirme Sınavı (eski üniversite sınavı)",
+  "n": "TR · eğitim"
+ },
+ {
+  "k": "ÖÖ",
+  "a": "Öğleden Önce",
+  "n": "TR · genel"
+ },
+ {
+  "k": "ÖS",
+  "a": "Öğleden Sonra",
+  "n": "TR · genel"
+ },
+ {
+  "k": "ör",
+  "a": "Örnek",
+  "n": "TR · genel"
+ },
+ {
+  "k": "krş",
+  "a": "Karşılaştırınız",
+  "n": "TR · genel"
+ },
+ {
+  "k": "kr",
+  "a": "Kuruş",
+  "n": "TR · ölçü"
+ },
+ {
+  "k": "md",
+  "a": "Madde (kanun/yönetmelik maddesi)",
+  "n": "TR · hukuk"
+ },
+ {
+  "k": "Mah",
+  "a": "Mahalle",
+  "n": "TR · adres"
+ },
+ {
+  "k": "İng",
+  "a": "İngilizce",
+  "n": "TR · dil"
+ },
+ {
+  "k": "İMO",
+  "a": "İnşaat Mühendisleri Odası",
+  "n": "TR · kurum"
+ }
+]

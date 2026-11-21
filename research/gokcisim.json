@@ -1,0 +1,562 @@
+[
+ {
+  "k": "Güneş",
+  "a": "Güneş (Şems)",
+  "n": "yıldız · Güneş sisteminin merkezi · Ar. şems"
+ },
+ {
+  "k": "Ay",
+  "a": "Ay (Kamer)",
+  "n": "uydu · Dünya'nın doğal uydusu · Ar. kamer"
+ },
+ {
+  "k": "Merkür",
+  "a": "Merkür (Utarid)",
+  "n": "gezegen · Güneş'e en yakın · Ar. utârid"
+ },
+ {
+  "k": "Venüs",
+  "a": "Venüs (Zühre, Çoban Yıldızı)",
+  "n": "gezegen · Ar. zühre, Tr. Çolpan"
+ },
+ {
+  "k": "Dünya",
+  "a": "Dünya (Arz)",
+  "n": "gezegen · Ar. arz"
+ },
+ {
+  "k": "Mars",
+  "a": "Mars (Merih)",
+  "n": "gezegen · kızıl gezegen · Ar. mirrîh"
+ },
+ {
+  "k": "Jüpiter",
+  "a": "Jüpiter (Müşteri)",
+  "n": "gezegen · en büyük gezegen · Ar. müşterî"
+ },
+ {
+  "k": "Satürn",
+  "a": "Satürn (Zühal)",
+  "n": "gezegen · halkalı · Ar. zuhal"
+ },
+ {
+  "k": "Uranüs",
+  "a": "Uranüs",
+  "n": "gezegen · W. Herschel · 1781"
+ },
+ {
+  "k": "Neptün",
+  "a": "Neptün",
+  "n": "gezegen · Le Verrier, Galle · 1846"
+ },
+ {
+  "k": "Plüton",
+  "a": "Plüton",
+  "n": "cüce gezegen · Kuiper kuşağı · 1930"
+ },
+ {
+  "k": "Ceres",
+  "a": "Ceres",
+  "n": "cüce gezegen · asteroit kuşağı · 1801"
+ },
+ {
+  "k": "Eris",
+  "a": "Eris",
+  "n": "cüce gezegen · dağınık disk · 2005"
+ },
+ {
+  "k": "Haumea",
+  "a": "Haumea",
+  "n": "cüce gezegen · Kuiper kuşağı · 2004"
+ },
+ {
+  "k": "Makemake",
+  "a": "Makemake",
+  "n": "cüce gezegen · Kuiper kuşağı · 2005"
+ },
+ {
+  "k": "Io",
+  "a": "Io",
+  "n": "uydu · Jüpiter · Galileo 1610"
+ },
+ {
+  "k": "Europa",
+  "a": "Europa",
+  "n": "uydu · Jüpiter · Galileo 1610"
+ },
+ {
+  "k": "Ganymede",
+  "a": "Ganymede (Ganimet)",
+  "n": "uydu · Jüpiter · en büyük uydu"
+ },
+ {
+  "k": "Callisto",
+  "a": "Callisto (Kallisto)",
+  "n": "uydu · Jüpiter · Galileo 1610"
+ },
+ {
+  "k": "Titan",
+  "a": "Titan",
+  "n": "uydu · Satürn · Huygens 1655"
+ },
+ {
+  "k": "Phobos",
+  "a": "Phobos (Fobos)",
+  "n": "uydu · Mars · Yun. 'korku'"
+ },
+ {
+  "k": "Deimos",
+  "a": "Deimos",
+  "n": "uydu · Mars · Yun. 'dehşet'"
+ },
+ {
+  "k": "Charon",
+  "a": "Charon (Kharon)",
+  "n": "uydu · Plüton · 1978"
+ },
+ {
+  "k": "Halley",
+  "a": "Halley Kuyrukluyıldızı",
+  "n": "kuyrukluyıldız · 1P/Halley · ~76 yıl"
+ },
+ {
+  "k": "Sirius",
+  "a": "Sirius (Akyıldız)",
+  "n": "yıldız · Büyük Köpek (CMa) · Yun. seirios 'kavurucu' · Ar. eş-şi'râ"
+ },
+ {
+  "k": "Canopus",
+  "a": "Canopus (Süheyl)",
+  "n": "yıldız · Karina (Gemi Omurgası) (Car) · Yun. Kanopos · Ar. süheyl"
+ },
+ {
+  "k": "Arcturus",
+  "a": "Arcturus",
+  "n": "yıldız · Çoban (Boo) · Yun. 'ayı bekçisi' · Ar. es-simâk er-râmih"
+ },
+ {
+  "k": "Rigil Kentaurus",
+  "a": "Rigil Kentaurus (Alfa Erboğa)",
+  "n": "yıldız · Erboğa (Cen) · Ar. ricl el-kantûris, 'kentaurun ayağı'"
+ },
+ {
+  "k": "Proxima",
+  "a": "Proxima Centauri",
+  "n": "yıldız · Erboğa (Cen) · Lat. 'en yakın' · Güneş'e en yakın yıldız"
+ },
+ {
+  "k": "Vega",
+  "a": "Vega",
+  "n": "yıldız · Çalgı (Lyr) · Ar. en-nesr el-vâki', 'konan (pike yapan) kartal'"
+ },
+ {
+  "k": "Capella",
+  "a": "Capella",
+  "n": "yıldız · Arabacı (Aur) · Lat. 'küçük keçi' · Ar. el-ayyûk"
+ },
+ {
+  "k": "Rigel",
+  "a": "Rigel",
+  "n": "yıldız · Avcı (Ori) · Ar. ricl el-cevzâ, 'Cevzâ'nın ayağı'"
+ },
+ {
+  "k": "Procyon",
+  "a": "Procyon",
+  "n": "yıldız · Küçük Köpek (CMi) · Yun. 'köpekten önce'"
+ },
+ {
+  "k": "Achernar",
+  "a": "Achernar",
+  "n": "yıldız · Irmak (Eri) · Ar. âhir en-nehr, 'ırmağın sonu'"
+ },
+ {
+  "k": "Betelgeuse",
+  "a": "Betelgeuse",
+  "n": "yıldız · Avcı (Ori) · Ar. yed el-cevzâ, 'Cevzâ'nın eli' (Latinceye bozuk aktarım)"
+ },
+ {
+  "k": "Altair",
+  "a": "Altair",
+  "n": "yıldız · Kartal (Aql) · Ar. en-nesr et-tâir, 'uçan kartal'"
+ },
+ {
+  "k": "Acrux",
+  "a": "Acrux",
+  "n": "yıldız · Güney Haçı (Cru) · Alfa Crucis kısaltması"
+ },
+ {
+  "k": "Aldebaran",
+  "a": "Aldebaran",
+  "n": "yıldız · Boğa (Tau) · Ar. ed-debarân, 'takip eden' (Ülker'i)"
+ },
+ {
+  "k": "Antares",
+  "a": "Antares",
+  "n": "yıldız · Akrep (Sco) · Yun. 'Ares'in rakibi' · Ar. kalb el-akreb"
+ },
+ {
+  "k": "Spica",
+  "a": "Spica",
+  "n": "yıldız · Başak (Vir) · Lat. 'başak' · Ar. es-simâk el-a'zel"
+ },
+ {
+  "k": "Pollux",
+  "a": "Pollux",
+  "n": "yıldız · İkizler (Gem) · Yun. Polydeukes"
+ },
+ {
+  "k": "Castor",
+  "a": "Castor",
+  "n": "yıldız · İkizler (Gem) · Yun. Kastor"
+ },
+ {
+  "k": "Fomalhaut",
+  "a": "Fomalhaut",
+  "n": "yıldız · Güney Balığı (PsA) · Ar. fem el-hût, 'balığın ağzı'"
+ },
+ {
+  "k": "Deneb",
+  "a": "Deneb",
+  "n": "yıldız · Kuğu (Cyg) · Ar. zeneb ed-decâce, 'tavuğun kuyruğu'"
+ },
+ {
+  "k": "Regulus",
+  "a": "Regulus",
+  "n": "yıldız · Aslan (Leo) · Lat. 'küçük kral' · Ar. kalb el-esed"
+ },
+ {
+  "k": "Denebola",
+  "a": "Denebola",
+  "n": "yıldız · Aslan (Leo) · Ar. zeneb el-esed, 'aslanın kuyruğu'"
+ },
+ {
+  "k": "Algieba",
+  "a": "Algieba",
+  "n": "yıldız · Aslan (Leo) · Ar. el-cebhe, 'alın'"
+ },
+ {
+  "k": "Adhara",
+  "a": "Adhara",
+  "n": "yıldız · Büyük Köpek (CMa) · Ar. el-azârâ, 'bakireler'"
+ },
+ {
+  "k": "Wezen",
+  "a": "Wezen",
+  "n": "yıldız · Büyük Köpek (CMa) · Ar. vezn, 'ağırlık'"
+ },
+ {
+  "k": "Shaula",
+  "a": "Shaula",
+  "n": "yıldız · Akrep (Sco) · Ar. eş-şevle, 'kalkık (akrep kuyruğu)'"
+ },
+ {
+  "k": "Bellatrix",
+  "a": "Bellatrix",
+  "n": "yıldız · Avcı (Ori) · Lat. 'kadın savaşçı'"
+ },
+ {
+  "k": "Alnilam",
+  "a": "Alnilam",
+  "n": "yıldız · Avcı (Ori) · Ar. en-nizâm, 'inci dizisi'"
+ },
+ {
+  "k": "Alnitak",
+  "a": "Alnitak",
+  "n": "yıldız · Avcı (Ori) · Ar. en-nitâk, 'kuşak'"
+ },
+ {
+  "k": "Mintaka",
+  "a": "Mintaka",
+  "n": "yıldız · Avcı (Ori) · Ar. el-mintaka, 'kuşak'"
+ },
+ {
+  "k": "Saiph",
+  "a": "Saiph",
+  "n": "yıldız · Avcı (Ori) · Ar. seyf el-cebbâr, 'devin kılıcı'"
+ },
+ {
+  "k": "Elnath",
+  "a": "Elnath",
+  "n": "yıldız · Boğa (Tau) · Ar. en-nath, 'boynuzlayan'"
+ },
+ {
+  "k": "Polaris",
+  "a": "Polaris (Kutup Yıldızı, Demirkazık)",
+  "n": "yıldız · Küçükayı (UMi) · Lat. stella polaris, 'kutup yıldızı'"
+ },
+ {
+  "k": "Kochab",
+  "a": "Kochab",
+  "n": "yıldız · Küçükayı (UMi) · Ar. kevkeb, 'yıldız'"
+ },
+ {
+  "k": "Dubhe",
+  "a": "Dubhe",
+  "n": "yıldız · Büyükayı (UMa) · Ar. ed-dubb, 'ayı'"
+ },
+ {
+  "k": "Merak",
+  "a": "Merak",
+  "n": "yıldız · Büyükayı (UMa) · Ar. el-merâkk, 'böğür'"
+ },
+ {
+  "k": "Mizar",
+  "a": "Mizar",
+  "n": "yıldız · Büyükayı (UMa) · Ar. mi'zer, 'peştamal'"
+ },
+ {
+  "k": "Alkaid",
+  "a": "Alkaid",
+  "n": "yıldız · Büyükayı (UMa) · Ar. el-kâid, 'önder' (benât na'ş'ın)"
+ },
+ {
+  "k": "Algol",
+  "a": "Algol",
+  "n": "yıldız · Kahraman (Per) · Ar. re's el-gûl, 'gulyabaninin başı'"
+ },
+ {
+  "k": "Mirfak",
+  "a": "Mirfak",
+  "n": "yıldız · Kahraman (Per) · Ar. mirfak, 'dirsek'"
+ },
+ {
+  "k": "Alpheratz",
+  "a": "Alpheratz",
+  "n": "yıldız · Andromeda (And) · Ar. surret el-feres, 'atın göbeği'"
+ },
+ {
+  "k": "Mirach",
+  "a": "Mirach",
+  "n": "yıldız · Andromeda (And) · Ar. mi'zer, 'peştamal' (bozuk aktarım)"
+ },
+ {
+  "k": "Markab",
+  "a": "Markab",
+  "n": "yıldız · Kanatlı At (Peg) · Ar. merkeb, 'binek, eyer'"
+ },
+ {
+  "k": "Enif",
+  "a": "Enif",
+  "n": "yıldız · Kanatlı At (Peg) · Ar. enf, 'burun'"
+ },
+ {
+  "k": "Hamal",
+  "a": "Hamal",
+  "n": "yıldız · Koç (Ari) · Ar. hamel, 'kuzu, koç'"
+ },
+ {
+  "k": "Alphard",
+  "a": "Alphard",
+  "n": "yıldız · Suyılanı (Hya) · Ar. el-ferd, 'yalnız olan'"
+ },
+ {
+  "k": "Rasalhague",
+  "a": "Rasalhague",
+  "n": "yıldız · Yılancı (Oph) · Ar. re's el-havvâ, 'yılancının başı'"
+ },
+ {
+  "k": "Zubenelgenubi",
+  "a": "Zubenelgenubi",
+  "n": "yıldız · Terazi (Lib) · Ar. ez-zubânâ el-cenûbî, 'güney kıskacı'"
+ },
+ {
+  "k": "Zubeneschamali",
+  "a": "Zubeneschamali",
+  "n": "yıldız · Terazi (Lib) · Ar. ez-zubânâ eş-şemâlî, 'kuzey kıskacı'"
+ },
+ {
+  "k": "Thuban",
+  "a": "Thuban",
+  "n": "yıldız · Ejderha (Dra) · Ar. su'bân, 'yılan'"
+ },
+ {
+  "k": "Eltanin",
+  "a": "Eltanin",
+  "n": "yıldız · Ejderha (Dra) · Ar. et-tinnîn, 'ejderha'"
+ },
+ {
+  "k": "Unukalhai",
+  "a": "Unukalhai",
+  "n": "yıldız · Yılan (Ser) · Ar. unuk el-hayye, 'yılanın boynu'"
+ },
+ {
+  "k": "Rasalgethi",
+  "a": "Rasalgethi",
+  "n": "yıldız · Herkül (Her) · Ar. re's el-câsî, 'diz çökenin başı'"
+ },
+ {
+  "k": "Sadr",
+  "a": "Sadr",
+  "n": "yıldız · Kuğu (Cyg) · Ar. sadr, 'göğüs'"
+ },
+ {
+  "k": "Albireo",
+  "a": "Albireo",
+  "n": "yıldız · Kuğu (Cyg) · Ortaçağ Latin bozması · çift yıldız"
+ },
+ {
+  "k": "Mira",
+  "a": "Mira",
+  "n": "yıldız · Balina (Cet) · Lat. 'harikulade' · değişen yıldız"
+ },
+ {
+  "k": "Menkar",
+  "a": "Menkar",
+  "n": "yıldız · Balina (Cet) · Ar. minhar, 'burun deliği'"
+ },
+ {
+  "k": "Diphda",
+  "a": "Diphda",
+  "n": "yıldız · Balina (Cet) · Ar. ed-difdi', 'kurbağa'"
+ },
+ {
+  "k": "Alderamin",
+  "a": "Alderamin",
+  "n": "yıldız · Kral Kefeus (Cep) · Ar. ez-zirâ' el-yemîn, 'sağ kol'"
+ },
+ {
+  "k": "Alcyone",
+  "a": "Alcyone",
+  "n": "yıldız · Boğa (Tau) · Yun. · Ülker'in en parlağı"
+ },
+ {
+  "k": "Vindemiatrix",
+  "a": "Vindemiatrix",
+  "n": "yıldız · Başak (Vir) · Lat. 'bağbozumcu kadın'"
+ },
+ {
+  "k": "Samanyolu",
+  "a": "Samanyolu Gökadası",
+  "n": "gökada · içinde bulunduğumuz sarmal · Ar. derbü't-tebbâne"
+ },
+ {
+  "k": "M1",
+  "a": "Yengeç Bulutsusu",
+  "n": "süpernova kalıntısı · Boğa (Tau) · 1054 süpernovası"
+ },
+ {
+  "k": "M8",
+  "a": "Lagün Bulutsusu",
+  "n": "salma bulutsusu · Yay (Sgr)"
+ },
+ {
+  "k": "M13",
+  "a": "Herkül Küresel Kümesi",
+  "n": "küresel küme · Herkül (Her)"
+ },
+ {
+  "k": "M16",
+  "a": "Kartal Bulutsusu",
+  "n": "salma bulutsusu · Yılan (Ser) · 'Yaratılış Sütunları'"
+ },
+ {
+  "k": "M17",
+  "a": "Omega Bulutsusu",
+  "n": "salma bulutsusu · Yay (Sgr)"
+ },
+ {
+  "k": "M20",
+  "a": "Trifid Bulutsusu",
+  "n": "bulutsu · Yay (Sgr)"
+ },
+ {
+  "k": "M27",
+  "a": "Halter Bulutsusu (Dumbbell)",
+  "n": "gezegenimsi bulutsu · Tilkicik (Vul)"
+ },
+ {
+  "k": "M31",
+  "a": "Andromeda Gökadası",
+  "n": "sarmal gökada · Andromeda (And) · ~2,5 milyon ışık yılı"
+ },
+ {
+  "k": "M33",
+  "a": "Üçgen Gökadası",
+  "n": "sarmal gökada · Üçgen (Tri)"
+ },
+ {
+  "k": "M42",
+  "a": "Orion Bulutsusu",
+  "n": "salma bulutsusu · Avcı (Ori)"
+ },
+ {
+  "k": "M44",
+  "a": "Arı Kovanı Kümesi (Praesepe)",
+  "n": "açık küme · Yengeç (Cnc)"
+ },
+ {
+  "k": "M45",
+  "a": "Ülker (Pleiades, Süreyya)",
+  "n": "açık küme · Boğa (Tau) · Ar. es-süreyyâ"
+ },
+ {
+  "k": "M51",
+  "a": "Girdap Gökadası",
+  "n": "sarmal gökada · Av Köpekleri (CVn)"
+ },
+ {
+  "k": "M57",
+  "a": "Halka Bulutsusu",
+  "n": "gezegenimsi bulutsu · Çalgı (Lyr)"
+ },
+ {
+  "k": "M81",
+  "a": "Bode Gökadası",
+  "n": "sarmal gökada · Büyükayı (UMa)"
+ },
+ {
+  "k": "M82",
+  "a": "Puro Gökadası",
+  "n": "yıldız patlamalı gökada · Büyükayı (UMa)"
+ },
+ {
+  "k": "M87",
+  "a": "M87 (Virgo A)",
+  "n": "dev eliptik gökada · Başak (Vir) · ilk kara delik görüntüsü 2019"
+ },
+ {
+  "k": "M101",
+  "a": "Fırıldak Gökadası",
+  "n": "sarmal gökada · Büyükayı (UMa)"
+ },
+ {
+  "k": "M104",
+  "a": "Sombrero Gökadası",
+  "n": "sarmal gökada · Başak (Vir)"
+ },
+ {
+  "k": "LMC",
+  "a": "Büyük Macellan Bulutu",
+  "n": "cüce gökada · Kılıçbalığı (Dor)"
+ },
+ {
+  "k": "SMC",
+  "a": "Küçük Macellan Bulutu",
+  "n": "cüce gökada · Tukan (Tuc)"
+ },
+ {
+  "k": "Hyades",
+  "a": "Hyadlar (Hyades)",
+  "n": "açık küme · Boğa (Tau)"
+ },
+ {
+  "k": "Omega Cen",
+  "a": "Omega Centauri",
+  "n": "küresel küme · Erboğa (Cen) · en büyük küresel küme"
+ },
+ {
+  "k": "B33",
+  "a": "Atbaşı Bulutsusu",
+  "n": "karanlık bulutsu · Avcı (Ori) · Barnard 33"
+ },
+ {
+  "k": "NGC 7000",
+  "a": "Kuzey Amerika Bulutsusu",
+  "n": "salma bulutsusu · Kuğu (Cyg)"
+ },
+ {
+  "k": "Sgr A*",
+  "a": "Sagittarius A*",
+  "n": "süper kütleli kara delik · Samanyolu merkezi · Yay (Sgr)"
+ }
+]

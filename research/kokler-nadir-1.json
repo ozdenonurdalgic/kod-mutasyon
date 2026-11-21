@@ -1,0 +1,2830 @@
+[
+ {
+  "k": "z'b",
+  "ar": "ذ أ ب",
+  "n": 3,
+  "a": "kurt",
+  "ornek": "zi'b"
+ },
+ {
+  "k": "z'm",
+  "ar": "ذ أ م",
+  "n": 1,
+  "a": "kınamak, yermek",
+  "ornek": "mez'ûm"
+ },
+ {
+  "k": "zbzb",
+  "ar": "ذ ب ذ ب",
+  "n": 1,
+  "a": "iki arada bocalamak",
+  "ornek": "müzebzeb"
+ },
+ {
+  "k": "zbb",
+  "ar": "ذ ب ب",
+  "n": 2,
+  "a": "sinek",
+  "ornek": "zübâb"
+ },
+ {
+  "k": "z'n",
+  "ar": "ذ ع ن",
+  "n": 1,
+  "a": "boyun eğmek, itaat etmek",
+  "ornek": "muz'in"
+ },
+ {
+  "k": "zhl",
+  "ar": "ذ ه ل",
+  "n": 1,
+  "a": "(dehşetten) unutup gafil kalmak",
+  "ornek": "zühul, tezhel"
+ },
+ {
+  "k": "zkv",
+  "ar": "ذ ك و",
+  "n": 1,
+  "a": "usulünce boğazlayıp kesmek",
+  "ornek": "zekkeytüm, zekât (aynı kök)"
+ },
+ {
+  "k": "zkn",
+  "ar": "ذ ق ن",
+  "n": 3,
+  "a": "çene",
+  "ornek": "ezkân"
+ },
+ {
+  "k": "zrv",
+  "ar": "ذ ر و",
+  "n": 3,
+  "a": "savurmak, dağıtmak",
+  "ornek": "zâriyât, tezrû"
+ },
+ {
+  "k": "zvd",
+  "ar": "ذ و د",
+  "n": 1,
+  "a": "(hayvanları suyun başından) geri tutmak",
+  "ornek": "tezûdân"
+ },
+ {
+  "k": "zhr",
+  "ar": "ذ خ ر",
+  "n": 1,
+  "a": "biriktirip saklamak",
+  "ornek": "zahire, tedehhirûn"
+ },
+ {
+  "k": "zy'",
+  "ar": "ذ ي ع",
+  "n": 1,
+  "a": "yaymak, duyurmak",
+  "ornek": "izâa, ezâû"
+ },
+ {
+  "k": "ş'm",
+  "ar": "ش أ م",
+  "n": 3,
+  "a": "uğursuzluk; sol taraf",
+  "ornek": "şom, meş'eme"
+ },
+ {
+  "k": "ş'n",
+  "ar": "ش أ ن",
+  "n": 4,
+  "a": "iş, hal, durum",
+  "ornek": "şe'n, şan"
+ },
+ {
+  "k": "ş'b",
+  "ar": "ش ع ب",
+  "n": 2,
+  "a": "halk, kol, dal",
+  "ornek": "şube, şuûb"
+ },
+ {
+  "k": "ş'l",
+  "ar": "ش ع ل",
+  "n": 1,
+  "a": "tutuşmak, alevlenmek",
+  "ornek": "meşale, iştaale"
+ },
+ {
+  "k": "şfh",
+  "ar": "ش ف ه",
+  "n": 1,
+  "a": "dudak",
+  "ornek": "şefe, şifahî"
+ },
+ {
+  "k": "şfv",
+  "ar": "ش ف و",
+  "n": 2,
+  "a": "kenar, kıyı",
+  "ornek": "şefâ"
+ },
+ {
+  "k": "şgf",
+  "ar": "ش غ ف",
+  "n": 1,
+  "a": "(sevgi) kalbin derinine işlemek",
+  "ornek": "şegaf"
+ },
+ {
+  "k": "şgl",
+  "ar": "ش غ ل",
+  "n": 2,
+  "a": "meşgul etmek, iş",
+  "ornek": "meşgul, şuğl"
+ },
+ {
+  "k": "şhm",
+  "ar": "ش ح م",
+  "n": 1,
+  "a": "iç yağı",
+  "ornek": "şahm, şuhûm"
+ },
+ {
+  "k": "şhn",
+  "ar": "ش ح ن",
+  "n": 3,
+  "a": "doldurmak, yüklemek",
+  "ornek": "meşhûn"
+ },
+ {
+  "k": "şhk",
+  "ar": "ش ه ق",
+  "n": 2,
+  "a": "hıçkırık gibi soluma (inilti); yükseklik",
+  "ornek": "şehîk, şâhika"
+ },
+ {
+  "k": "şkl",
+  "ar": "ش ك ل",
+  "n": 2,
+  "a": "biçim, benzer; meşrep",
+  "ornek": "şekil, şâkile"
+ },
+ {
+  "k": "şks",
+  "ar": "ش ك س",
+  "n": 1,
+  "a": "geçimsiz olup çekişmek",
+  "ornek": "müteşâkisûn"
+ },
+ {
+  "k": "şkv",
+  "ar": "ش ك و",
+  "n": 3,
+  "a": "şikâyet etmek; kandil yuvası",
+  "ornek": "şikâyet, mişkât"
+ },
+ {
+  "k": "şmt",
+  "ar": "ش م ت",
+  "n": 1,
+  "a": "(düşmanı) sevindirmek",
+  "ornek": "tüşmit"
+ },
+ {
+  "k": "şmh",
+  "ar": "ش م خ",
+  "n": 1,
+  "a": "yüce, yüksek olmak",
+  "ornek": "şâmihât"
+ },
+ {
+  "k": "şmz",
+  "ar": "ش م ز",
+  "n": 1,
+  "a": "tiksinmek, daralmak",
+  "ornek": "işmeezzet"
+ },
+ {
+  "k": "şn'",
+  "ar": "ش ن أ",
+  "n": 3,
+  "a": "kin, buğz",
+  "ornek": "şenean, şâni'"
+ },
+ {
+  "k": "şrzm",
+  "ar": "ش ر ذ م",
+  "n": 1,
+  "a": "küçük topluluk",
+  "ornek": "şirzime"
+ },
+ {
+  "k": "şrd",
+  "ar": "ش ر د",
+  "n": 1,
+  "a": "dağıtıp ürkütmek, ibret yapmak",
+  "ornek": "şerrid"
+ },
+ {
+  "k": "şrt",
+  "ar": "ش ر ط",
+  "n": 1,
+  "a": "alamet, işaret",
+  "ornek": "eşrât, şart"
+ },
+ {
+  "k": "şt'",
+  "ar": "ش ط أ",
+  "n": 2,
+  "a": "filiz; kıyı",
+  "ornek": "şat', şâti'"
+ },
+ {
+  "k": "ştt",
+  "ar": "ش ط ط",
+  "n": 3,
+  "a": "haddi aşmak, haksızlık",
+  "ornek": "şatat"
+ },
+ {
+  "k": "ştv",
+  "ar": "ش ت و",
+  "n": 1,
+  "a": "kış",
+  "ornek": "şitâ"
+ },
+ {
+  "k": "şvb",
+  "ar": "ش و ب",
+  "n": 1,
+  "a": "katkı, karışım",
+  "ornek": "şevb"
+ },
+ {
+  "k": "şvk",
+  "ar": "ش و ك",
+  "n": 1,
+  "a": "diken; silah gücü",
+  "ornek": "şevke, şevket"
+ },
+ {
+  "k": "şvr",
+  "ar": "ش و ر",
+  "n": 4,
+  "a": "danışmak, işaret etmek",
+  "ornek": "şûra, meşveret, işaret"
+ },
+ {
+  "k": "şvy",
+  "ar": "ش و ي",
+  "n": 2,
+  "a": "kavurmak; kafa derisi",
+  "ornek": "şevâ, yeşvî"
+ },
+ {
+  "k": "şvz",
+  "ar": "ش و ظ",
+  "n": 1,
+  "a": "dumansız alev",
+  "ornek": "şuvâz"
+ },
+ {
+  "k": "şhs",
+  "ar": "ش خ ص",
+  "n": 2,
+  "a": "(gözün dehşetle) açık kalması",
+  "ornek": "şâhisa, şahıs"
+ },
+ {
+  "k": "şyb",
+  "ar": "ش ي ب",
+  "n": 3,
+  "a": "ağarmak, yaşlılık",
+  "ornek": "şeyb, şîb"
+ },
+ {
+  "k": "şyd",
+  "ar": "ش ي د",
+  "n": 2,
+  "a": "sağlam ve yüksek yapmak",
+  "ornek": "meşîd, müşeyyed"
+ },
+ {
+  "k": "şyh",
+  "ar": "ش ي خ",
+  "n": 4,
+  "a": "yaşlı",
+  "ornek": "şeyh"
+ },
+ {
+  "k": "'şr",
+  "ar": "أ ش ر",
+  "n": 2,
+  "a": "şımarık, kibirli",
+  "ornek": "eşir"
+ },
+ {
+  "k": "'bb",
+  "ar": "أ ب ب",
+  "n": 1,
+  "a": "ot, mera",
+  "ornek": "ebb"
+ },
+ {
+  "k": "'bl",
+  "ar": "أ ب ل",
+  "n": 3,
+  "a": "deve; sürü sürü",
+  "ornek": "ibil, ebâbîl"
+ },
+ {
+  "k": "'bk",
+  "ar": "أ ب ق",
+  "n": 1,
+  "a": "(kölenin) kaçması",
+  "ornek": "ebeka, âbık"
+ },
+ {
+  "k": "'dd",
+  "ar": "أ د د",
+  "n": 1,
+  "a": "çok çirkin şey",
+  "ornek": "idd"
+ },
+ {
+  "k": "'ff",
+  "ar": "أ ف ف",
+  "n": 3,
+  "a": "\"öf\" (bıkkınlık sözü)",
+  "ornek": "uff, öf"
+ },
+ {
+  "k": "'fl",
+  "ar": "أ ف ل",
+  "n": 4,
+  "a": "batmak (yıldız)",
+  "ornek": "âfil, ufûl"
+ },
+ {
+  "k": "'fk",
+  "ar": "أ ف ق",
+  "n": 3,
+  "a": "ufuk",
+  "ornek": "ufuk, âfâk"
+ },
+ {
+  "k": "'cc",
+  "ar": "أ ج ج",
+  "n": 3,
+  "a": "tuzlu-acı (su); Ye'cûc",
+  "ornek": "ucâc, Ye'cûc"
+ },
+ {
+  "k": "'ll",
+  "ar": "أ ل ل",
+  "n": 2,
+  "a": "akrabalık bağı, ahit",
+  "ornek": "ill"
+ },
+ {
+  "k": "'lt",
+  "ar": "أ ل ت",
+  "n": 1,
+  "a": "eksiltmek",
+  "ornek": "eletnâ"
+ },
+ {
+  "k": "'md",
+  "ar": "أ م د",
+  "n": 4,
+  "a": "süre, uzun zaman",
+  "ornek": "emed"
+ },
+ {
+  "k": "'ml",
+  "ar": "أ م ل",
+  "n": 2,
+  "a": "ummak, emel",
+  "ornek": "emel"
+ },
+ {
+  "k": "'mt",
+  "ar": "أ م ت",
+  "n": 1,
+  "a": "tümsek, engebe",
+  "ornek": "emt"
+ },
+ {
+  "k": "'mv",
+  "ar": "أ م و",
+  "n": 2,
+  "a": "cariye",
+  "ornek": "eme, imâ'"
+ },
+ {
+  "k": "'nf",
+  "ar": "أ ن ف",
+  "n": 3,
+  "a": "burun; az önce",
+  "ornek": "enf, ânifen"
+ },
+ {
+  "k": "'nm",
+  "ar": "أ ن م",
+  "n": 1,
+  "a": "insanlar, yaratıklar",
+  "ornek": "enâm"
+ },
+ {
+  "k": "'rb",
+  "ar": "أ ر ب",
+  "n": 2,
+  "a": "ihtiyaç, istek",
+  "ornek": "irbe, me'ârib"
+ },
+ {
+  "k": "'sn",
+  "ar": "أ س ن",
+  "n": 1,
+  "a": "(su) bozulup kokmak",
+  "ornek": "âsin"
+ },
+ {
+  "k": "'sr",
+  "ar": "أ ص ر",
+  "n": 3,
+  "a": "ağır yük; ahit",
+  "ornek": "ısr"
+ },
+ {
+  "k": "'ss",
+  "ar": "أ س س",
+  "n": 3,
+  "a": "temel",
+  "ornek": "esas, tesis"
+ },
+ {
+  "k": "'sl",
+  "ar": "أ ث ل",
+  "n": 1,
+  "a": "ılgın ağacı",
+  "ornek": "esl"
+ },
+ {
+  "k": "'ss",
+  "ar": "أ ث ث",
+  "n": 2,
+  "a": "ev eşyası",
+  "ornek": "esâs"
+ },
+ {
+  "k": "'vd",
+  "ar": "أ و د",
+  "n": 1,
+  "a": "ağır gelmek, yormak",
+  "ornek": "yeûdühû"
+ },
+ {
+  "k": "'vh",
+  "ar": "أ و ه",
+  "n": 2,
+  "a": "çok ah eden, yufka yürekli",
+  "ornek": "evvâh, âh"
+ },
+ {
+  "k": "'ym",
+  "ar": "أ ي م",
+  "n": 1,
+  "a": "bekâr (eşi olmayan)",
+  "ornek": "eyâmâ"
+ },
+ {
+  "k": "'zf",
+  "ar": "أ ز ف",
+  "n": 3,
+  "a": "yaklaşmak",
+  "ornek": "âzife"
+ },
+ {
+  "k": "'zr",
+  "ar": "أ ز ر",
+  "n": 2,
+  "a": "güç vermek, desteklemek; bel",
+  "ornek": "ezr, âzere"
+ },
+ {
+  "k": "'zz",
+  "ar": "أ ز ز",
+  "n": 2,
+  "a": "kışkırtmak, tahrik etmek",
+  "ornek": "ezzen, te'üzzü"
+ },
+ {
+  "k": "bzr",
+  "ar": "ب ذ ر",
+  "n": 3,
+  "a": "saçıp savurmak, israf",
+  "ornek": "tebzir, mübezzir"
+ },
+ {
+  "k": "b'r",
+  "ar": "ب أ ر",
+  "n": 1,
+  "a": "kuyu",
+  "ornek": "bi'r"
+ },
+ {
+  "k": "bd'",
+  "ar": "ب د ع",
+  "n": 4,
+  "a": "örneksiz yaratmak, icat etmek",
+  "ornek": "bedî', bid'at, ibda"
+ },
+ {
+  "k": "bdn",
+  "ar": "ب د ن",
+  "n": 2,
+  "a": "beden; kurbanlık deve",
+  "ornek": "beden, büdn"
+ },
+ {
+  "k": "bdr",
+  "ar": "ب د ر",
+  "n": 1,
+  "a": "acele etmek; Bedir",
+  "ornek": "bidâr, Bedir"
+ },
+ {
+  "k": "b'r",
+  "ar": "ب ع ر",
+  "n": 2,
+  "a": "deve",
+  "ornek": "ba'îr"
+ },
+ {
+  "k": "b'sr",
+  "ar": "ب ع ث ر",
+  "n": 2,
+  "a": "altüst edip deşmek",
+  "ornek": "bu'sira"
+ },
+ {
+  "k": "bgl",
+  "ar": "ب غ ل",
+  "n": 1,
+  "a": "katır",
+  "ornek": "bigâl"
+ },
+ {
+  "k": "bhc",
+  "ar": "ب ه ج",
+  "n": 3,
+  "a": "güzellik, sevinç",
+  "ornek": "behçe, behîc"
+ },
+ {
+  "k": "bhl",
+  "ar": "ب ه ل",
+  "n": 1,
+  "a": "lanetleşmek, yakarmak",
+  "ornek": "mübâhele"
+ },
+ {
+  "k": "bhm",
+  "ar": "ب ه م",
+  "n": 3,
+  "a": "hayvan (davar)",
+  "ornek": "behîme, behâim"
+ },
+ {
+  "k": "bhs",
+  "ar": "ب ح ث",
+  "n": 1,
+  "a": "eşelemek, araştırmak",
+  "ornek": "bahis, mebhas"
+ },
+ {
+  "k": "bcs",
+  "ar": "ب ج س",
+  "n": 1,
+  "a": "fışkırmak",
+  "ornek": "inbecesat"
+ },
+ {
+  "k": "bl'",
+  "ar": "ب ل ع",
+  "n": 1,
+  "a": "yutmak",
+  "ornek": "bel'"
+ },
+ {
+  "k": "bnn",
+  "ar": "ب ن ن",
+  "n": 2,
+  "a": "parmak uçları",
+  "ornek": "benân"
+ },
+ {
+  "k": "bk'",
+  "ar": "ب ق ع",
+  "n": 1,
+  "a": "yer, arazi parçası",
+  "ornek": "buk'a"
+ },
+ {
+  "k": "bkl",
+  "ar": "ب ق ل",
+  "n": 1,
+  "a": "sebze",
+  "ornek": "bakl, bakla, bakkal"
+ },
+ {
+  "k": "brh",
+  "ar": "ب ر ح",
+  "n": 3,
+  "a": "(yerinden) ayrılmak, durmayı bırakmak",
+  "ornek": "lâ ebrahu"
+ },
+ {
+  "k": "brm",
+  "ar": "ب ر م",
+  "n": 2,
+  "a": "kesinleştirmek, sağlam karar vermek",
+  "ornek": "ibram, mübrim"
+ },
+ {
+  "k": "brs",
+  "ar": "ب ر ص",
+  "n": 2,
+  "a": "alaca hastalığı",
+  "ornek": "ebras"
+ },
+ {
+  "k": "bsl",
+  "ar": "ب س ل",
+  "n": 2,
+  "a": "(yaptığı yüzünden) helake teslim edilmek",
+  "ornek": "tübsel, ubsilû"
+ },
+ {
+  "k": "bsl",
+  "ar": "ب ص ل",
+  "n": 1,
+  "a": "soğan",
+  "ornek": "basal"
+ },
+ {
+  "k": "bsm",
+  "ar": "ب س م",
+  "n": 1,
+  "a": "gülümsemek",
+  "ornek": "tebessüm"
+ },
+ {
+  "k": "bsk",
+  "ar": "ب س ق",
+  "n": 1,
+  "a": "yüksek, uzun boylu",
+  "ornek": "bâsikât"
+ },
+ {
+  "k": "bsr",
+  "ar": "ب س ر",
+  "n": 2,
+  "a": "yüz ekşitmek, surat asmak",
+  "ornek": "besera, bâsira"
+ },
+ {
+  "k": "bss",
+  "ar": "ب س س",
+  "n": 2,
+  "a": "ufalayıp toz etmek",
+  "ornek": "büsset"
+ },
+ {
+  "k": "bt'",
+  "ar": "ب ط أ",
+  "n": 1,
+  "a": "ağır davranmak, geri kalmak",
+  "ornek": "batî, yübatti'enne"
+ },
+ {
+  "k": "btk",
+  "ar": "ب ت ك",
+  "n": 1,
+  "a": "kesmek, (kulağı) yarmak",
+  "ornek": "yübettikünne"
+ },
+ {
+  "k": "btl",
+  "ar": "ب ت ل",
+  "n": 2,
+  "a": "kendini tamamen (Allah'a) vermek",
+  "ornek": "tebettül, Betül"
+ },
+ {
+  "k": "btr",
+  "ar": "ب ت ر",
+  "n": 1,
+  "a": "soyu kesik",
+  "ornek": "ebter"
+ },
+ {
+  "k": "btr",
+  "ar": "ب ط ر",
+  "n": 2,
+  "a": "şımarıklık, nimeti hor görmek",
+  "ornek": "batar"
+ },
+ {
+  "k": "bvl",
+  "ar": "ب و ل",
+  "n": 4,
+  "a": "hal, durum; gönül",
+  "ornek": "bâl"
+ },
+ {
+  "k": "bh'",
+  "ar": "ب خ ع",
+  "n": 2,
+  "a": "(üzüntüden) kendini helak etmek",
+  "ornek": "bâhi'"
+ },
+ {
+  "k": "byd",
+  "ar": "ب ي د",
+  "n": 1,
+  "a": "yok olmak",
+  "ornek": "tebîde"
+ },
+ {
+  "k": "bzg",
+  "ar": "ب ز غ",
+  "n": 2,
+  "a": "(güneş, ay) doğmak",
+  "ornek": "bâziğ, bâziğa"
+ },
+ {
+  "k": "d'n",
+  "ar": "ض أ ن",
+  "n": 1,
+  "a": "koyun",
+  "ornek": "da'n"
+ },
+ {
+  "k": "dbh",
+  "ar": "ض ب ح",
+  "n": 1,
+  "a": "(atın) soluyarak koşması",
+  "ornek": "dabh"
+ },
+ {
+  "k": "ddd",
+  "ar": "ض د د",
+  "n": 1,
+  "a": "karşıt, zıt",
+  "ornek": "zıt, ezdâd"
+ },
+ {
+  "k": "d''",
+  "ar": "د ع ع",
+  "n": 3,
+  "a": "sertçe itip kakmak",
+  "ornek": "du''an, yedu''u"
+ },
+ {
+  "k": "df'",
+  "ar": "د ف أ",
+  "n": 1,
+  "a": "ısınma (yünden elde edilen)",
+  "ornek": "dif'"
+ },
+ {
+  "k": "dfd'",
+  "ar": "ض ف د ع",
+  "n": 1,
+  "a": "kurbağa",
+  "ornek": "dafâdi'"
+ },
+ {
+  "k": "dfk",
+  "ar": "د ف ق",
+  "n": 1,
+  "a": "fışkırmak, dökülmek",
+  "ornek": "dâfik"
+ },
+ {
+  "k": "dgn",
+  "ar": "ض غ ن",
+  "n": 2,
+  "a": "kin",
+  "ornek": "adgân"
+ },
+ {
+  "k": "dgs",
+  "ar": "ض غ ث",
+  "n": 3,
+  "a": "demet; karışık rüya",
+  "ornek": "dıgs, adgâs-ı ahlâm"
+ },
+ {
+  "k": "dh'",
+  "ar": "ض ه أ",
+  "n": 1,
+  "a": "benzemek, öykünmek",
+  "ornek": "yudâhiûne"
+ },
+ {
+  "k": "dhd",
+  "ar": "د ح ض",
+  "n": 4,
+  "a": "çürütmek, geçersiz kılmak",
+  "ornek": "dâhida, yudhidû"
+ },
+ {
+  "k": "dhm",
+  "ar": "د ه م",
+  "n": 1,
+  "a": "(koyu yeşillikten) siyaha çalmak",
+  "ornek": "müdhâmmetân"
+ },
+ {
+  "k": "dhk",
+  "ar": "د ه ق",
+  "n": 1,
+  "a": "dopdolu (kadeh)",
+  "ornek": "dihâk"
+ },
+ {
+  "k": "dhr",
+  "ar": "د ه ر",
+  "n": 2,
+  "a": "zaman, uzun zaman",
+  "ornek": "dehr, dehrî"
+ },
+ {
+  "k": "dhr",
+  "ar": "د ح ر",
+  "n": 4,
+  "a": "kovulmuş, aşağılanmış",
+  "ornek": "medhûr, duhûr"
+ },
+ {
+  "k": "dhv",
+  "ar": "د ح و",
+  "n": 1,
+  "a": "yayıp döşemek",
+  "ornek": "dehâhâ"
+ },
+ {
+  "k": "dhy",
+  "ar": "د ه ي",
+  "n": 1,
+  "a": "çok çetin felaket",
+  "ornek": "dâhiye, edhâ"
+ },
+ {
+  "k": "dc'",
+  "ar": "ض ج ع",
+  "n": 3,
+  "a": "yan yatmak, yatak",
+  "ornek": "madca', mezâci'"
+ },
+ {
+  "k": "dlk",
+  "ar": "د ل ك",
+  "n": 1,
+  "a": "(güneşin) batıya meyli",
+  "ornek": "dülûk"
+ },
+ {
+  "k": "dlv",
+  "ar": "د ل و",
+  "n": 4,
+  "a": "kova sarkıtmak; (malı) aktarmak",
+  "ornek": "delv, tüdlû"
+ },
+ {
+  "k": "dmdm",
+  "ar": "د م د م",
+  "n": 1,
+  "a": "helak edip dümdüz etmek",
+  "ornek": "demdeme"
+ },
+ {
+  "k": "dm'",
+  "ar": "د م ع",
+  "n": 2,
+  "a": "gözyaşı",
+  "ornek": "dem', dümû'"
+ },
+ {
+  "k": "dmg",
+  "ar": "د م غ",
+  "n": 1,
+  "a": "(beynine vurup) ezmek",
+  "ornek": "yedmeğu, dimağ"
+ },
+ {
+  "k": "dmm",
+  "ar": "ض م م",
+  "n": 2,
+  "a": "bitiştirmek, katmak",
+  "ornek": "zam, inzimam"
+ },
+ {
+  "k": "dmr",
+  "ar": "ض م ر",
+  "n": 1,
+  "a": "zayıf, ince (binek)",
+  "ornek": "dâmir, zamir"
+ },
+ {
+  "k": "dnk",
+  "ar": "ض ن ك",
+  "n": 1,
+  "a": "darlık, sıkıntı",
+  "ornek": "dank"
+ },
+ {
+  "k": "dnn",
+  "ar": "ض ن ن",
+  "n": 1,
+  "a": "cimri, esirgeyen",
+  "ornek": "danîn"
+ },
+ {
+  "k": "dnr",
+  "ar": "د ن ر",
+  "n": 1,
+  "a": "dinar",
+  "ornek": "dinar"
+ },
+ {
+  "k": "drhm",
+  "ar": "د ر ه م",
+  "n": 1,
+  "a": "dirhem",
+  "ornek": "dirhem"
+ },
+ {
+  "k": "drr",
+  "ar": "د ر ر",
+  "n": 4,
+  "a": "bol akmak; inci",
+  "ornek": "dürrî, midrâr"
+ },
+ {
+  "k": "dsr",
+  "ar": "د س ر",
+  "n": 1,
+  "a": "(gemi) çivisi, bağı",
+  "ornek": "düsür"
+ },
+ {
+  "k": "dss",
+  "ar": "د س س",
+  "n": 1,
+  "a": "(toprağa) gömmek",
+  "ornek": "yedüssühû, desise"
+ },
+ {
+  "k": "dsv",
+  "ar": "د س و",
+  "n": 1,
+  "a": "(nefsi) örtüp kirletmek",
+  "ornek": "dessâhâ"
+ },
+ {
+  "k": "dsr",
+  "ar": "د ث ر",
+  "n": 1,
+  "a": "örtüye bürünmek",
+  "ornek": "müddessir"
+ },
+ {
+  "k": "dvl",
+  "ar": "د و ل",
+  "n": 2,
+  "a": "el değiştirmek, dolaşım",
+  "ornek": "devlet, dûle, müdavele"
+ },
+ {
+  "k": "dhn",
+  "ar": "د خ ن",
+  "n": 2,
+  "a": "duman",
+  "ornek": "duhân"
+ },
+ {
+  "k": "dhr",
+  "ar": "د خ ر",
+  "n": 4,
+  "a": "zelil, boyun eğmiş",
+  "ornek": "dâhirûn"
+ },
+ {
+  "k": "dyr",
+  "ar": "ض ي ر",
+  "n": 1,
+  "a": "zarar",
+  "ornek": "dayr"
+ },
+ {
+  "k": "dyz",
+  "ar": "ض ي ز",
+  "n": 1,
+  "a": "haksız (taksim)",
+  "ornek": "dîzâ"
+ },
+ {
+  "k": "'b'",
+  "ar": "ع ب أ",
+  "n": 1,
+  "a": "önemsemek, değer vermek",
+  "ornek": "mâ ya'beü"
+ },
+ {
+  "k": "'bkr",
+  "ar": "ع ب ق ر",
+  "n": 1,
+  "a": "nadide, mükemmel (yaygı)",
+  "ornek": "abkarî"
+ },
+ {
+  "k": "'bs",
+  "ar": "ع ب س",
+  "n": 3,
+  "a": "yüz ekşitmek",
+  "ornek": "abese, abûs"
+ },
+ {
+  "k": "'bs",
+  "ar": "ع ب ث",
+  "n": 2,
+  "a": "boş, oyun",
+  "ornek": "abes"
+ },
+ {
+  "k": "'dd",
+  "ar": "ع ض د",
+  "n": 2,
+  "a": "pazu; destek",
+  "ornek": "azud"
+ },
+ {
+  "k": "'dd",
+  "ar": "ع ض ض",
+  "n": 2,
+  "a": "ısırmak",
+  "ornek": "yeaddu"
+ },
+ {
+  "k": "'dl",
+  "ar": "ع ض ل",
+  "n": 2,
+  "a": "engel olmak, sıkıştırmak",
+  "ornek": "ta'dulû, adale"
+ },
+ {
+  "k": "'ds",
+  "ar": "ع د س",
+  "n": 1,
+  "a": "mercimek",
+  "ornek": "adese"
+ },
+ {
+  "k": "'dv",
+  "ar": "ع ض و",
+  "n": 1,
+  "a": "parça parça",
+  "ornek": "ıdîn, uzuv"
+ },
+ {
+  "k": "'ff",
+  "ar": "ع ف ف",
+  "n": 4,
+  "a": "iffet, haramdan çekinmek",
+  "ornek": "iffet, afîf"
+ },
+ {
+  "k": "'fr",
+  "ar": "ع ف ر",
+  "n": 1,
+  "a": "güçlü, azılı cin",
+  "ornek": "ifrit"
+ },
+ {
+  "k": "'hn",
+  "ar": "ع ه ن",
+  "n": 2,
+  "a": "atılmış yün",
+  "ornek": "ihn"
+ },
+ {
+  "k": "'cf",
+  "ar": "ع ج ف",
+  "n": 2,
+  "a": "zayıf, cılız",
+  "ornek": "icâf"
+ },
+ {
+  "k": "'cm",
+  "ar": "ع ج م",
+  "n": 4,
+  "a": "Arap olmayan, dili yabancı",
+  "ornek": "Acem, a'cemî"
+ },
+ {
+  "k": "'mk",
+  "ar": "ع م ق",
+  "n": 1,
+  "a": "derin",
+  "ornek": "amîk"
+ },
+ {
+  "k": "'nkb",
+  "ar": "ع ن ك ب",
+  "n": 2,
+  "a": "örümcek",
+  "ornek": "ankebût"
+ },
+ {
+  "k": "'nv",
+  "ar": "ع ن و",
+  "n": 1,
+  "a": "(yüzlerin) boyun eğmesi",
+  "ornek": "aneti'l-vücûh"
+ },
+ {
+  "k": "'km",
+  "ar": "ع ق م",
+  "n": 4,
+  "a": "kısır; verimsiz (rüzgâr)",
+  "ornek": "akîm, akim"
+ },
+ {
+  "k": "'rcn",
+  "ar": "ع ر ج ن",
+  "n": 1,
+  "a": "hurma salkımı sapı",
+  "ornek": "urcûn"
+ },
+ {
+  "k": "'rm",
+  "ar": "ع ر م",
+  "n": 1,
+  "a": "bent, şiddetli sel",
+  "ornek": "arim"
+ },
+ {
+  "k": "'rr",
+  "ar": "ع ر ر",
+  "n": 2,
+  "a": "(dilenmeyen) yoksul; kusur, sıkıntı",
+  "ornek": "mu'terr, maarre"
+ },
+ {
+  "k": "'rv",
+  "ar": "ع ر و",
+  "n": 3,
+  "a": "tutamak",
+  "ornek": "urve"
+ },
+ {
+  "k": "'ry",
+  "ar": "ع ر ي",
+  "n": 3,
+  "a": "çıplak, açık yer; çıplak kalmak",
+  "ornek": "arâ"
+ },
+ {
+  "k": "'s's",
+  "ar": "ع س ع س",
+  "n": 1,
+  "a": "(gece) kararmak, çekilmek",
+  "ornek": "as'as"
+ },
+ {
+  "k": "'sl",
+  "ar": "ع س ل",
+  "n": 1,
+  "a": "bal",
+  "ornek": "asel"
+ },
+ {
+  "k": "'tf",
+  "ar": "ع ط ف",
+  "n": 1,
+  "a": "yan, böğür",
+  "ornek": "ıtf, atıf"
+ },
+ {
+  "k": "'tl",
+  "ar": "ع ت ل",
+  "n": 2,
+  "a": "kaba, sert; sürüklemek",
+  "ornek": "utull, i'tilû"
+ },
+ {
+  "k": "'tl",
+  "ar": "ع ط ل",
+  "n": 2,
+  "a": "işlemez, başıboş bırakılmak",
+  "ornek": "muattal, ta'til"
+ },
+ {
+  "k": "'tk",
+  "ar": "ع ت ق",
+  "n": 2,
+  "a": "eski, kadim",
+  "ornek": "atîk"
+ },
+ {
+  "k": "'sr",
+  "ar": "ع ث ر",
+  "n": 2,
+  "a": "rastlamak, muttali olmak",
+  "ornek": "a'sernâ, usira"
+ },
+ {
+  "k": "'vl",
+  "ar": "ع و ل",
+  "n": 1,
+  "a": "doğruluktan sapmak",
+  "ornek": "teûlû"
+ },
+ {
+  "k": "'vk",
+  "ar": "ع و ق",
+  "n": 1,
+  "a": "alıkoymak, engellemek",
+  "ornek": "muavvikîn, avâik"
+ },
+ {
+  "k": "'vr",
+  "ar": "ع و ر",
+  "n": 4,
+  "a": "korunmasız yer; avret",
+  "ornek": "avret"
+ },
+ {
+  "k": "'yb",
+  "ar": "ع ي ب",
+  "n": 1,
+  "a": "kusurlu kılmak",
+  "ornek": "ayıp, eîbehâ"
+ },
+ {
+  "k": "'yl",
+  "ar": "ع ي ل",
+  "n": 2,
+  "a": "yoksulluk; fakir",
+  "ornek": "ayle, âil"
+ },
+ {
+  "k": "'yr",
+  "ar": "ع ي ر",
+  "n": 3,
+  "a": "kervan",
+  "ornek": "îr"
+ },
+ {
+  "k": "'yy",
+  "ar": "ع ي ي",
+  "n": 2,
+  "a": "yorulmak, aciz kalmak",
+  "ornek": "a'yînâ, ya'ye"
+ },
+ {
+  "k": "'zb",
+  "ar": "ع ز ب",
+  "n": 2,
+  "a": "gizli kalmak, uzak olmak",
+  "ornek": "ya'zubu"
+ },
+ {
+  "k": "'zr",
+  "ar": "ع ز ر",
+  "n": 3,
+  "a": "desteklemek, yardım edip saygı göstermek",
+  "ornek": "tu'azzirûhu, tazir"
+ },
+ {
+  "k": "'zv",
+  "ar": "ع ز و",
+  "n": 1,
+  "a": "bölük bölük (topluluk)",
+  "ornek": "izîn"
+ },
+ {
+  "k": "fşl",
+  "ar": "ف ش ل",
+  "n": 4,
+  "a": "gevşemek, cesareti kırılmak",
+  "ornek": "feşel, tefşelû"
+ },
+ {
+  "k": "fdh",
+  "ar": "ف ض ح",
+  "n": 1,
+  "a": "rezil etmek",
+  "ornek": "fezâhat, tefdahûn"
+ },
+ {
+  "k": "fdv",
+  "ar": "ف ض و",
+  "n": 1,
+  "a": "(birbirine) ulaşmak, kavuşmak",
+  "ornek": "efdâ, feza"
+ },
+ {
+  "k": "fhm",
+  "ar": "ف ه م",
+  "n": 1,
+  "a": "anlamak, kavratmak",
+  "ornek": "fehim, tefhim"
+ },
+ {
+  "k": "fcc",
+  "ar": "ف ج ج",
+  "n": 3,
+  "a": "geniş yol, vadi",
+  "ornek": "fecc, fiçâc"
+ },
+ {
+  "k": "fcv",
+  "ar": "ف ج و",
+  "n": 1,
+  "a": "geniş aralık",
+  "ornek": "fecve"
+ },
+ {
+  "k": "fkk",
+  "ar": "ف ك ك",
+  "n": 2,
+  "a": "çözmek, ayırmak",
+  "ornek": "fekk, infikâk"
+ },
+ {
+  "k": "fln",
+  "ar": "ف ل ن",
+  "n": 1,
+  "a": "falan (kişi)",
+  "ornek": "fülan"
+ },
+ {
+  "k": "flk",
+  "ar": "ف ل ق",
+  "n": 4,
+  "a": "yarmak; şafak",
+  "ornek": "felak, fâlik"
+ },
+ {
+  "k": "fnd",
+  "ar": "ف ن د",
+  "n": 1,
+  "a": "bunamak, aklı zayıflamak",
+  "ornek": "tüfennidûn"
+ },
+ {
+  "k": "fnn",
+  "ar": "ف ن ن",
+  "n": 1,
+  "a": "dal; tür",
+  "ornek": "efnân, fen"
+ },
+ {
+  "k": "fny",
+  "ar": "ف ن ي",
+  "n": 1,
+  "a": "yok olmak",
+  "ornek": "fânî, fena"
+ },
+ {
+  "k": "fkd",
+  "ar": "ف ق د",
+  "n": 3,
+  "a": "kaybetmek, yitirmek",
+  "ornek": "fakd, mefkûd"
+ },
+ {
+  "k": "fk'",
+  "ar": "ف ق ع",
+  "n": 1,
+  "a": "(sarı rengin) parlak oluşu",
+  "ornek": "fâki'"
+ },
+ {
+  "k": "fr'",
+  "ar": "ف ر ع",
+  "n": 1,
+  "a": "dal",
+  "ornek": "fer', fürû'"
+ },
+ {
+  "k": "frh",
+  "ar": "ف ر ه",
+  "n": 1,
+  "a": "mahir; şımarık",
+  "ornek": "fârihîn"
+ },
+ {
+  "k": "frt",
+  "ar": "ف ر ت",
+  "n": 3,
+  "a": "tatlı su",
+  "ornek": "fürât, Fırat"
+ },
+ {
+  "k": "frs",
+  "ar": "ف ر ث",
+  "n": 1,
+  "a": "işkembedeki fışkı",
+  "ornek": "fers"
+ },
+ {
+  "k": "fsh",
+  "ar": "ف س ح",
+  "n": 3,
+  "a": "yer açmak, genişletmek",
+  "ornek": "tefessehû, füshat"
+ },
+ {
+  "k": "fsh",
+  "ar": "ف ص ح",
+  "n": 1,
+  "a": "açık ve düzgün konuşan",
+  "ornek": "fasih, fesahat"
+ },
+ {
+  "k": "fsm",
+  "ar": "ف ص م",
+  "n": 1,
+  "a": "kopmak, kırılmak",
+  "ornek": "infisâm"
+ },
+ {
+  "k": "fsr",
+  "ar": "ف س ر",
+  "n": 1,
+  "a": "açıklama",
+  "ornek": "tefsir, müfessir"
+ },
+ {
+  "k": "ft'",
+  "ar": "ف ت أ",
+  "n": 1,
+  "a": "(bir şeyi) bırakmamak, sürdürmek",
+  "ornek": "tefte'ü"
+ },
+ {
+  "k": "ftl",
+  "ar": "ف ت ل",
+  "n": 3,
+  "a": "hurma çekirdeğindeki ince iplik",
+  "ornek": "fetîl, fitil"
+ },
+ {
+  "k": "ftk",
+  "ar": "ف ت ق",
+  "n": 1,
+  "a": "ayırmak, yarmak",
+  "ornek": "fetk"
+ },
+ {
+  "k": "ftr",
+  "ar": "ف ت ر",
+  "n": 3,
+  "a": "gevşemek, ara vermek",
+  "ornek": "fetret, fütur"
+ },
+ {
+  "k": "fvd",
+  "ar": "ف و ض",
+  "n": 1,
+  "a": "havale etmek, ısmarlamak",
+  "ornek": "tefviz, ufavvidu"
+ },
+ {
+  "k": "fvm",
+  "ar": "ف و م",
+  "n": 1,
+  "a": "sarımsak (veya buğday)",
+  "ornek": "fûm"
+ },
+ {
+  "k": "fvr",
+  "ar": "ف و ر",
+  "n": 4,
+  "a": "kaynamak, fışkırmak; hemen",
+  "ornek": "fevr, fevran, fevrî"
+ },
+ {
+  "k": "fyl",
+  "ar": "ف ي ل",
+  "n": 1,
+  "a": "fil",
+  "ornek": "fil"
+ },
+ {
+  "k": "fzz",
+  "ar": "ف ز ز",
+  "n": 3,
+  "a": "yerinden oynatmak, ürkütüp sürmek",
+  "ornek": "istifzâz"
+ },
+ {
+  "k": "fzz",
+  "ar": "ف ظ ظ",
+  "n": 1,
+  "a": "kaba, katı",
+  "ornek": "fazz"
+ },
+ {
+  "k": "gbn",
+  "ar": "غ ب ن",
+  "n": 1,
+  "a": "aldanma, zarar",
+  "ornek": "tegâbün, gabin"
+ },
+ {
+  "k": "gdd",
+  "ar": "غ ض ض",
+  "n": 4,
+  "a": "(göz) indirmek, (ses) kısmak",
+  "ornek": "gadd-ı basar, yegudde"
+ },
+ {
+  "k": "gdk",
+  "ar": "غ د ق",
+  "n": 1,
+  "a": "bol (su)",
+  "ornek": "gadak"
+ },
+ {
+  "k": "gdr",
+  "ar": "غ د ر",
+  "n": 2,
+  "a": "bırakmak, terk etmek",
+  "ornek": "gadr, gaddar"
+ },
+ {
+  "k": "glf",
+  "ar": "غ ل ف",
+  "n": 2,
+  "a": "kılıflı, perdeli (kalp)",
+  "ornek": "gulf, gılaf"
+ },
+ {
+  "k": "glk",
+  "ar": "غ ل ق",
+  "n": 1,
+  "a": "kapamak",
+  "ornek": "gallakat, mugallak"
+ },
+ {
+  "k": "glv",
+  "ar": "غ ل و",
+  "n": 2,
+  "a": "aşırı gitmek",
+  "ornek": "gulüv"
+ },
+ {
+  "k": "gly",
+  "ar": "غ ل ي",
+  "n": 2,
+  "a": "kaynamak",
+  "ornek": "galeyan, yağlî"
+ },
+ {
+  "k": "gmd",
+  "ar": "غ م ض",
+  "n": 1,
+  "a": "göz yummak",
+  "ornek": "igmaz, tugmidû"
+ },
+ {
+  "k": "gmr",
+  "ar": "غ م ر",
+  "n": 4,
+  "a": "daldırmak; bunalım, gaflet",
+  "ornek": "gamre, gamerât"
+ },
+ {
+  "k": "gmz",
+  "ar": "غ م ز",
+  "n": 1,
+  "a": "kaş göz işaretiyle alay etmek",
+  "ornek": "gamz, gamze"
+ },
+ {
+  "k": "grv",
+  "ar": "غ ر و",
+  "n": 2,
+  "a": "(düşmanlık) salmak, kışkırtmak",
+  "ornek": "igrâ, egraynâ"
+ },
+ {
+  "k": "gsb",
+  "ar": "غ ص ب",
+  "n": 1,
+  "a": "zorla almak",
+  "ornek": "gasp"
+ },
+ {
+  "k": "gsl",
+  "ar": "غ س ل",
+  "n": 4,
+  "a": "yıkamak",
+  "ornek": "gusül, gasil"
+ },
+ {
+  "k": "gsk",
+  "ar": "غ س ق",
+  "n": 4,
+  "a": "gece karanlığı; irin",
+  "ornek": "gasak, gassâk"
+ },
+ {
+  "k": "gss",
+  "ar": "غ ص ص",
+  "n": 1,
+  "a": "(boğazda) takılmak",
+  "ornek": "gussa"
+ },
+ {
+  "k": "gtş",
+  "ar": "غ ط ش",
+  "n": 1,
+  "a": "karartmak",
+  "ornek": "agtaşa"
+ },
+ {
+  "k": "gtv",
+  "ar": "غ ط و",
+  "n": 2,
+  "a": "örtü, perde",
+  "ornek": "gıtâ"
+ },
+ {
+  "k": "gsv",
+  "ar": "غ ث و",
+  "n": 2,
+  "a": "sel çerçöpü, kuru ot",
+  "ornek": "gusâ'"
+ },
+ {
+  "k": "gvl",
+  "ar": "غ و ل",
+  "n": 1,
+  "a": "(sarhoşluk veren) zarar",
+  "ornek": "gavl"
+ },
+ {
+  "k": "gvr",
+  "ar": "غ و ر",
+  "n": 4,
+  "a": "(su) yere çekilmek; mağara",
+  "ornek": "gavr, mağara"
+ },
+ {
+  "k": "gvs",
+  "ar": "غ و ص",
+  "n": 2,
+  "a": "dalmak",
+  "ornek": "gavvâs"
+ },
+ {
+  "k": "gvt",
+  "ar": "غ و ط",
+  "n": 2,
+  "a": "çukur yer; def-i hacet",
+  "ornek": "gâit"
+ },
+ {
+  "k": "gyd",
+  "ar": "غ ي ض",
+  "n": 2,
+  "a": "(su) çekilmek, azalmak",
+  "ornek": "gîda, tegîdu"
+ },
+ {
+  "k": "gys",
+  "ar": "غ ي ث",
+  "n": 4,
+  "a": "yağmur; imdat",
+  "ornek": "gays, istigâse"
+ },
+ {
+  "k": "gzl",
+  "ar": "غ ز ل",
+  "n": 1,
+  "a": "iplik eğirmek",
+  "ornek": "gazl"
+ },
+ {
+  "k": "gzv",
+  "ar": "غ ز و",
+  "n": 1,
+  "a": "gazaya çıkmak",
+  "ornek": "gazi, gazve, guzzâ"
+ },
+ {
+  "k": "hşş",
+  "ar": "ه ش ش",
+  "n": 1,
+  "a": "(ağaçtan) yaprak silkelemek",
+  "ornek": "ehüşşü"
+ },
+ {
+  "k": "hşm",
+  "ar": "ه ش م",
+  "n": 2,
+  "a": "kuru çöp, kırık otlar",
+  "ornek": "heşîm"
+ },
+ {
+  "k": "h't",
+  "ar": "ه أ ت",
+  "n": 4,
+  "a": "\"getirin!\" (ortaya koyun)",
+  "ornek": "hâtû (burhânekum)"
+ },
+ {
+  "k": "hbk",
+  "ar": "ح ب ك",
+  "n": 1,
+  "a": "(göğün) örülmüş yolları",
+  "ornek": "hubük"
+ },
+ {
+  "k": "hbs",
+  "ar": "ح ب س",
+  "n": 2,
+  "a": "alıkoymak, hapsetmek",
+  "ornek": "hapis, mahbus"
+ },
+ {
+  "k": "hbv",
+  "ar": "ه ب و",
+  "n": 2,
+  "a": "toz zerresi",
+  "ornek": "hebâ"
+ },
+ {
+  "k": "hdb",
+  "ar": "ح د ب",
+  "n": 1,
+  "a": "tümsek, yüksek yer",
+  "ornek": "hadeb"
+ },
+ {
+  "k": "hdd",
+  "ar": "ه د د",
+  "n": 1,
+  "a": "(dağların) yıkılıp çökmesi",
+  "ornek": "hedd"
+ },
+ {
+  "k": "hdd",
+  "ar": "ح ض ض",
+  "n": 3,
+  "a": "teşvik etmek",
+  "ornek": "tahzîz, tehâddûne"
+ },
+ {
+  "k": "hdhd",
+  "ar": "ه د ه د",
+  "n": 1,
+  "a": "hüdhüd kuşu",
+  "ornek": "hüdhüd"
+ },
+ {
+  "k": "hdm",
+  "ar": "ه د م",
+  "n": 1,
+  "a": "yıkmak",
+  "ornek": "hedm, hüddimet"
+ },
+ {
+  "k": "hdm",
+  "ar": "ه ض م",
+  "n": 2,
+  "a": "haksızlık, ezilmek; yumuşak (hurma tomurcuğu)",
+  "ornek": "hazım, hadîm"
+ },
+ {
+  "k": "hdk",
+  "ar": "ح د ق",
+  "n": 3,
+  "a": "bahçe",
+  "ornek": "hadîka, hadâik"
+ },
+ {
+  "k": "hfd",
+  "ar": "ح ف د",
+  "n": 1,
+  "a": "torun",
+  "ornek": "hafîd, hafede"
+ },
+ {
+  "k": "hff",
+  "ar": "ح ف ف",
+  "n": 2,
+  "a": "etrafını kuşatmak",
+  "ornek": "hâffîn"
+ },
+ {
+  "k": "hfr",
+  "ar": "ح ف ر",
+  "n": 2,
+  "a": "çukur; ilk hal",
+  "ornek": "hufre, hâfira"
+ },
+ {
+  "k": "hfv",
+  "ar": "ح ف و",
+  "n": 3,
+  "a": "ısrarla sormak; çok lütufkâr",
+  "ornek": "hafî, yuhfikum"
+ },
+ {
+  "k": "hcd",
+  "ar": "ه ج د",
+  "n": 1,
+  "a": "gece namazı kılmak",
+  "ornek": "teheccüd"
+ },
+ {
+  "k": "hc'",
+  "ar": "ه ج ع",
+  "n": 1,
+  "a": "geceleri uyumak",
+  "ornek": "hücû', yehceûn"
+ },
+ {
+  "k": "hcz",
+  "ar": "ح ج ز",
+  "n": 2,
+  "a": "engel, ayırıcı",
+  "ornek": "hâciz, Hicaz"
+ },
+ {
+  "k": "hl'",
+  "ar": "ه ل ع",
+  "n": 1,
+  "a": "sabırsız, hırslı",
+  "ornek": "helû'"
+ },
+ {
+  "k": "hlk",
+  "ar": "ح ل ق",
+  "n": 3,
+  "a": "(saç) tıraş etmek",
+  "ornek": "halk, muhallikîn"
+ },
+ {
+  "k": "hm'",
+  "ar": "ح م أ",
+  "n": 4,
+  "a": "kara balçık",
+  "ornek": "hame'"
+ },
+ {
+  "k": "hmd",
+  "ar": "ه م د",
+  "n": 1,
+  "a": "kupkuru, ölü (toprak)",
+  "ornek": "hâmide"
+ },
+ {
+  "k": "hmn",
+  "ar": "ه م ن",
+  "n": 2,
+  "a": "gözetip koruyan",
+  "ornek": "müheymin"
+ },
+ {
+  "k": "hmr",
+  "ar": "ه م ر",
+  "n": 1,
+  "a": "bol akan (yağmur)",
+  "ornek": "münhemir"
+ },
+ {
+  "k": "hms",
+  "ar": "ه م س",
+  "n": 1,
+  "a": "fısıltı, hafif ses",
+  "ornek": "hems"
+ },
+ {
+  "k": "hmz",
+  "ar": "ه م ز",
+  "n": 3,
+  "a": "dürtmek, kışkırtmak; kusur aramak",
+  "ornek": "hemz, hemmâz, hümeze"
+ },
+ {
+  "k": "hnz",
+  "ar": "ح ن ذ",
+  "n": 1,
+  "a": "kızgın taşta kızartılmış",
+  "ornek": "hanîz"
+ },
+ {
+  "k": "hn'",
+  "ar": "ه ن أ",
+  "n": 4,
+  "a": "afiyetle, hoş",
+  "ornek": "hanîen, tehniye"
+ },
+ {
+  "k": "hncr",
+  "ar": "ح ن ج ر",
+  "n": 2,
+  "a": "gırtlak",
+  "ornek": "hançere"
+ },
+ {
+  "k": "hnk",
+  "ar": "ح ن ك",
+  "n": 1,
+  "a": "kökünü kazımak, gem vurup egemenlik altına almak",
+  "ornek": "le'ahtenikenne"
+ },
+ {
+  "k": "hnn",
+  "ar": "ح ن ن",
+  "n": 1,
+  "a": "şefkat",
+  "ornek": "hanân"
+ },
+ {
+  "k": "hns",
+  "ar": "ح ن ث",
+  "n": 2,
+  "a": "yemini bozmak; büyük günah",
+  "ornek": "hıns, hânis"
+ },
+ {
+  "k": "hkb",
+  "ar": "ح ق ب",
+  "n": 2,
+  "a": "uzun zaman dilimi",
+  "ornek": "hukb, ahkâb"
+ },
+ {
+  "k": "hkf",
+  "ar": "ح ق ف",
+  "n": 1,
+  "a": "kum tepeleri",
+  "ornek": "Ahkâf"
+ },
+ {
+  "k": "hrb",
+  "ar": "ه ر ب",
+  "n": 1,
+  "a": "kaçmak",
+  "ornek": "hereb"
+ },
+ {
+  "k": "hrd",
+  "ar": "ح ر د",
+  "n": 1,
+  "a": "engelleme kararı, kesin niyet",
+  "ornek": "hard"
+ },
+ {
+  "k": "hrd",
+  "ar": "ح ر ض",
+  "n": 3,
+  "a": "teşvik etmek; hastalıktan bitkin",
+  "ornek": "tahrîz, harad"
+ },
+ {
+  "k": "hr'",
+  "ar": "ه ر ع",
+  "n": 2,
+  "a": "koşarak gelmek",
+  "ornek": "yühre'ûn"
+ },
+ {
+  "k": "hrk",
+  "ar": "ح ر ك",
+  "n": 1,
+  "a": "hareket ettirmek",
+  "ornek": "hareket, tahrik"
+ },
+ {
+  "k": "hrs",
+  "ar": "ح ر س",
+  "n": 1,
+  "a": "bekçi, muhafız",
+  "ornek": "haras, hâris"
+ },
+ {
+  "k": "hry",
+  "ar": "ح ر ي",
+  "n": 1,
+  "a": "aramak, yönelmek",
+  "ornek": "taharri, teharrî"
+ },
+ {
+  "k": "hshs",
+  "ar": "ح ص ح ص",
+  "n": 1,
+  "a": "(gerçeğin) ortaya çıkması",
+  "ornek": "hashasa"
+ },
+ {
+  "k": "hsl",
+  "ar": "ح ص ل",
+  "n": 1,
+  "a": "ortaya çıkarmak, toplamak",
+  "ornek": "tahsil, hâsıl"
+ },
+ {
+  "k": "hsm",
+  "ar": "ح س م",
+  "n": 1,
+  "a": "ardı ardına, kesintisiz",
+  "ornek": "husûm"
+ },
+ {
+  "k": "htb",
+  "ar": "ح ط ب",
+  "n": 2,
+  "a": "odun",
+  "ornek": "hatab"
+ },
+ {
+  "k": "ht'",
+  "ar": "ه ط ع",
+  "n": 3,
+  "a": "boyun uzatıp koşmak",
+  "ornek": "muhtı'în"
+ },
+ {
+  "k": "htm",
+  "ar": "ح ت م",
+  "n": 1,
+  "a": "kesin",
+  "ornek": "hatm, hatmen"
+ },
+ {
+  "k": "htt",
+  "ar": "ح ط ط",
+  "n": 2,
+  "a": "indirmek, (günahları) dökmek",
+  "ornek": "hıtta, inhitat"
+ },
+ {
+  "k": "hss",
+  "ar": "ح ث ث",
+  "n": 1,
+  "a": "ısrarla, hızla aramak",
+  "ornek": "hasîs"
+ },
+ {
+  "k": "hvz",
+  "ar": "ح و ذ",
+  "n": 2,
+  "a": "hâkimiyet altına almak",
+  "ornek": "istahvaze"
+ },
+ {
+  "k": "hvş",
+  "ar": "ح و ش",
+  "n": 2,
+  "a": "hâşâ (tenzih)",
+  "ornek": "hâşâ"
+ },
+ {
+  "k": "hvb",
+  "ar": "ح و ب",
+  "n": 1,
+  "a": "büyük günah",
+  "ornek": "hûb"
+ },
+ {
+  "k": "hvc",
+  "ar": "ح و ج",
+  "n": 3,
+  "a": "ihtiyaç",
+  "ornek": "hacet, ihtiyaç, muhtaç"
+ },
+ {
+  "k": "hvr",
+  "ar": "ه و ر",
+  "n": 2,
+  "a": "yıkılmak, çökmek",
+  "ornek": "hâr, inhiyar, tehevvür"
+ },
+ {
+  "k": "hvy",
+  "ar": "ح و ي",
+  "n": 2,
+  "a": "bağırsaklar; kuru ot; içine almak",
+  "ornek": "havâyâ, ahvâ, ihtiva"
+ },
+ {
+  "k": "hvz",
+  "ar": "ح و ز",
+  "n": 1,
+  "a": "(bir topluluğa) katılmak üzere ayrılmak",
+  "ornek": "mütehayyiz, hayyiz"
+ },
+ {
+  "k": "hy'",
+  "ar": "ه ي أ",
+  "n": 4,
+  "a": "hazırlamak; şekil",
+  "ornek": "hey'et, tehyie"
+ },
+ {
+  "k": "hyd",
+  "ar": "ح ي د",
+  "n": 1,
+  "a": "kaçmak, sapmak",
+  "ornek": "tahîd"
+ },
+ {
+  "k": "hyd",
+  "ar": "ح ي ض",
+  "n": 4,
+  "a": "hayız",
+  "ornek": "hayız, mahîz"
+ },
+ {
+  "k": "hyf",
+  "ar": "ح ي ف",
+  "n": 1,
+  "a": "haksızlık etmek",
+  "ornek": "yehîf, hayf"
+ },
+ {
+  "k": "hyc",
+  "ar": "ه ي ج",
+  "n": 2,
+  "a": "(ekin) kuruyup sararmak",
+  "ornek": "yehîc, heyecan"
+ },
+ {
+  "k": "hyl",
+  "ar": "ه ي ل",
+  "n": 1,
+  "a": "akıp dağılan (kum)",
+  "ornek": "mehîl"
+ },
+ {
+  "k": "hym",
+  "ar": "ه ي م",
+  "n": 2,
+  "a": "başıboş dolaşmak; susamış deve",
+  "ornek": "yehîmûn, hîm"
+ },
+ {
+  "k": "hyr",
+  "ar": "ح ي ر",
+  "n": 1,
+  "a": "şaşkın",
+  "ornek": "hayran, hayret"
+ },
+ {
+  "k": "hyt",
+  "ar": "ه ي ت",
+  "n": 1,
+  "a": "\"haydi gel\"",
+  "ornek": "heyte"
+ },
+ {
+  "k": "hzl",
+  "ar": "ه ز ل",
+  "n": 1,
+  "a": "şaka, boş söz",
+  "ornek": "hezl"
+ },
+ {
+  "k": "hzm",
+  "ar": "ه ز م",
+  "n": 3,
+  "a": "bozguna uğratmak",
+  "ornek": "hezimet, münhezim"
+ },
+ {
+  "k": "hzr",
+  "ar": "ح ظ ر",
+  "n": 2,
+  "a": "yasaklanmış; ağıl",
+  "ornek": "mahzûr, muhtazır"
+ },
+ {
+  "k": "czz",
+  "ar": "ج ذ ذ",
+  "n": 2,
+  "a": "kesilip parçalanmak",
+  "ornek": "cuzâz, mecz-ûz"
+ },
+ {
+  "k": "cz'",
+  "ar": "ج ذ ع",
+  "n": 3,
+  "a": "hurma kütüğü",
+  "ornek": "cizi'"
+ },
+ {
+  "k": "czv",
+  "ar": "ج ذ و",
+  "n": 1,
+  "a": "kor (ateş)",
+  "ornek": "cezve"
+ },
+ {
+  "k": "c'r",
+  "ar": "ج أ ر",
+  "n": 3,
+  "a": "feryat ederek yalvarmak",
+  "ornek": "yec'erûn"
+ },
+ {
+  "k": "cbb",
+  "ar": "ج ب ب",
+  "n": 2,
+  "a": "kuyu",
+  "ornek": "cübb"
+ },
+ {
+  "k": "cbh",
+  "ar": "ج ب ه",
+  "n": 1,
+  "a": "alın",
+  "ornek": "cephe, cebhe"
+ },
+ {
+  "k": "cbn",
+  "ar": "ج ب ن",
+  "n": 1,
+  "a": "alın yanı, şakak",
+  "ornek": "cebîn"
+ },
+ {
+  "k": "cbt",
+  "ar": "ج ب ت",
+  "n": 1,
+  "a": "put, sihir, batıl",
+  "ornek": "cibt"
+ },
+ {
+  "k": "cdr",
+  "ar": "ج د ر",
+  "n": 4,
+  "a": "duvar; layık",
+  "ornek": "cidar, ecdar"
+ },
+ {
+  "k": "cds",
+  "ar": "ج د ث",
+  "n": 3,
+  "a": "kabir",
+  "ornek": "ecdâs"
+ },
+ {
+  "k": "cf'",
+  "ar": "ج ف أ",
+  "n": 1,
+  "a": "köpük, çerçöp",
+  "ornek": "cüfâ"
+ },
+ {
+  "k": "cfn",
+  "ar": "ج ف ن",
+  "n": 1,
+  "a": "büyük çanak",
+  "ornek": "cifân"
+ },
+ {
+  "k": "cfv",
+  "ar": "ج ف و",
+  "n": 1,
+  "a": "(yataktan) uzaklaşmak",
+  "ornek": "tetecâfâ, cefa"
+ },
+ {
+  "k": "chz",
+  "ar": "ج ه ز",
+  "n": 4,
+  "a": "donatmak, hazırlamak",
+  "ornek": "cihaz, techizat, çeyiz"
+ },
+ {
+  "k": "clb",
+  "ar": "ج ل ب",
+  "n": 2,
+  "a": "çağırıp toplamak; dış örtü",
+  "ornek": "celp, cilbâb"
+ },
+ {
+  "k": "cll",
+  "ar": "ج ل ل",
+  "n": 2,
+  "a": "büyüklük, yücelik",
+  "ornek": "celal, celil, tecelli"
+ },
+ {
+  "k": "cls",
+  "ar": "ج ل س",
+  "n": 1,
+  "a": "oturmak",
+  "ornek": "meclis, celse"
+ },
+ {
+  "k": "cmd",
+  "ar": "ج م د",
+  "n": 1,
+  "a": "donmak, cansız durmak",
+  "ornek": "câmid, cemâd"
+ },
+ {
+  "k": "cmh",
+  "ar": "ج م ح",
+  "n": 1,
+  "a": "dizginsizce koşup kaçmak",
+  "ornek": "yecmehûn, cümûh"
+ },
+ {
+  "k": "cmm",
+  "ar": "ج م م",
+  "n": 1,
+  "a": "çok, aşırı",
+  "ornek": "cemm"
+ },
+ {
+  "k": "cnf",
+  "ar": "ج ن ف",
+  "n": 2,
+  "a": "haktan sapmak",
+  "ornek": "cenef, mütecânif"
+ },
+ {
+  "k": "cny",
+  "ar": "ج ن ي",
+  "n": 2,
+  "a": "(meyve) devşirmek, olgun meyve",
+  "ornek": "cenâ, cinayet"
+ },
+ {
+  "k": "crd",
+  "ar": "ج ر د",
+  "n": 2,
+  "a": "çekirge",
+  "ornek": "cerâd"
+ },
+ {
+  "k": "cr'",
+  "ar": "ج ر ع",
+  "n": 1,
+  "a": "yudumlamak",
+  "ornek": "tecerru'"
+ },
+ {
+  "k": "crf",
+  "ar": "ج ر ف",
+  "n": 1,
+  "a": "(sel yemiş) yar, uçurum",
+  "ornek": "cürf"
+ },
+ {
+  "k": "crh",
+  "ar": "ج ر ح",
+  "n": 4,
+  "a": "yaralamak; kazanmak",
+  "ornek": "cerh, cerahat, cevârih"
+ },
+ {
+  "k": "crr",
+  "ar": "ج ر ر",
+  "n": 1,
+  "a": "çekmek",
+  "ornek": "cer, cerr"
+ },
+ {
+  "k": "crz",
+  "ar": "ج ر ز",
+  "n": 2,
+  "a": "çorak, kupkuru",
+  "ornek": "cüruz"
+ },
+ {
+  "k": "csd",
+  "ar": "ج س د",
+  "n": 4,
+  "a": "ceset, (cansız) beden",
+  "ornek": "ceset"
+ },
+ {
+  "k": "csm",
+  "ar": "ج س م",
+  "n": 2,
+  "a": "cisim, beden",
+  "ornek": "cisim, cesîm"
+ },
+ {
+  "k": "css",
+  "ar": "ج س س",
+  "n": 1,
+  "a": "casusluk etmek, gizliyi araştırmak",
+  "ornek": "tecessüs, casus"
+ },
+ {
+  "k": "css",
+  "ar": "ج ث ث",
+  "n": 1,
+  "a": "kökünden koparmak",
+  "ornek": "ictüsset, cüsse"
+ },
+ {
+  "k": "csv",
+  "ar": "ج ث و",
+  "n": 3,
+  "a": "diz çökmek",
+  "ornek": "câsiye, cüsiyy"
+ },
+ {
+  "k": "cvd",
+  "ar": "ج و د",
+  "n": 1,
+  "a": "soylu, hızlı atlar",
+  "ornek": "ciyâd, cevdet"
+ },
+ {
+  "k": "cvf",
+  "ar": "ج و ف",
+  "n": 1,
+  "a": "iç, karın boşluğu",
+  "ornek": "cevf"
+ },
+ {
+  "k": "cvs",
+  "ar": "ج و س",
+  "n": 1,
+  "a": "araya girip dolaşmak",
+  "ornek": "câsû"
+ },
+ {
+  "k": "cvv",
+  "ar": "ج و و",
+  "n": 1,
+  "a": "gök boşluğu, hava",
+  "ornek": "cev"
+ },
+ {
+  "k": "cyb",
+  "ar": "ج ي ب",
+  "n": 3,
+  "a": "yaka, göğüs yırtmacı",
+  "ornek": "ceyb (cep), cuyûb"
+ },
+ {
+  "k": "cyd",
+  "ar": "ج ي د",
+  "n": 1,
+  "a": "boyun",
+  "ornek": "cîd"
+ },
+ {
+  "k": "cz'",
+  "ar": "ج ز أ",
+  "n": 3,
+  "a": "parça",
+  "ornek": "cüz, eczâ"
+ },
+ {
+  "k": "cz'",
+  "ar": "ج ز ع",
+  "n": 2,
+  "a": "sızlanmak, sabırsızlık",
+  "ornek": "cezû', cez'"
+ },
+ {
+  "k": "kşt",
+  "ar": "ك ش ط",
+  "n": 1,
+  "a": "soyulmak, sıyrılmak",
+  "ornek": "küşitat"
+ },
+ {
+  "k": "kbb",
+  "ar": "ك ب ب",
+  "n": 2,
+  "a": "yüzüstü düşmek, atılmak",
+  "ornek": "kübbet, mükibb"
+ },
+ {
+  "k": "kbd",
+  "ar": "ك ب د",
+  "n": 1,
+  "a": "zorluk, meşakkat",
+  "ornek": "kebed"
+ },
+ {
+  "k": "kbkb",
+  "ar": "ك ب ك ب",
+  "n": 1,
+  "a": "tepetaklak atılmak",
+  "ornek": "kübkibû"
+ },
+ {
+  "k": "kbt",
+  "ar": "ك ب ت",
+  "n": 3,
+  "a": "zelil kılmak, kahretmek",
+  "ornek": "kebt, kübitû"
+ },
+ {
+  "k": "kdh",
+  "ar": "ك د ح",
+  "n": 2,
+  "a": "çabalamak",
+  "ornek": "kâdih, kedh"
+ },
+ {
+  "k": "kdr",
+  "ar": "ك د ر",
+  "n": 1,
+  "a": "bulanmak, (yıldızların) sönmesi",
+  "ornek": "inkederat, keder"
+ },
+ {
+  "k": "kdy",
+  "ar": "ك د ي",
+  "n": 1,
+  "a": "(vermeyi) kısmak, kesmek",
+  "ornek": "ekdâ"
+ },
+ {
+  "k": "k'b",
+  "ar": "ك ع ب",
+  "n": 4,
+  "a": "topuk; Kâbe; tomurcuk göğüslü",
+  "ornek": "Kâbe, ka'b, kevâ'ib"
+ },
+ {
+  "k": "kf'",
+  "ar": "ك ف أ",
+  "n": 1,
+  "a": "denk, eş",
+  "ornek": "küfüv, mükâfat"
+ },
+ {
+  "k": "kft",
+  "ar": "ك ف ت",
+  "n": 1,
+  "a": "toplayıcı, barındırıcı",
+  "ornek": "kifât"
+ },
+ {
+  "k": "khl",
+  "ar": "ك ه ل",
+  "n": 2,
+  "a": "olgun yaş",
+  "ornek": "kehl"
+ },
+ {
+  "k": "khn",
+  "ar": "ك ه ن",
+  "n": 2,
+  "a": "kâhin",
+  "ornek": "kâhin, kehanet"
+ },
+ {
+  "k": "kl'",
+  "ar": "ك ل أ",
+  "n": 1,
+  "a": "korumak, gözetmek",
+  "ornek": "yekleü"
+ },
+ {
+  "k": "klh",
+  "ar": "ك ل ح",
+  "n": 1,
+  "a": "dişleri sırıtmış, yüzü buruşmuş",
+  "ornek": "kâlihûn"
+ },
+ {
+  "k": "klv",
+  "ar": "ك ل و",
+  "n": 2,
+  "a": "her iki",
+  "ornek": "kilâ, kiltâ"
+ },
+ {
+  "k": "kmh",
+  "ar": "ك م ه",
+  "n": 2,
+  "a": "anadan doğma kör",
+  "ornek": "ekmeh"
+ },
+ {
+  "k": "kmm",
+  "ar": "ك م م",
+  "n": 2,
+  "a": "tomurcuk kılıfı",
+  "ornek": "ekmâm"
+ },
+ {
+  "k": "knd",
+  "ar": "ك ن د",
+  "n": 1,
+  "a": "nankör",
+  "ornek": "kenûd"
+ },
+ {
+  "k": "kns",
+  "ar": "ك ن س",
+  "n": 1,
+  "a": "(yıldızların) yuvasına girmesi",
+  "ornek": "künnes"
+ },
+ {
+  "k": "krb",
+  "ar": "ك ر ب",
+  "n": 4,
+  "a": "büyük sıkıntı",
+  "ornek": "kerb"
+ },
+ {
+  "k": "krs",
+  "ar": "ك ر س",
+  "n": 2,
+  "a": "kürsü",
+  "ornek": "kürsü"
+ },
+ {
+  "k": "ksd",
+  "ar": "ك س د",
+  "n": 1,
+  "a": "satılmayıp kalmak",
+  "ornek": "kesat"
+ },
+ {
+  "k": "ksl",
+  "ar": "ك س ل",
+  "n": 2,
+  "a": "tembellik",
+  "ornek": "kesel, küsâlâ"
+ },
+ {
+  "k": "ksb",
+  "ar": "ك ث ب",
+  "n": 1,
+  "a": "kum yığını",
+  "ornek": "kesîb"
+ },
+ {
+  "k": "kvb",
+  "ar": "ك و ب",
+  "n": 4,
+  "a": "kadeh, testi",
+  "ornek": "ekvâb"
+ },
+ {
+  "k": "kvr",
+  "ar": "ك و ر",
+  "n": 3,
+  "a": "dürmek, sarmak",
+  "ornek": "tekvir, kûre"
+ },
+ {
+  "k": "kvy",
+  "ar": "ك و ي",
+  "n": 1,
+  "a": "dağlamak",
+  "ornek": "tükvâ, key"
+ },
+ {
+  "k": "kyn",
+  "ar": "ك ي ن",
+  "n": 2,
+  "a": "boyun eğmek",
+  "ornek": "istikâne"
+ },
+ {
+  "k": "lzz",
+  "ar": "ل ذ ذ",
+  "n": 3,
+  "a": "lezzet",
+  "ornek": "lezzet, leziz"
+ },
+ {
+  "k": "lbd",
+  "ar": "ل ب د",
+  "n": 2,
+  "a": "üst üste yığılmak",
+  "ornek": "lübed, lebade"
+ },
+ {
+  "k": "lbn",
+  "ar": "ل ب ن",
+  "n": 2,
+  "a": "süt",
+  "ornek": "leben"
+ },
+ {
+  "k": "ldd",
+  "ar": "ل د د",
+  "n": 2,
+  "a": "çok inatçı hasım",
+  "ornek": "eledd, ludd"
+ },
+ {
+  "k": "lff",
+  "ar": "ل ف ف",
+  "n": 3,
+  "a": "sarmaş dolaş, bir araya toplamak",
+  "ornek": "elfâf, lefîf, iltifâf"
+ },
+ {
+  "k": "lfh",
+  "ar": "ل ف ح",
+  "n": 1,
+  "a": "(ateşin) yalayıp yakması",
+  "ornek": "telfehu"
+ },
+ {
+  "k": "lft",
+  "ar": "ل ف ت",
+  "n": 3,
+  "a": "dönüp bakmak, çevirmek",
+  "ornek": "iltifat, lâ yeltefit"
+ },
+ {
+  "k": "lfv",
+  "ar": "ل ف و",
+  "n": 3,
+  "a": "bulmak",
+  "ornek": "elfeynâ"
+ },
+ {
+  "k": "lfz",
+  "ar": "ل ف ظ",
+  "n": 1,
+  "a": "söz söylemek",
+  "ornek": "lafız, telaffuz"
+ },
+ {
+  "k": "lgb",
+  "ar": "ل غ ب",
+  "n": 2,
+  "a": "yorgunluk",
+  "ornek": "lügûb"
+ },
+ {
+  "k": "lhb",
+  "ar": "ل ه ب",
+  "n": 3,
+  "a": "alev",
+  "ornek": "leheb, Ebû Leheb"
+ },
+ {
+  "k": "lhf",
+  "ar": "ل ح ف",
+  "n": 1,
+  "a": "ısrarla (istemek)",
+  "ornek": "ilhâf, lihaf"
+ },
+ {
+  "k": "lhm",
+  "ar": "ل ه م",
+  "n": 1,
+  "a": "ilham etmek",
+  "ornek": "ilham"
+ },
+ {
+  "k": "lhn",
+  "ar": "ل ح ن",
+  "n": 1,
+  "a": "söyleyiş tarzı, ima",
+  "ornek": "lahn"
+ },
+ {
+  "k": "lhs",
+  "ar": "ل ه ث",
+  "n": 2,
+  "a": "dil sarkıtıp solumak",
+  "ornek": "yelhes"
+ },
+ {
+  "k": "lhy",
+  "ar": "ل ح ي",
+  "n": 1,
+  "a": "sakal",
+  "ornek": "lihye"
+ },
+ {
+  "k": "lc'",
+  "ar": "ل ج أ",
+  "n": 3,
+  "a": "sığınak, sığınmak",
+  "ornek": "melce, ilticâ, mültecî"
+ }
+]

@@ -1,0 +1,3812 @@
+[
+ {
+  "k": "AAOIFI",
+  "a": "Accounting and Auditing Organization for Islamic Financial Institutions — İslami Finans Kuruluşları Muhasebe ve Denetim Örgütü",
+  "n": "EN · İslam"
+ },
+ {
+  "k": "AATUHK",
+  "a": "Amme Alacaklarının Tahsil Usulü Hakkında Kanun",
+  "n": "TR · hukuk"
+ },
+ {
+  "k": "ABET",
+  "a": "Accreditation Board for Engineering and Technology — ABD mühendislik akreditasyon kurulu",
+  "n": "EN · eğitim"
+ },
+ {
+  "k": "ACCA",
+  "a": "Association of Chartered Certified Accountants — İngiliz muhasebeciler birliği",
+  "n": "EN · ekonomi"
+ },
+ {
+  "k": "ACID",
+  "a": "Atomicity, Consistency, Isolation, Durability — işlem güvenilirliği ilkeleri",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "ACPI",
+  "a": "Advanced Configuration and Power Interface — güç yönetimi arayüzü",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "ADAC",
+  "a": "Allgemeiner Deutscher Automobil-Club — Alman Otomobil Kulübü",
+  "n": "EN · kurum"
+ },
+ {
+  "k": "ADHD",
+  "a": "Attention-Deficit/Hyperactivity Disorder — DEHB",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "ADSL",
+  "a": "Asymmetric Digital Subscriber Line — asimetrik sayısal abone hattı",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "AESA",
+  "a": "Active Electronically Scanned Array — aktif elektronik taramalı dizi radar",
+  "n": "EN · askeri"
+ },
+ {
+  "k": "AFAD",
+  "a": "Afet ve Acil Durum Yönetimi Başkanlığı",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "AFAIK",
+  "a": "As Far As I Know — bildiğim kadarıyla",
+  "n": "EN · sohbet"
+ },
+ {
+  "k": "AFIS",
+  "a": "Automated Fingerprint Identification System — otomatik parmak izi tanımlama sistemi",
+  "n": "EN · güvenlik"
+ },
+ {
+  "k": "AGPL",
+  "a": "GNU Affero General Public License — Affero genel kamu lisansı",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "AGİT",
+  "a": "Avrupa Güvenlik ve İşbirliği Teşkilatı",
+  "n": "TR · örgüt"
+ },
+ {
+  "k": "AIDS",
+  "a": "Acquired Immunodeficiency Syndrome — Edinilmiş Bağışıklık Yetersizliği Sendromu",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "AIIB",
+  "a": "Asian Infrastructure Investment Bank — Asya Altyapı Yatırım Bankası",
+  "n": "EN · ekonomi"
+ },
+ {
+  "k": "AJAX",
+  "a": "Asynchronous JavaScript and XML — eşzamansız web istekleri",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "AKDTYK",
+  "a": "Atatürk Kültür, Dil ve Tarih Yüksek Kurumu",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "AKPM",
+  "a": "Avrupa Konseyi Parlamenter Meclisi",
+  "n": "TR · örgüt"
+ },
+ {
+  "k": "AKTS",
+  "a": "Avrupa Kredi Transfer Sistemi",
+  "n": "TR · eğitim"
+ },
+ {
+  "k": "AKUT",
+  "a": "Arama Kurtarma Derneği",
+  "n": "TR · dernek"
+ },
+ {
+  "k": "AKÇT",
+  "a": "Avrupa Kömür ve Çelik Topluluğu",
+  "n": "TR · örgüt"
+ },
+ {
+  "k": "ALES",
+  "a": "Akademik Personel ve Lisansüstü Eğitimi Giriş Sınavı",
+  "n": "TR · sınav"
+ },
+ {
+  "k": "ALFA",
+  "a": "Anonima Lombarda Fabbrica Automobili — Alfa Romeo'nun kökeni",
+  "n": "EN · şirket"
+ },
+ {
+  "k": "ALGOL",
+  "a": "Algorithmic Language — algoritmik dil",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "ALMA",
+  "a": "Atacama Large Millimeter/submillimeter Array — Atacama Büyük Milimetre Dizisi",
+  "n": "EN · uzay"
+ },
+ {
+  "k": "AMOLED",
+  "a": "Active-Matrix Organic Light-Emitting Diode — aktif matrisli OLED",
+  "n": "EN · teknik"
+ },
+ {
+  "k": "AMQP",
+  "a": "Advanced Message Queuing Protocol — mesaj kuyruğu protokolü",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "AMRAAM",
+  "a": "Advanced Medium-Range Air-to-Air Missile — gelişmiş orta menzilli havadan havaya füze",
+  "n": "EN · askeri"
+ },
+ {
+  "k": "ANAP",
+  "a": "Anavatan Partisi",
+  "n": "TR · parti"
+ },
+ {
+  "k": "ANOVA",
+  "a": "Analysis of Variance — varyans analizi",
+  "n": "EN · bilim"
+ },
+ {
+  "k": "ANSI",
+  "a": "American National Standards Institute — Amerikan Ulusal Standartlar Enstitüsü",
+  "n": "EN · standart"
+ },
+ {
+  "k": "APEC",
+  "a": "Asia-Pacific Economic Cooperation — Asya-Pasifik Ekonomik İşbirliği",
+  "n": "EN · örgüt"
+ },
+ {
+  "k": "APFS",
+  "a": "Apple File System — Apple dosya sistemi",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "APFSDS",
+  "a": "Armour-Piercing Fin-Stabilized Discarding Sabot — kanatçıklı zırh delici mühimmat",
+  "n": "EN · askeri"
+ },
+ {
+  "k": "APGAR",
+  "a": "Appearance, Pulse, Grimace, Activity, Respiration — yenidoğan puanı (Virginia Apgar'ın adından sonradan uydurulmuş açılım)",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "ARAMCO",
+  "a": "Arabian American Oil Company — Suudi petrol şirketi",
+  "n": "EN · şirket"
+ },
+ {
+  "k": "ARDEB",
+  "a": "Araştırma Destek Programları Başkanlığı (TÜBİTAK)",
+  "n": "TR · bilim"
+ },
+ {
+  "k": "ARDS",
+  "a": "Acute Respiratory Distress Syndrome — akut solunum sıkıntısı sendromu",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "ARIMA",
+  "a": "Autoregressive Integrated Moving Average — otoregresif bütünleşik hareketli ortalama",
+  "n": "EN · bilim"
+ },
+ {
+  "k": "ARPANET",
+  "a": "Advanced Research Projects Agency Network — internetin öncüsü ağ",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "ASAP",
+  "a": "As Soon As Possible — en kısa zamanda",
+  "n": "EN · sohbet"
+ },
+ {
+  "k": "ASBÜ",
+  "a": "Ankara Sosyal Bilimler Üniversitesi",
+  "n": "TR · eğitim"
+ },
+ {
+  "k": "ASCII",
+  "a": "American Standard Code for Information Interchange — karakter kodlama standardı",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "ASEAN",
+  "a": "Association of Southeast Asian Nations — Güneydoğu Asya Uluslar Birliği",
+  "n": "EN · örgüt"
+ },
+ {
+  "k": "ASELSAN",
+  "a": "Askerî Elektronik Sanayii",
+  "n": "TR · şirket"
+ },
+ {
+  "k": "ASFAT",
+  "a": "Askerî Fabrika ve Tersane İşletme Anonim Şirketi",
+  "n": "TR · şirket"
+ },
+ {
+  "k": "ASIC",
+  "a": "Application-Specific Integrated Circuit — uygulamaya özel tümleşik devre",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "ASKİ",
+  "a": "Ankara Su ve Kanalizasyon İdaresi",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "ASME",
+  "a": "American Society of Mechanical Engineers — Amerikan Makine Mühendisleri Derneği",
+  "n": "EN · standart"
+ },
+ {
+  "k": "ASTM",
+  "a": "American Society for Testing and Materials — Amerikan Test ve Malzeme Derneği",
+  "n": "EN · standart"
+ },
+ {
+  "k": "ATEX",
+  "a": "Atmosphères explosibles — patlayıcı ortam yönergesi",
+  "n": "EN · standart"
+ },
+ {
+  "k": "AWACS",
+  "a": "Airborne Warning and Control System — havadan erken uyarı ve kontrol sistemi",
+  "n": "EN · askeri"
+ },
+ {
+  "k": "AWOL",
+  "a": "Absent Without Leave — izinsiz firar",
+  "n": "EN · askeri"
+ },
+ {
+  "k": "AYBÜ",
+  "a": "Ankara Yıldırım Beyazıt Üniversitesi",
+  "n": "TR · eğitim"
+ },
+ {
+  "k": "AİBÜ",
+  "a": "Bolu Abant İzzet Baysal Üniversitesi",
+  "n": "TR · eğitim"
+ },
+ {
+  "k": "AİHM",
+  "a": "Avrupa İnsan Hakları Mahkemesi",
+  "n": "TR · hukuk"
+ },
+ {
+  "k": "AİHS",
+  "a": "Avrupa İnsan Hakları Sözleşmesi",
+  "n": "TR · hukuk"
+ },
+ {
+  "k": "BASF",
+  "a": "Badische Anilin- und Soda-Fabrik — Alman kimya şirketi",
+  "n": "EN · şirket"
+ },
+ {
+  "k": "BASIC",
+  "a": "Beginner's All-purpose Symbolic Instruction Code — yeni başlayanlar için programlama dili",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "BDDK",
+  "a": "Bankacılık Düzenleme ve Denetleme Kurumu",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "BERT",
+  "a": "Bidirectional Encoder Representations from Transformers — dil modeli",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "BESYO",
+  "a": "Beden Eğitimi ve Spor Yüksekokulu",
+  "n": "TR · eğitim"
+ },
+ {
+  "k": "BFGS",
+  "a": "Broyden–Fletcher–Goldfarb–Shanno — yarı-Newton optimizasyon algoritması",
+  "n": "EN · bilim"
+ },
+ {
+  "k": "BIOS",
+  "a": "Basic Input/Output System — temel giriş/çıkış sistemi",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "BiPAP",
+  "a": "Bilevel Positive Airway Pressure — iki seviyeli pozitif hava yolu basıncı",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "BLAS",
+  "a": "Basic Linear Algebra Subprograms — temel doğrusal cebir alt programları",
+  "n": "EN · bilim"
+ },
+ {
+  "k": "BMGK",
+  "a": "Birleşmiş Milletler Güvenlik Konseyi",
+  "n": "TR · örgüt"
+ },
+ {
+  "k": "BOTAŞ",
+  "a": "Boru Hatları ile Petrol Taşıma Anonim Şirketi",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "BOUN",
+  "a": "Boğaziçi Üniversitesi",
+  "n": "TR · eğitim"
+ },
+ {
+  "k": "BRCA",
+  "a": "Breast Cancer gene — meme kanseri geni",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "BRICS",
+  "a": "Brazil, Russia, India, China, South Africa — yükselen ekonomiler grubu",
+  "n": "EN · örgüt"
+ },
+ {
+  "k": "BSMV",
+  "a": "Banka ve Sigorta Muameleleri Vergisi",
+  "n": "TR · ekonomi"
+ },
+ {
+  "k": "Btrfs",
+  "a": "B-tree File System — Linux dosya sistemi",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "BUSKİ",
+  "a": "Bursa Su ve Kanalizasyon İdaresi",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "BYEGM",
+  "a": "Basın Yayın ve Enformasyon Genel Müdürlüğü",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "BİDEB",
+  "a": "Bilim İnsanı Destek Programları Başkanlığı (TÜBİTAK)",
+  "n": "TR · bilim"
+ },
+ {
+  "k": "BİLGEM",
+  "a": "Bilişim ve Bilgi Güvenliği İleri Teknolojiler Araştırma Merkezi (TÜBİTAK)",
+  "n": "TR · bilişim"
+ },
+ {
+  "k": "BİLSEM",
+  "a": "Bilim ve Sanat Merkezi",
+  "n": "TR · eğitim"
+ },
+ {
+  "k": "BİST",
+  "a": "Borsa İstanbul",
+  "n": "TR · ekonomi"
+ },
+ {
+  "k": "CABG",
+  "a": "Coronary Artery Bypass Graft — koroner arter baypas greftleme",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "CAGR",
+  "a": "Compound Annual Growth Rate — yıllık bileşik büyüme oranı",
+  "n": "EN · ekonomi"
+ },
+ {
+  "k": "CAIR",
+  "a": "Council on American–Islamic Relations — Amerikan-İslam İlişkileri Konseyi",
+  "n": "EN · İslam"
+ },
+ {
+  "k": "CAPEX",
+  "a": "Capital Expenditure — yatırım harcaması",
+  "n": "EN · ekonomi"
+ },
+ {
+  "k": "CAPM",
+  "a": "Capital Asset Pricing Model — sermaye varlıkları fiyatlama modeli",
+  "n": "EN · ekonomi"
+ },
+ {
+  "k": "CAPTCHA",
+  "a": "Completely Automated Public Turing test to tell Computers and Humans Apart — insan doğrulama testi",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "CARICOM",
+  "a": "Caribbean Community — Karayip Topluluğu",
+  "n": "EN · örgüt"
+ },
+ {
+  "k": "CART",
+  "a": "Classification and Regression Trees — sınıflandırma ve regresyon ağaçları",
+  "n": "EN · bilim"
+ },
+ {
+  "k": "CBRN",
+  "a": "Chemical, Biological, Radiological and Nuclear — KBRN",
+  "n": "EN · askeri"
+ },
+ {
+  "k": "CCHF",
+  "a": "Crimean–Congo Hemorrhagic Fever — KKKA",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "CCNA",
+  "a": "Cisco Certified Network Associate — Cisco ağ sertifikası",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "CCPA",
+  "a": "California Consumer Privacy Act — Kaliforniya Tüketici Gizliliği Yasası",
+  "n": "EN · hukuk"
+ },
+ {
+  "k": "CDMA",
+  "a": "Code-Division Multiple Access — kod bölmeli çoklu erişim",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "CELTA",
+  "a": "Certificate in English Language Teaching to Adults — yetişkinlere İngilizce öğretim sertifikası",
+  "n": "EN · eğitim"
+ },
+ {
+  "k": "CENELEC",
+  "a": "European Committee for Electrotechnical Standardization — Avrupa Elektroteknik Standardizasyon Komitesi",
+  "n": "EN · standart"
+ },
+ {
+  "k": "CENTCOM",
+  "a": "United States Central Command — ABD Merkez Kuvvetler Komutanlığı",
+  "n": "EN · askeri"
+ },
+ {
+  "k": "CENTO",
+  "a": "Central Treaty Organization — Merkezi Antlaşma Teşkilatı",
+  "n": "EN · örgüt"
+ },
+ {
+  "k": "CERN",
+  "a": "Conseil Européen pour la Recherche Nucléaire — Avrupa Nükleer Araştırma Merkezi",
+  "n": "EN · bilim"
+ },
+ {
+  "k": "CIFS",
+  "a": "Common Internet File System — ağ dosya paylaşımı",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "CISC",
+  "a": "Complex Instruction Set Computer — karmaşık komut kümeli bilgisayar",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "CISO",
+  "a": "Chief Information Security Officer — bilgi güvenliği yöneticisi",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "CISSP",
+  "a": "Certified Information Systems Security Professional — bilgi güvenliği sertifikası",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "CIWS",
+  "a": "Close-In Weapon System — yakın savunma silah sistemi",
+  "n": "EN · askeri"
+ },
+ {
+  "k": "CKMP",
+  "a": "Cumhuriyetçi Köylü Millet Partisi",
+  "n": "TR · parti"
+ },
+ {
+  "k": "CMOS",
+  "a": "Complementary Metal–Oxide–Semiconductor — tümleyen metal oksit yarı iletken",
+  "n": "EN · elektronik"
+ },
+ {
+  "k": "CMUK",
+  "a": "Ceza Muhakemeleri Usulü Kanunu",
+  "n": "TR · hukuk"
+ },
+ {
+  "k": "CMYK",
+  "a": "Cyan, Magenta, Yellow, Key (black) — baskı renk modeli",
+  "n": "EN · teknik"
+ },
+ {
+  "k": "CNBC",
+  "a": "Consumer News and Business Channel — ekonomi haber kanalı",
+  "n": "EN · medya"
+ },
+ {
+  "k": "CNES",
+  "a": "Centre national d'études spatiales — Fransa Ulusal Uzay Araştırmaları Merkezi",
+  "n": "EN · uzay"
+ },
+ {
+  "k": "CNSA",
+  "a": "China National Space Administration — Çin Ulusal Uzay İdaresi",
+  "n": "EN · uzay"
+ },
+ {
+  "k": "COBOL",
+  "a": "Common Business-Oriented Language — iş odaklı programlama dili",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "COMCEC",
+  "a": "Standing Committee for Economic and Commercial Cooperation of the OIC — İSEDAK",
+  "n": "EN · İslam"
+ },
+ {
+  "k": "COMECON",
+  "a": "Council for Mutual Economic Assistance — Karşılıklı Ekonomik Yardım Konseyi",
+  "n": "EN · örgüt"
+ },
+ {
+  "k": "CONCACAF",
+  "a": "Confederation of North, Central America and Caribbean Association Football — Kuzey, Orta Amerika ve Karayip Futbol Konfederasyonu",
+  "n": "EN · spor"
+ },
+ {
+  "k": "CONMEBOL",
+  "a": "Confederación Sudamericana de Fútbol — Güney Amerika Futbol Konfederasyonu",
+  "n": "EN · spor"
+ },
+ {
+  "k": "COPD",
+  "a": "Chronic Obstructive Pulmonary Disease — KOAH",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "CORS",
+  "a": "Cross-Origin Resource Sharing — kökenler arası kaynak paylaşımı",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "COVID",
+  "a": "Coronavirus Disease — koronavirüs hastalığı",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "CPAP",
+  "a": "Continuous Positive Airway Pressure — sürekli pozitif hava yolu basıncı",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "CRISPR",
+  "a": "Clustered Regularly Interspaced Short Palindromic Repeats — gen düzenleme sistemi",
+  "n": "EN · bilim"
+ },
+ {
+  "k": "CRUD",
+  "a": "Create, Read, Update, Delete — oluştur, oku, güncelle, sil",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "CSRF",
+  "a": "Cross-Site Request Forgery — siteler arası istek sahteciliği",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "CSTO",
+  "a": "Collective Security Treaty Organization — Kolektif Güvenlik Antlaşması Örgütü",
+  "n": "EN · örgüt"
+ },
+ {
+  "k": "CUDA",
+  "a": "Compute Unified Device Architecture — NVIDIA GPU hesaplama platformu",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "DAAD",
+  "a": "Deutscher Akademischer Austauschdienst — Alman Akademik Değişim Servisi",
+  "n": "EN · eğitim"
+ },
+ {
+  "k": "DARPA",
+  "a": "Defense Advanced Research Projects Agency — ABD Savunma İleri Araştırma Projeleri Ajansı",
+  "n": "EN · askeri"
+ },
+ {
+  "k": "DBMS",
+  "a": "Database Management System — veritabanı yönetim sistemi",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "DDoS",
+  "a": "Distributed Denial of Service — dağıtık hizmet engelleme saldırısı",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "DEFCON",
+  "a": "Defense Readiness Condition — ABD savunma hazırlık durumu",
+  "n": "EN · askeri"
+ },
+ {
+  "k": "DEHAP",
+  "a": "Demokratik Halk Partisi",
+  "n": "TR · parti"
+ },
+ {
+  "k": "DEHB",
+  "a": "Dikkat Eksikliği ve Hiperaktivite Bozukluğu",
+  "n": "TR · tıp"
+ },
+ {
+  "k": "DELF",
+  "a": "Diplôme d'études en langue française — Fransızca dil diploması",
+  "n": "EN · sınav"
+ },
+ {
+  "k": "DEMATEL",
+  "a": "Decision Making Trial and Evaluation Laboratory — karar verme deneme ve değerlendirme yöntemi",
+  "n": "EN · mühendislik"
+ },
+ {
+  "k": "DEVA",
+  "a": "Demokrasi ve Atılım Partisi",
+  "n": "TR · parti"
+ },
+ {
+  "k": "DEİK",
+  "a": "Dış Ekonomik İlişkiler Kurulu",
+  "n": "TR · ekonomi"
+ },
+ {
+  "k": "DHCP",
+  "a": "Dynamic Host Configuration Protocol — dinamik adres atama protokolü",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "DHMİ",
+  "a": "Devlet Hava Meydanları İşletmesi",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "DINK",
+  "a": "Dual Income, No Kids — çift gelirli, çocuksuz",
+  "n": "EN · sohbet"
+ },
+ {
+  "k": "DJIA",
+  "a": "Dow Jones Industrial Average — Dow Jones Sanayi Ortalaması",
+  "n": "EN · ekonomi"
+ },
+ {
+  "k": "DKIM",
+  "a": "DomainKeys Identified Mail — e-posta imzalama",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "DMAIC",
+  "a": "Define, Measure, Analyze, Improve, Control — Altı Sigma iyileştirme döngüsü",
+  "n": "EN · yönetim"
+ },
+ {
+  "k": "DMARC",
+  "a": "Domain-based Message Authentication, Reporting and Conformance — e-posta doğrulama politikası",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "DMCA",
+  "a": "Digital Millennium Copyright Act — ABD Dijital Milenyum Telif Hakkı Yasası",
+  "n": "EN · hukuk"
+ },
+ {
+  "k": "DOKAP",
+  "a": "Doğu Karadeniz Projesi",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "DRAM",
+  "a": "Dynamic Random-Access Memory — dinamik rastgele erişimli bellek",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "DSLR",
+  "a": "Digital Single-Lens Reflex — dijital tek lensli refleks fotoğraf makinesi",
+  "n": "EN · teknik"
+ },
+ {
+  "k": "DİSK",
+  "a": "Devrimci İşçi Sendikaları Konfederasyonu",
+  "n": "TR · sendika"
+ },
+ {
+  "k": "DİTİB",
+  "a": "Diyanet İşleri Türk İslam Birliği",
+  "n": "TR · İslam"
+ },
+ {
+  "k": "EBITDA",
+  "a": "Earnings Before Interest, Taxes, Depreciation and Amortization — FAVÖK",
+  "n": "EN · ekonomi"
+ },
+ {
+  "k": "EBRD",
+  "a": "European Bank for Reconstruction and Development — Avrupa İmar ve Kalkınma Bankası",
+  "n": "EN · ekonomi"
+ },
+ {
+  "k": "ECDSA",
+  "a": "Elliptic Curve Digital Signature Algorithm — eliptik eğri dijital imza",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "ECHR",
+  "a": "European Court of Human Rights / European Convention on Human Rights — AİHM / AİHS",
+  "n": "EN · hukuk"
+ },
+ {
+  "k": "ECMO",
+  "a": "Extracorporeal Membrane Oxygenation — vücut dışı membran oksijenasyonu",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "ECOSOC",
+  "a": "United Nations Economic and Social Council — BM Ekonomik ve Sosyal Konsey",
+  "n": "EN · örgüt"
+ },
+ {
+  "k": "ECOWAS",
+  "a": "Economic Community of West African States — Batı Afrika Devletleri Ekonomik Topluluğu",
+  "n": "EN · örgüt"
+ },
+ {
+  "k": "ECSC",
+  "a": "European Coal and Steel Community — AKÇT",
+  "n": "EN · örgüt"
+ },
+ {
+  "k": "ECTS",
+  "a": "European Credit Transfer and Accumulation System — AKTS",
+  "n": "EN · eğitim"
+ },
+ {
+  "k": "EDAM",
+  "a": "Ekonomi ve Dış Politika Araştırmalar Merkezi",
+  "n": "TR · düşünce kuruluşu"
+ },
+ {
+  "k": "EDGE",
+  "a": "Enhanced Data rates for GSM Evolution — GSM için hızlandırılmış veri",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "EEPROM",
+  "a": "Electrically Erasable Programmable Read-Only Memory — elektrikle silinebilir ROM",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "EFTA",
+  "a": "European Free Trade Association — Avrupa Serbest Ticaret Birliği",
+  "n": "EN · örgüt"
+ },
+ {
+  "k": "EKPSS",
+  "a": "Engelli Kamu Personeli Seçme Sınavı",
+  "n": "TR · sınav"
+ },
+ {
+  "k": "ELINT",
+  "a": "Electronic Intelligence — elektronik istihbarat",
+  "n": "EN · askeri"
+ },
+ {
+  "k": "ELISA",
+  "a": "Enzyme-Linked Immunosorbent Assay — enzim bağlı immünosorbent testi",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "EMEP",
+  "a": "Emek Partisi",
+  "n": "TR · parti"
+ },
+ {
+  "k": "ENIAC",
+  "a": "Electronic Numerical Integrator and Computer — ilk genel amaçlı elektronik bilgisayarlardan",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "EPDK",
+  "a": "Enerji Piyasası Düzenleme Kurumu",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "EPFL",
+  "a": "École Polytechnique Fédérale de Lausanne — Lozan Federal Politeknik Okulu",
+  "n": "EN · eğitim"
+ },
+ {
+  "k": "EPROM",
+  "a": "Erasable Programmable Read-Only Memory — silinebilir programlanabilir ROM",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "EPİAŞ",
+  "a": "Enerji Piyasaları İşletme Anonim Şirketi",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "ERASMUS",
+  "a": "EuRopean Community Action Scheme for the Mobility of University Students — AB öğrenci değişim programı",
+  "n": "EN · eğitim"
+ },
+ {
+  "k": "ERDEMİR",
+  "a": "Ereğli Demir ve Çelik Fabrikaları",
+  "n": "TR · şirket"
+ },
+ {
+  "k": "ESHOT",
+  "a": "Elektrik, Su, Havagazı, Otobüs, Troleybüs (İzmir)",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "ESOGÜ",
+  "a": "Eskişehir Osmangazi Üniversitesi",
+  "n": "TR · eğitim"
+ },
+ {
+  "k": "ESPN",
+  "a": "Entertainment and Sports Programming Network — ABD spor kanalı",
+  "n": "EN · medya"
+ },
+ {
+  "k": "ESTÜ",
+  "a": "Eskişehir Teknik Üniversitesi",
+  "n": "TR · eğitim"
+ },
+ {
+  "k": "ETOPS",
+  "a": "Extended-range Twin-engine Operational Performance Standards — çift motorlu uzun menzil uçuş standardı",
+  "n": "EN · havacılık"
+ },
+ {
+  "k": "ETSI",
+  "a": "European Telecommunications Standards Institute — Avrupa Telekomünikasyon Standartları Enstitüsü",
+  "n": "EN · standart"
+ },
+ {
+  "k": "EUCOM",
+  "a": "United States European Command — ABD Avrupa Komutanlığı",
+  "n": "EN · askeri"
+ },
+ {
+  "k": "EULA",
+  "a": "End-User License Agreement — son kullanıcı lisans sözleşmesi",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "EUMETSAT",
+  "a": "European Organisation for the Exploitation of Meteorological Satellites — Avrupa Meteoroloji Uyduları Örgütü",
+  "n": "EN · uzay"
+ },
+ {
+  "k": "EURATOM",
+  "a": "European Atomic Energy Community — Avrupa Atom Enerjisi Topluluğu",
+  "n": "EN · örgüt"
+ },
+ {
+  "k": "EURIBOR",
+  "a": "Euro Interbank Offered Rate — avro bankalar arası faiz oranı",
+  "n": "EN · ekonomi"
+ },
+ {
+  "k": "Europol",
+  "a": "European Union Agency for Law Enforcement Cooperation — AB Kolluk İşbirliği Ajansı",
+  "n": "EN · örgüt"
+ },
+ {
+  "k": "EÜAŞ",
+  "a": "Elektrik Üretim Anonim Şirketi",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "FAST",
+  "a": "Fonların Anlık ve Sürekli Transferi",
+  "n": "TR · ekonomi"
+ },
+ {
+  "k": "FATF",
+  "a": "Financial Action Task Force — Mali Eylem Görev Gücü",
+  "n": "EN · ekonomi"
+ },
+ {
+  "k": "FATİH",
+  "a": "Fırsatları Artırma ve Teknolojiyi İyileştirme Hareketi",
+  "n": "TR · eğitim"
+ },
+ {
+  "k": "FAVÖK",
+  "a": "Faiz, Amortisman ve Vergi Öncesi Kâr",
+  "n": "TR · ekonomi"
+ },
+ {
+  "k": "FCFS",
+  "a": "First-Come, First-Served — ilk gelen ilk hizmet alır",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "FDIC",
+  "a": "Federal Deposit Insurance Corporation — ABD Federal Mevduat Sigorta Kurumu",
+  "n": "EN · ekonomi"
+ },
+ {
+  "k": "FDMA",
+  "a": "Frequency-Division Multiple Access — frekans bölmeli çoklu erişim",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "FEMA",
+  "a": "Federal Emergency Management Agency — ABD Federal Acil Durum Yönetim Ajansı",
+  "n": "EN · kurum"
+ },
+ {
+  "k": "FIAT",
+  "a": "Fabbrica Italiana Automobili Torino — İtalyan otomobil üreticisi",
+  "n": "EN · şirket"
+ },
+ {
+  "k": "FIBA",
+  "a": "Fédération Internationale de Basketball — Uluslararası Basketbol Federasyonu",
+  "n": "EN · spor"
+ },
+ {
+  "k": "FIDE",
+  "a": "Fédération Internationale des Échecs — Uluslararası Satranç Federasyonu",
+  "n": "EN · spor"
+ },
+ {
+  "k": "FIDO",
+  "a": "Fast IDentity Online — parolasız kimlik doğrulama",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "FIFA",
+  "a": "Fédération Internationale de Football Association — Uluslararası Futbol Federasyonu",
+  "n": "EN · spor"
+ },
+ {
+  "k": "FIFO",
+  "a": "First In, First Out — ilk giren ilk çıkar",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "FILA",
+  "a": "Fédération Internationale des Luttes Associées — eski adı; bugün United World Wrestling",
+  "n": "EN · spor"
+ },
+ {
+  "k": "FINA",
+  "a": "Fédération Internationale de Natation — eski adı; bugün World Aquatics",
+  "n": "EN · spor"
+ },
+ {
+  "k": "FINRA",
+  "a": "Financial Industry Regulatory Authority — ABD finans sektörü düzenleyicisi",
+  "n": "EN · ekonomi"
+ },
+ {
+  "k": "FIVB",
+  "a": "Fédération Internationale de Volleyball — Uluslararası Voleybol Federasyonu",
+  "n": "EN · spor"
+ },
+ {
+  "k": "FLAC",
+  "a": "Free Lossless Audio Codec — kayıpsız ses kodeği",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "FLIR",
+  "a": "Forward-Looking Infrared — ileri bakışlı kızılötesi",
+  "n": "EN · askeri"
+ },
+ {
+  "k": "FLOPS",
+  "a": "Floating-Point Operations Per Second — saniyedeki kayan nokta işlemi",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "FLOSS",
+  "a": "Free/Libre and Open-Source Software — özgür ve açık kaynak yazılım",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "FMCG",
+  "a": "Fast-Moving Consumer Goods — hızlı tüketim malları",
+  "n": "EN · ekonomi"
+ },
+ {
+  "k": "FMEA",
+  "a": "Failure Mode and Effects Analysis — hata türü ve etkileri analizi",
+  "n": "EN · mühendislik"
+ },
+ {
+  "k": "FNSS",
+  "a": "FMC-Nurol Savunma Sanayii (bugün FNSS Savunma Sistemleri)",
+  "n": "TR · şirket"
+ },
+ {
+  "k": "FOMC",
+  "a": "Federal Open Market Committee — ABD Federal Açık Piyasa Komitesi",
+  "n": "EN · ekonomi"
+ },
+ {
+  "k": "FOMO",
+  "a": "Fear Of Missing Out — bir şeyi kaçırma korkusu",
+  "n": "EN · sohbet"
+ },
+ {
+  "k": "FOREX",
+  "a": "Foreign Exchange — döviz piyasası",
+  "n": "EN · ekonomi"
+ },
+ {
+  "k": "FORTRAN",
+  "a": "Formula Translation — bilimsel programlama dili",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "FOSS",
+  "a": "Free and Open-Source Software — özgür ve açık kaynak yazılım",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "FPGA",
+  "a": "Field-Programmable Gate Array — sahada programlanabilir kapı dizisi",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "FTSE",
+  "a": "Financial Times Stock Exchange — Londra borsa endeksleri",
+  "n": "EN · ekonomi"
+ },
+ {
+  "k": "FTTH",
+  "a": "Fiber to the Home — eve kadar fiber",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "FWIW",
+  "a": "For What It's Worth — ne kadar işe yarar bilmem ama",
+  "n": "EN · sohbet"
+ },
+ {
+  "k": "GAAP",
+  "a": "Generally Accepted Accounting Principles — genel kabul görmüş muhasebe ilkeleri",
+  "n": "EN · ekonomi"
+ },
+ {
+  "k": "GABA",
+  "a": "Gamma-Aminobutyric Acid — gama-aminobütirik asit",
+  "n": "EN · bilim"
+ },
+ {
+  "k": "GARCH",
+  "a": "Generalized Autoregressive Conditional Heteroskedasticity — genelleştirilmiş koşullu değişen varyans modeli",
+  "n": "EN · bilim"
+ },
+ {
+  "k": "GATA",
+  "a": "Gülhane Askerî Tıp Akademisi",
+  "n": "TR · tıp"
+ },
+ {
+  "k": "GATT",
+  "a": "General Agreement on Tariffs and Trade — Gümrük Tarifeleri ve Ticaret Genel Anlaşması",
+  "n": "EN · ekonomi"
+ },
+ {
+  "k": "GCHQ",
+  "a": "Government Communications Headquarters — İngiltere Hükûmet İletişim Merkezi",
+  "n": "EN · güvenlik"
+ },
+ {
+  "k": "GDDR",
+  "a": "Graphics Double Data Rate — grafik belleği türü",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "GDPR",
+  "a": "General Data Protection Regulation — AB Genel Veri Koruma Tüzüğü",
+  "n": "EN · hukuk"
+ },
+ {
+  "k": "GERD",
+  "a": "Gastroesophageal Reflux Disease — GÖRH",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "GESTAPO",
+  "a": "Geheime Staatspolizei — Nazi gizli devlet polisi",
+  "n": "EN · tarih"
+ },
+ {
+  "k": "GKRY",
+  "a": "Güney Kıbrıs Rum Yönetimi",
+  "n": "TR · ülke"
+ },
+ {
+  "k": "GLHF",
+  "a": "Good Luck, Have Fun — iyi şanslar, iyi eğlenceler",
+  "n": "EN · sohbet"
+ },
+ {
+  "k": "GLONASS",
+  "a": "Globalnaya Navigatsionnaya Sputnikovaya Sistema — Rus uydu seyrüsefer sistemi",
+  "n": "EN · teknik"
+ },
+ {
+  "k": "GLSL",
+  "a": "OpenGL Shading Language — OpenGL gölgelendirici dili",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "GMAT",
+  "a": "Graduate Management Admission Test — işletme lisansüstü giriş sınavı",
+  "n": "EN · sınav"
+ },
+ {
+  "k": "GNOME",
+  "a": "GNU Network Object Model Environment — eski açılım; masaüstü ortamı",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "GNSS",
+  "a": "Global Navigation Satellite System — Küresel Uydu Seyrüsefer Sistemi",
+  "n": "EN · teknik"
+ },
+ {
+  "k": "GOAT",
+  "a": "Greatest Of All Time — tüm zamanların en iyisi",
+  "n": "EN · sohbet"
+ },
+ {
+  "k": "GPGPU",
+  "a": "General-Purpose computing on Graphics Processing Units — GPU ile genel amaçlı hesaplama",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "GPIO",
+  "a": "General-Purpose Input/Output — genel amaçlı giriş/çıkış",
+  "n": "EN · elektronik"
+ },
+ {
+  "k": "GPRS",
+  "a": "General Packet Radio Service — mobil paket veri servisi",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "GRUB",
+  "a": "GRand Unified Bootloader — önyükleyici",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "GSMH",
+  "a": "Gayri Safi Millî Hasıla",
+  "n": "TR · ekonomi"
+ },
+ {
+  "k": "GSYH",
+  "a": "Gayri Safi Yurt İçi Hasıla",
+  "n": "TR · ekonomi"
+ },
+ {
+  "k": "GUAM",
+  "a": "Georgia, Ukraine, Azerbaijan, Moldova — Demokrasi ve Ekonomik Kalkınma Örgütü",
+  "n": "EN · örgüt"
+ },
+ {
+  "k": "GUID",
+  "a": "Globally Unique Identifier — küresel benzersiz kimlik",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "GULAG",
+  "a": "Glavnoye upravleniye lagerey — Sovyet çalışma kampları idaresi",
+  "n": "EN · tarih"
+ },
+ {
+  "k": "GÖRH",
+  "a": "Gastroözofageal Reflü Hastalığı",
+  "n": "TR · tıp"
+ },
+ {
+  "k": "HACCP",
+  "a": "Hazard Analysis and Critical Control Points — tehlike analizi ve kritik kontrol noktaları",
+  "n": "EN · standart"
+ },
+ {
+  "k": "HADEP",
+  "a": "Halkın Demokrasi Partisi",
+  "n": "TR · parti"
+ },
+ {
+  "k": "HAK-İŞ",
+  "a": "Hak İşçi Sendikaları Konfederasyonu",
+  "n": "TR · sendika"
+ },
+ {
+  "k": "HALE",
+  "a": "High Altitude Long Endurance — yüksek irtifa uzun havada kalış (İHA sınıfı)",
+  "n": "EN · askeri"
+ },
+ {
+  "k": "HARIBO",
+  "a": "Hans Riegel Bonn — Alman şekerleme şirketi",
+  "n": "EN · şirket"
+ },
+ {
+  "k": "HAVAŞ",
+  "a": "Hava Alanları Yer Hizmetleri Anonim Şirketi",
+  "n": "TR · şirket"
+ },
+ {
+  "k": "HAVELSAN",
+  "a": "Hava Elektronik Sanayii",
+  "n": "TR · şirket"
+ },
+ {
+  "k": "HAZOP",
+  "a": "Hazard and Operability Study — tehlike ve işletilebilirlik çalışması",
+  "n": "EN · mühendislik"
+ },
+ {
+  "k": "HCFC",
+  "a": "Hydrochlorofluorocarbon — hidrokloroflorokarbon",
+  "n": "EN · bilim"
+ },
+ {
+  "k": "HDMI",
+  "a": "High-Definition Multimedia Interface — yüksek çözünürlüklü çoklu ortam arayüzü",
+  "n": "EN · teknik"
+ },
+ {
+  "k": "HDPE",
+  "a": "High-Density Polyethylene — yüksek yoğunluklu polietilen",
+  "n": "EN · bilim"
+ },
+ {
+  "k": "HDTV",
+  "a": "High-Definition Television — yüksek çözünürlüklü televizyon",
+  "n": "EN · teknik"
+ },
+ {
+  "k": "HEAT",
+  "a": "High-Explosive Anti-Tank — yüksek patlayıcılı tanksavar mühimmatı",
+  "n": "EN · askeri"
+ },
+ {
+  "k": "HELLP",
+  "a": "Hemolysis, Elevated Liver enzymes, Low Platelets — gebelikte HELLP sendromu",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "HEVC",
+  "a": "High Efficiency Video Coding — yüksek verimli video kodlama (H.265)",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "HIMARS",
+  "a": "High Mobility Artillery Rocket System — yüksek hareketli topçu roket sistemi",
+  "n": "EN · askeri"
+ },
+ {
+  "k": "HIPAA",
+  "a": "Health Insurance Portability and Accountability Act — ABD sağlık verisi gizliliği yasası",
+  "n": "EN · hukuk"
+ },
+ {
+  "k": "HLSL",
+  "a": "High-Level Shading Language — DirectX gölgelendirici dili",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "HMAC",
+  "a": "Hash-based Message Authentication Code — özetle ileti doğrulama kodu",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "HMGS",
+  "a": "Hukuk Mesleklerine Giriş Sınavı",
+  "n": "TR · sınav"
+ },
+ {
+  "k": "HSBC",
+  "a": "Hongkong and Shanghai Banking Corporation — İngiliz bankası",
+  "n": "EN · ekonomi"
+ },
+ {
+  "k": "HSYK",
+  "a": "Hâkimler ve Savcılar Yüksek Kurulu (bugün HSK)",
+  "n": "TR · hukuk"
+ },
+ {
+  "k": "HTML",
+  "a": "HyperText Markup Language — hipermetin işaretleme dili",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "HTTP",
+  "a": "Hypertext Transfer Protocol — hipermetin aktarım protokolü",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "HTTPS",
+  "a": "Hypertext Transfer Protocol Secure — güvenli HTTP",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "HUMINT",
+  "a": "Human Intelligence — insan istihbaratı",
+  "n": "EN · askeri"
+ },
+ {
+  "k": "HUMK",
+  "a": "Hukuk Usulü Muhakemeleri Kanunu",
+  "n": "TR · hukuk"
+ },
+ {
+  "k": "HVAC",
+  "a": "Heating, Ventilation, and Air Conditioning — ısıtma, havalandırma ve iklimlendirme",
+  "n": "EN · mühendislik"
+ },
+ {
+  "k": "IAAF",
+  "a": "International Association of Athletics Federations — eski adı; bugün World Athletics",
+  "n": "EN · spor"
+ },
+ {
+  "k": "IaaS",
+  "a": "Infrastructure as a Service — hizmet olarak altyapı",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "IAEA",
+  "a": "International Atomic Energy Agency — Uluslararası Atom Enerjisi Ajansı",
+  "n": "EN · örgüt"
+ },
+ {
+  "k": "IANA",
+  "a": "Internet Assigned Numbers Authority — İnternet Atanmış Numaralar Otoritesi",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "IASB",
+  "a": "International Accounting Standards Board — Uluslararası Muhasebe Standartları Kurulu",
+  "n": "EN · ekonomi"
+ },
+ {
+  "k": "IATA",
+  "a": "International Air Transport Association — Uluslararası Hava Taşımacılığı Birliği",
+  "n": "EN · örgüt"
+ },
+ {
+  "k": "IBAN",
+  "a": "International Bank Account Number — uluslararası banka hesap numarası",
+  "n": "EN · ekonomi"
+ },
+ {
+  "k": "IBRD",
+  "a": "International Bank for Reconstruction and Development — Uluslararası İmar ve Kalkınma Bankası",
+  "n": "EN · ekonomi"
+ },
+ {
+  "k": "ICANN",
+  "a": "Internet Corporation for Assigned Names and Numbers — internet alan adı ve numara otoritesi",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "ICAO",
+  "a": "International Civil Aviation Organization — Uluslararası Sivil Havacılık Örgütü",
+  "n": "EN · örgüt"
+ },
+ {
+  "k": "ICBC",
+  "a": "Industrial and Commercial Bank of China — Çin Sanayi ve Ticaret Bankası",
+  "n": "EN · ekonomi"
+ },
+ {
+  "k": "ICBM",
+  "a": "Intercontinental Ballistic Missile — kıtalararası balistik füze",
+  "n": "EN · askeri"
+ },
+ {
+  "k": "ICESCO",
+  "a": "Islamic World Educational, Scientific and Cultural Organization — İslam Dünyası Eğitim, Bilim ve Kültür Örgütü",
+  "n": "EN · İslam"
+ },
+ {
+  "k": "ICMP",
+  "a": "Internet Control Message Protocol — internet denetim iletisi protokolü",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "ICRC",
+  "a": "International Committee of the Red Cross — Uluslararası Kızılhaç Komitesi",
+  "n": "EN · örgüt"
+ },
+ {
+  "k": "ICSID",
+  "a": "International Centre for Settlement of Investment Disputes — Uluslararası Yatırım Uyuşmazlıklarını Çözüm Merkezi",
+  "n": "EN · hukuk"
+ },
+ {
+  "k": "ICYMI",
+  "a": "In Case You Missed It — kaçırdıysan diye",
+  "n": "EN · sohbet"
+ },
+ {
+  "k": "IEEE",
+  "a": "Institute of Electrical and Electronics Engineers — Elektrik ve Elektronik Mühendisleri Enstitüsü",
+  "n": "EN · bilim"
+ },
+ {
+  "k": "IELTS",
+  "a": "International English Language Testing System — uluslararası İngilizce sınav sistemi",
+  "n": "EN · sınav"
+ },
+ {
+  "k": "IETF",
+  "a": "Internet Engineering Task Force — İnternet Mühendisliği Görev Gücü",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "IFAD",
+  "a": "International Fund for Agricultural Development — Uluslararası Tarımsal Kalkınma Fonu",
+  "n": "EN · örgüt"
+ },
+ {
+  "k": "IFRC",
+  "a": "International Federation of Red Cross and Red Crescent Societies — Kızılhaç ve Kızılay Dernekleri Federasyonu",
+  "n": "EN · örgüt"
+ },
+ {
+  "k": "IFRS",
+  "a": "International Financial Reporting Standards — UFRS",
+  "n": "EN · ekonomi"
+ },
+ {
+  "k": "IFSB",
+  "a": "Islamic Financial Services Board — İslami Finansal Hizmetler Kurulu",
+  "n": "EN · İslam"
+ },
+ {
+  "k": "IGBT",
+  "a": "Insulated-Gate Bipolar Transistor — yalıtılmış kapılı bipolar transistör",
+  "n": "EN · elektronik"
+ },
+ {
+  "k": "IGMG",
+  "a": "Islamische Gemeinschaft Millî Görüş — İslam Toplumu Millî Görüş",
+  "n": "EN · İslam"
+ },
+ {
+  "k": "IIIT",
+  "a": "International Institute of Islamic Thought — Uluslararası İslam Düşüncesi Enstitüsü",
+  "n": "EN · İslam"
+ },
+ {
+  "k": "IIRC",
+  "a": "If I Recall Correctly — yanlış hatırlamıyorsam",
+  "n": "EN · sohbet"
+ },
+ {
+  "k": "IIUM",
+  "a": "International Islamic University Malaysia — Malezya Uluslararası İslam Üniversitesi",
+  "n": "EN · İslam"
+ },
+ {
+  "k": "IKEA",
+  "a": "Ingvar Kamprad Elmtaryd Agunnaryd — İsveç mobilya şirketi",
+  "n": "EN · şirket"
+ },
+ {
+  "k": "IMAP",
+  "a": "Internet Message Access Protocol — e-posta erişim protokolü",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "IMEI",
+  "a": "International Mobile Equipment Identity — telefon cihaz kimliği",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "IMHO",
+  "a": "In My Humble Opinion — naçizane fikrimce",
+  "n": "EN · sohbet"
+ },
+ {
+  "k": "IMINT",
+  "a": "Imagery Intelligence — görüntü istihbaratı",
+  "n": "EN · askeri"
+ },
+ {
+  "k": "IMSI",
+  "a": "International Mobile Subscriber Identity — mobil abone kimliği",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "INCOTERMS",
+  "a": "International Commercial Terms — uluslararası ticari teslim şekilleri",
+  "n": "EN · ekonomi"
+ },
+ {
+  "k": "INSEAD",
+  "a": "Institut Européen d'Administration des Affaires — Avrupa İşletme Enstitüsü",
+  "n": "EN · eğitim"
+ },
+ {
+  "k": "INTERPOL",
+  "a": "International Criminal Police Organization — Uluslararası Kriminal Polis Örgütü",
+  "n": "EN · örgüt"
+ },
+ {
+  "k": "IOSCO",
+  "a": "International Organization of Securities Commissions — Uluslararası Menkul Kıymet Komisyonları Örgütü",
+  "n": "EN · ekonomi"
+ },
+ {
+  "k": "IPCC",
+  "a": "Intergovernmental Panel on Climate Change — Hükûmetlerarası İklim Değişikliği Paneli",
+  "n": "EN · bilim"
+ },
+ {
+  "k": "IPsec",
+  "a": "Internet Protocol Security — IP güvenlik protokolleri",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "IPTV",
+  "a": "Internet Protocol Television — internet protokolü televizyonu",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "IRCICA",
+  "a": "Research Centre for Islamic History, Art and Culture — İslam Tarih, Sanat ve Kültür Araştırma Merkezi",
+  "n": "EN · İslam"
+ },
+ {
+  "k": "IRENA",
+  "a": "International Renewable Energy Agency — Uluslararası Yenilenebilir Enerji Ajansı",
+  "n": "EN · örgüt"
+ },
+ {
+  "k": "ISAF",
+  "a": "International Security Assistance Force — Uluslararası Güvenlik Yardım Gücü (Afganistan)",
+  "n": "EN · askeri"
+ },
+ {
+  "k": "ISBN",
+  "a": "International Standard Book Number — uluslararası standart kitap numarası",
+  "n": "EN · standart"
+ },
+ {
+  "k": "IsDB",
+  "a": "Islamic Development Bank — İslam Kalkınma Bankası",
+  "n": "EN · İslam"
+ },
+ {
+  "k": "ISESCO",
+  "a": "Islamic Educational, Scientific and Cultural Organization — İslam Eğitim, Bilim ve Kültür Örgütü (bugün ICESCO)",
+  "n": "EN · İslam"
+ },
+ {
+  "k": "ISNA",
+  "a": "Islamic Society of North America — Kuzey Amerika İslam Cemiyeti",
+  "n": "EN · İslam"
+ },
+ {
+  "k": "ISRO",
+  "a": "Indian Space Research Organisation — Hindistan Uzay Araştırma Örgütü",
+  "n": "EN · uzay"
+ },
+ {
+  "k": "ISSN",
+  "a": "International Standard Serial Number — uluslararası standart dizi numarası",
+  "n": "EN · standart"
+ },
+ {
+  "k": "ISTAC",
+  "a": "International Institute of Islamic Thought and Civilization — Uluslararası İslam Düşüncesi ve Medeniyeti Enstitüsü (Malezya)",
+  "n": "EN · İslam"
+ },
+ {
+  "k": "ITIL",
+  "a": "Information Technology Infrastructure Library — BT hizmet yönetimi çerçevesi",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "IUCN",
+  "a": "International Union for Conservation of Nature — Uluslararası Doğa Koruma Birliği",
+  "n": "EN · örgüt"
+ },
+ {
+  "k": "IUMS",
+  "a": "International Union of Muslim Scholars — Dünya Müslüman Âlimler Birliği",
+  "n": "EN · İslam"
+ },
+ {
+  "k": "IUPAC",
+  "a": "International Union of Pure and Applied Chemistry — Uluslararası Temel ve Uygulamalı Kimya Birliği",
+  "n": "EN · bilim"
+ },
+ {
+  "k": "JAXA",
+  "a": "Japan Aerospace Exploration Agency — Japonya Uzay Araştırma Ajansı",
+  "n": "EN · uzay"
+ },
+ {
+  "k": "JDAM",
+  "a": "Joint Direct Attack Munition — müşterek doğrudan saldırı mühimmatı",
+  "n": "EN · askeri"
+ },
+ {
+  "k": "JPEG",
+  "a": "Joint Photographic Experts Group — fotoğraf sıkıştırma standardı",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "JSON",
+  "a": "JavaScript Object Notation — JavaScript nesne gösterimi",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "JTAG",
+  "a": "Joint Test Action Group — devre test ve hata ayıklama arayüzü",
+  "n": "EN · elektronik"
+ },
+ {
+  "k": "JWST",
+  "a": "James Webb Space Telescope — James Webb Uzay Teleskobu",
+  "n": "EN · uzay"
+ },
+ {
+  "k": "KAIST",
+  "a": "Korea Advanced Institute of Science and Technology — Kore İleri Bilim ve Teknoloji Enstitüsü",
+  "n": "EN · eğitim"
+ },
+ {
+  "k": "KARDEMİR",
+  "a": "Karabük Demir Çelik Sanayi ve Ticaret",
+  "n": "TR · şirket"
+ },
+ {
+  "k": "KBRN",
+  "a": "Kimyasal, Biyolojik, Radyolojik ve Nükleer",
+  "n": "TR · askeri"
+ },
+ {
+  "k": "KESK",
+  "a": "Kamu Emekçileri Sendikaları Konfederasyonu",
+  "n": "TR · sendika"
+ },
+ {
+  "k": "KFOR",
+  "a": "Kosovo Force — NATO Kosova Barış Gücü",
+  "n": "EN · askeri"
+ },
+ {
+  "k": "KHAS",
+  "a": "Kadir Has Üniversitesi",
+  "n": "TR · eğitim"
+ },
+ {
+  "k": "KISS",
+  "a": "Keep It Simple, Stupid — basit tut ilkesi",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "KKDF",
+  "a": "Kaynak Kullanımını Destekleme Fonu",
+  "n": "TR · ekonomi"
+ },
+ {
+  "k": "KKKA",
+  "a": "Kırım-Kongo Kanamalı Ateşi",
+  "n": "TR · tıp"
+ },
+ {
+  "k": "KKTC",
+  "a": "Kuzey Kıbrıs Türk Cumhuriyeti",
+  "n": "TR · ülke"
+ },
+ {
+  "k": "KOAH",
+  "a": "Kronik Obstrüktif Akciğer Hastalığı",
+  "n": "TR · tıp"
+ },
+ {
+  "k": "KOBİ",
+  "a": "Küçük ve Orta Büyüklükteki İşletmeler",
+  "n": "TR · ekonomi"
+ },
+ {
+  "k": "KOSGEB",
+  "a": "Küçük ve Orta Ölçekli İşletmeleri Geliştirme ve Destekleme İdaresi Başkanlığı",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "KOSKİ",
+  "a": "Konya Su ve Kanalizasyon İdaresi",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "KOSPI",
+  "a": "Korea Composite Stock Price Index — Kore borsa endeksi",
+  "n": "EN · ekonomi"
+ },
+ {
+  "k": "KPDS",
+  "a": "Kamu Personeli Yabancı Dil Bilgisi Seviye Tespit Sınavı",
+  "n": "TR · sınav"
+ },
+ {
+  "k": "KPSS",
+  "a": "Kamu Personeli Seçme Sınavı",
+  "n": "TR · sınav"
+ },
+ {
+  "k": "KTMÜ",
+  "a": "Kırgızistan-Türkiye Manas Üniversitesi",
+  "n": "TR · eğitim"
+ },
+ {
+  "k": "KVKK",
+  "a": "Kişisel Verilerin Korunması Kanunu / Kişisel Verileri Koruma Kurumu",
+  "n": "TR · hukuk"
+ },
+ {
+  "k": "LAMP",
+  "a": "Linux, Apache, MySQL, PHP — web yazılım yığını",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "LAPACK",
+  "a": "Linear Algebra Package — doğrusal cebir paketi",
+  "n": "EN · bilim"
+ },
+ {
+  "k": "LASER",
+  "a": "Light Amplification by Stimulated Emission of Radiation — uyarılmış ışıma ile ışık yükseltme",
+  "n": "EN · bilim"
+ },
+ {
+  "k": "LDAP",
+  "a": "Lightweight Directory Access Protocol — dizin erişim protokolü",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "LDPE",
+  "a": "Low-Density Polyethylene — düşük yoğunluklu polietilen",
+  "n": "EN · bilim"
+ },
+ {
+  "k": "LGBT",
+  "a": "Lesbian, Gay, Bisexual, Transgender — lezbiyen, gey, biseksüel, trans",
+  "n": "EN · toplum"
+ },
+ {
+  "k": "LGPL",
+  "a": "GNU Lesser General Public License — kısıtlı genel kamu lisansı",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "LIBOR",
+  "a": "London Interbank Offered Rate — Londra bankalar arası faiz oranı",
+  "n": "EN · ekonomi"
+ },
+ {
+  "k": "LIDAR",
+  "a": "Light Detection and Ranging — ışık ile tespit ve mesafe ölçme",
+  "n": "EN · teknik"
+ },
+ {
+  "k": "LIFO",
+  "a": "Last In, First Out — son giren ilk çıkar",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "LIGO",
+  "a": "Laser Interferometer Gravitational-Wave Observatory — Lazer Girişimölçer Kütleçekim Dalgası Gözlemevi",
+  "n": "EN · bilim"
+ },
+ {
+  "k": "LISP",
+  "a": "List Processing — liste işleme dili",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "LLVM",
+  "a": "Low Level Virtual Machine — eski açılım; bugün derleyici altyapısının adı",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "LMAO",
+  "a": "Laughing My Ass Off — gülmekten kırıldım",
+  "n": "EN · sohbet"
+ },
+ {
+  "k": "LoRa",
+  "a": "Long Range — uzun menzilli düşük güçlü radyo",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "LSTM",
+  "a": "Long Short-Term Memory — uzun kısa süreli bellek ağı",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "LÖSEV",
+  "a": "Lösemili Çocuklar Vakfı",
+  "n": "TR · vakıf"
+ },
+ {
+  "k": "MACHO",
+  "a": "Massive Compact Halo Object — kütleli yoğun hale cismi",
+  "n": "EN · bilim"
+ },
+ {
+  "k": "MAKÜ",
+  "a": "Burdur Mehmet Akif Ersoy Üniversitesi",
+  "n": "TR · eğitim"
+ },
+ {
+  "k": "MALE",
+  "a": "Medium Altitude Long Endurance — orta irtifa uzun havada kalış (İHA sınıfı)",
+  "n": "EN · askeri"
+ },
+ {
+  "k": "MANOVA",
+  "a": "Multivariate Analysis of Variance — çok değişkenli varyans analizi",
+  "n": "EN · bilim"
+ },
+ {
+  "k": "MANPADS",
+  "a": "Man-Portable Air-Defense System — omuzdan atılan hava savunma sistemi",
+  "n": "EN · askeri"
+ },
+ {
+  "k": "MAOI",
+  "a": "Monoamine Oxidase Inhibitor — monoamin oksidaz inhibitörü",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "MAPE",
+  "a": "Mean Absolute Percentage Error — ortalama mutlak yüzde hata",
+  "n": "EN · bilim"
+ },
+ {
+  "k": "MASAK",
+  "a": "Mali Suçları Araştırma Kurulu",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "MASER",
+  "a": "Microwave Amplification by Stimulated Emission of Radiation — uyarılmış ışıma ile mikrodalga yükseltme",
+  "n": "EN · bilim"
+ },
+ {
+  "k": "MASH",
+  "a": "Mobile Army Surgical Hospital — seyyar ordu cerrahi hastanesi",
+  "n": "EN · askeri"
+ },
+ {
+  "k": "MATLAB",
+  "a": "Matrix Laboratory — sayısal hesaplama ortamı",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "MCMC",
+  "a": "Markov Chain Monte Carlo — Markov zinciri Monte Carlo",
+  "n": "EN · bilim"
+ },
+ {
+  "k": "MEAN",
+  "a": "MongoDB, Express, Angular, Node.js — JavaScript yazılım yığını",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "MEBBİS",
+  "a": "Millî Eğitim Bakanlığı Bilişim Sistemleri",
+  "n": "TR · bilişim"
+ },
+ {
+  "k": "MEMS",
+  "a": "Microelectromechanical Systems — mikroelektromekanik sistemler",
+  "n": "EN · elektronik"
+ },
+ {
+  "k": "MEMUR-SEN",
+  "a": "Memur Sendikaları Konfederasyonu",
+  "n": "TR · sendika"
+ },
+ {
+  "k": "MERCOSUR",
+  "a": "Mercado Común del Sur — Güney Amerika Ortak Pazarı",
+  "n": "EN · örgüt"
+ },
+ {
+  "k": "MERNİS",
+  "a": "Merkezî Nüfus İdaresi Sistemi",
+  "n": "TR · bilişim"
+ },
+ {
+  "k": "MERS",
+  "a": "Middle East Respiratory Syndrome — Orta Doğu Solunum Sendromu",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "MESEM",
+  "a": "Mesleki Eğitim Merkezi",
+  "n": "TR · eğitim"
+ },
+ {
+  "k": "METAR",
+  "a": "Meteorological Aerodrome Report — havaalanı meteoroloji raporu",
+  "n": "EN · havacılık"
+ },
+ {
+  "k": "METU",
+  "a": "Middle East Technical University — ODTÜ",
+  "n": "EN · eğitim"
+ },
+ {
+  "k": "MHRS",
+  "a": "Merkezî Hekim Randevu Sistemi",
+  "n": "TR · tıp"
+ },
+ {
+  "k": "MIDI",
+  "a": "Musical Instrument Digital Interface — müzik aleti sayısal arayüzü",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "MIGA",
+  "a": "Multilateral Investment Guarantee Agency — Çok Taraflı Yatırım Garanti Ajansı",
+  "n": "EN · ekonomi"
+ },
+ {
+  "k": "MIKTA",
+  "a": "Mexico, Indonesia, Korea, Türkiye, Australia — orta güçler grubu",
+  "n": "EN · örgüt"
+ },
+ {
+  "k": "MILP",
+  "a": "Mixed-Integer Linear Programming — karma tam sayılı doğrusal programlama",
+  "n": "EN · mühendislik"
+ },
+ {
+  "k": "MIMD",
+  "a": "Multiple Instruction, Multiple Data — çoklu komut çoklu veri",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "MIME",
+  "a": "Multipurpose Internet Mail Extensions — e-posta/içerik türü standardı",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "MIMO",
+  "a": "Multiple-Input Multiple-Output — çok girişli çok çıkışlı anten",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "MIPS",
+  "a": "Million Instructions Per Second — saniyede milyon komut; aynı adlı işlemci mimarisi",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "MIRV",
+  "a": "Multiple Independently targetable Reentry Vehicle — çoklu bağımsız hedeflenebilir savaş başlığı",
+  "n": "EN · askeri"
+ },
+ {
+  "k": "MKEK",
+  "a": "Makina ve Kimya Endüstrisi Kurumu",
+  "n": "TR · şirket"
+ },
+ {
+  "k": "MLRS",
+  "a": "Multiple Launch Rocket System — çok namlulu roketatar sistemi",
+  "n": "EN · askeri"
+ },
+ {
+  "k": "MMORPG",
+  "a": "Massively Multiplayer Online Role-Playing Game — devasa çok oyunculu çevrimiçi rol yapma oyunu",
+  "n": "EN · oyun"
+ },
+ {
+  "k": "MOAB",
+  "a": "Massive Ordnance Air Blast — büyük hava patlamalı mühimmat",
+  "n": "EN · askeri"
+ },
+ {
+  "k": "MOBA",
+  "a": "Multiplayer Online Battle Arena — çok oyunculu çevrimiçi savaş arenası",
+  "n": "EN · oyun"
+ },
+ {
+  "k": "MODY",
+  "a": "Maturity-Onset Diabetes of the Young — gençlerde erişkin tipi diyabet",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "MOOC",
+  "a": "Massive Open Online Course — kitlesel açık çevrimiçi ders",
+  "n": "EN · eğitim"
+ },
+ {
+  "k": "MOSFET",
+  "a": "Metal–Oxide–Semiconductor Field-Effect Transistor — alan etkili transistör",
+  "n": "EN · elektronik"
+ },
+ {
+  "k": "MPEG",
+  "a": "Moving Picture Experts Group — video sıkıştırma standartları",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "MPLS",
+  "a": "Multiprotocol Label Switching — etiketle anahtarlama",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "MQTT",
+  "a": "Message Queuing Telemetry Transport — IoT mesajlaşma protokolü",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "MRAP",
+  "a": "Mine-Resistant Ambush Protected — mayına ve pusuya dayanıklı araç",
+  "n": "EN · askeri"
+ },
+ {
+  "k": "mRNA",
+  "a": "messenger RNA — haberci RNA",
+  "n": "EN · bilim"
+ },
+ {
+  "k": "MRSA",
+  "a": "Methicillin-resistant Staphylococcus aureus — metisiline dirençli altın stafilokok",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "MSCI",
+  "a": "Morgan Stanley Capital International — endeks şirketi",
+  "n": "EN · ekonomi"
+ },
+ {
+  "k": "MSGSÜ",
+  "a": "Mimar Sinan Güzel Sanatlar Üniversitesi",
+  "n": "TR · eğitim"
+ },
+ {
+  "k": "MSKÜ",
+  "a": "Muğla Sıtkı Koçman Üniversitesi",
+  "n": "TR · eğitim"
+ },
+ {
+  "k": "MSNBC",
+  "a": "Microsoft + NBC (National Broadcasting Company) — ABD haber kanalı",
+  "n": "EN · medya"
+ },
+ {
+  "k": "MTAL",
+  "a": "Mesleki ve Teknik Anadolu Lisesi",
+  "n": "TR · eğitim"
+ },
+ {
+  "k": "MVVM",
+  "a": "Model–View–ViewModel — yazılım mimarisi kalıbı",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "MÜDEK",
+  "a": "Mühendislik Eğitim Programları Değerlendirme ve Akreditasyon Derneği",
+  "n": "TR · eğitim"
+ },
+ {
+  "k": "MÜSİAD",
+  "a": "Müstakil Sanayici ve İşadamları Derneği",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "MİLGEM",
+  "a": "Millî Gemi (projesi)",
+  "n": "TR · askeri"
+ },
+ {
+  "k": "NAFTA",
+  "a": "North American Free Trade Agreement — Kuzey Amerika Serbest Ticaret Anlaşması",
+  "n": "EN · ekonomi"
+ },
+ {
+  "k": "NASA",
+  "a": "National Aeronautics and Space Administration — ABD Havacılık ve Uzay Dairesi",
+  "n": "EN · uzay"
+ },
+ {
+  "k": "NASCAR",
+  "a": "National Association for Stock Car Auto Racing — ABD stok araba yarışları birliği",
+  "n": "EN · spor"
+ },
+ {
+  "k": "NASDAQ",
+  "a": "National Association of Securities Dealers Automated Quotations — ABD borsası",
+  "n": "EN · ekonomi"
+ },
+ {
+  "k": "NATO",
+  "a": "North Atlantic Treaty Organization — Kuzey Atlantik Antlaşması Örgütü",
+  "n": "EN · örgüt"
+ },
+ {
+  "k": "NAVTEX",
+  "a": "Navigational Telex — denizcilik uyarı yayını",
+  "n": "EN · teknik"
+ },
+ {
+  "k": "NCAA",
+  "a": "National Collegiate Athletic Association — ABD Üniversiteler Arası Spor Birliği",
+  "n": "EN · spor"
+ },
+ {
+  "k": "NCIS",
+  "a": "Naval Criminal Investigative Service — ABD Deniz Kuvvetleri Suç Soruşturma Servisi",
+  "n": "EN · güvenlik"
+ },
+ {
+  "k": "NEMA",
+  "a": "National Electrical Manufacturers Association — ABD Ulusal Elektrik Üreticileri Birliği",
+  "n": "EN · standart"
+ },
+ {
+  "k": "NHTSA",
+  "a": "National Highway Traffic Safety Administration — ABD Karayolu Trafik Güvenliği İdaresi",
+  "n": "EN · kurum"
+ },
+ {
+  "k": "NIMBY",
+  "a": "Not In My Back Yard — benim arka bahçemde olmasın",
+  "n": "EN · sohbet"
+ },
+ {
+  "k": "NiMH",
+  "a": "Nickel–Metal Hydride — nikel-metal hidrit pil",
+  "n": "EN · teknik"
+ },
+ {
+  "k": "NIST",
+  "a": "National Institute of Standards and Technology — ABD Ulusal Standartlar ve Teknoloji Enstitüsü",
+  "n": "EN · standart"
+ },
+ {
+  "k": "NKVD",
+  "a": "Narodny Komissariat Vnutrennikh Del — Sovyet Halk İçişleri Komiserliği",
+  "n": "EN · tarih"
+ },
+ {
+  "k": "NMEA",
+  "a": "National Marine Electronics Association — ABD Ulusal Denizcilik Elektroniği Birliği",
+  "n": "EN · standart"
+ },
+ {
+  "k": "NOAA",
+  "a": "National Oceanic and Atmospheric Administration — ABD Ulusal Okyanus ve Atmosfer Dairesi",
+  "n": "EN · bilim"
+ },
+ {
+  "k": "NORAD",
+  "a": "North American Aerospace Defense Command — Kuzey Amerika Hava-Uzay Savunma Komutanlığı",
+  "n": "EN · askeri"
+ },
+ {
+  "k": "NoSQL",
+  "a": "Not only SQL — ilişkisel olmayan veritabanı",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "NOTAM",
+  "a": "Notice to Air Missions — havacılara duyuru",
+  "n": "EN · havacılık"
+ },
+ {
+  "k": "NSAID",
+  "a": "Non-Steroidal Anti-Inflammatory Drug — steroid olmayan iltihap giderici ilaç",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "NSDAP",
+  "a": "Nationalsozialistische Deutsche Arbeiterpartei — Nazi Partisi",
+  "n": "EN · tarih"
+ },
+ {
+  "k": "NSFW",
+  "a": "Not Safe For Work — iş yerinde açılmaya uygun değil",
+  "n": "EN · sohbet"
+ },
+ {
+  "k": "NTFS",
+  "a": "New Technology File System — Windows dosya sistemi",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "NTSB",
+  "a": "National Transportation Safety Board — ABD Ulusal Ulaştırma Güvenliği Kurulu",
+  "n": "EN · kurum"
+ },
+ {
+  "k": "NTSC",
+  "a": "National Television System Committee — ABD analog TV standardı",
+  "n": "EN · teknik"
+ },
+ {
+  "k": "NUMA",
+  "a": "Non-Uniform Memory Access — tekdüze olmayan bellek erişimi",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "NVMe",
+  "a": "Non-Volatile Memory Express — SSD bağlantı protokolü",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "NYSE",
+  "a": "New York Stock Exchange — New York Borsası",
+  "n": "EN · ekonomi"
+ },
+ {
+  "k": "OAPEC",
+  "a": "Organization of Arab Petroleum Exporting Countries — Arap Petrol İhraç Eden Ülkeler Örgütü",
+  "n": "EN · örgüt"
+ },
+ {
+  "k": "OAuth",
+  "a": "Open Authorization — yetkilendirme standardı",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "OCHA",
+  "a": "Office for the Coordination of Humanitarian Affairs — BM İnsani İşler Koordinasyon Ofisi",
+  "n": "EN · örgüt"
+ },
+ {
+  "k": "ODTÜ",
+  "a": "Orta Doğu Teknik Üniversitesi",
+  "n": "TR · eğitim"
+ },
+ {
+  "k": "OECD",
+  "a": "Organisation for Economic Co-operation and Development — Ekonomik İşbirliği ve Kalkınma Örgütü",
+  "n": "EN · örgüt"
+ },
+ {
+  "k": "OFDM",
+  "a": "Orthogonal Frequency-Division Multiplexing — dik frekans bölmeli çoğullama",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "OHCHR",
+  "a": "Office of the United Nations High Commissioner for Human Rights — BM İnsan Hakları Yüksek Komiserliği",
+  "n": "EN · örgüt"
+ },
+ {
+  "k": "OHSAS",
+  "a": "Occupational Health and Safety Assessment Series — iş sağlığı ve güvenliği standardı",
+  "n": "EN · standart"
+ },
+ {
+  "k": "OLAP",
+  "a": "Online Analytical Processing — çevrimiçi analitik işleme",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "OLED",
+  "a": "Organic Light-Emitting Diode — organik ışık yayan diyot",
+  "n": "EN · teknik"
+ },
+ {
+  "k": "OLTP",
+  "a": "Online Transaction Processing — çevrimiçi işlem işleme",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "OPCW",
+  "a": "Organisation for the Prohibition of Chemical Weapons — Kimyasal Silahların Yasaklanması Örgütü",
+  "n": "EN · örgüt"
+ },
+ {
+  "k": "OPEC",
+  "a": "Organization of the Petroleum Exporting Countries — Petrol İhraç Eden Ülkeler Örgütü",
+  "n": "EN · örgüt"
+ },
+ {
+  "k": "OPEX",
+  "a": "Operating Expenditure — işletme gideri",
+  "n": "EN · ekonomi"
+ },
+ {
+  "k": "ORCID",
+  "a": "Open Researcher and Contributor ID — araştırmacı kimlik numarası",
+  "n": "EN · bilim"
+ },
+ {
+  "k": "OSCE",
+  "a": "Organization for Security and Co-operation in Europe — AGİT",
+  "n": "EN · örgüt"
+ },
+ {
+  "k": "OSHA",
+  "a": "Occupational Safety and Health Administration — ABD İş Sağlığı ve Güvenliği İdaresi",
+  "n": "EN · kurum"
+ },
+ {
+  "k": "OSINT",
+  "a": "Open-Source Intelligence — açık kaynak istihbaratı",
+  "n": "EN · askeri"
+ },
+ {
+  "k": "OSPF",
+  "a": "Open Shortest Path First — yönlendirme protokolü",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "OWASP",
+  "a": "Open Worldwide Application Security Project — açık uygulama güvenliği projesi",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "OXFAM",
+  "a": "Oxford Committee for Famine Relief — yardım kuruluşu",
+  "n": "EN · örgüt"
+ },
+ {
+  "k": "OYAK",
+  "a": "Ordu Yardımlaşma Kurumu",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "PaaS",
+  "a": "Platform as a Service — hizmet olarak platform",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "PACE",
+  "a": "Parliamentary Assembly of the Council of Europe — AKPM",
+  "n": "EN · örgüt"
+ },
+ {
+  "k": "PCOS",
+  "a": "Polycystic Ovary Syndrome — PKOS",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "PDCA",
+  "a": "Plan–Do–Check–Act — planla-uygula-kontrol et-önlem al döngüsü",
+  "n": "EN · yönetim"
+ },
+ {
+  "k": "PDVSA",
+  "a": "Petróleos de Venezuela, S.A. — Venezuela devlet petrol şirketi",
+  "n": "EN · şirket"
+ },
+ {
+  "k": "PEMEX",
+  "a": "Petróleos Mexicanos — Meksika devlet petrol şirketi",
+  "n": "EN · şirket"
+ },
+ {
+  "k": "PERT",
+  "a": "Program Evaluation and Review Technique — proje değerlendirme ve gözden geçirme tekniği",
+  "n": "EN · mühendislik"
+ },
+ {
+  "k": "PESTLE",
+  "a": "Political, Economic, Social, Technological, Legal, Environmental — makro çevre analizi",
+  "n": "EN · yönetim"
+ },
+ {
+  "k": "PETKİM",
+  "a": "Petrokimya Holding Anonim Şirketi",
+  "n": "TR · şirket"
+ },
+ {
+  "k": "PFDK",
+  "a": "Profesyonel Futbol Disiplin Kurulu",
+  "n": "TR · spor"
+ },
+ {
+  "k": "PIRLS",
+  "a": "Progress in International Reading Literacy Study — uluslararası okuma becerileri araştırması",
+  "n": "EN · eğitim"
+ },
+ {
+  "k": "PISA",
+  "a": "Programme for International Student Assessment — Uluslararası Öğrenci Değerlendirme Programı",
+  "n": "EN · eğitim"
+ },
+ {
+  "k": "PKOS",
+  "a": "Polikistik Over Sendromu",
+  "n": "TR · tıp"
+ },
+ {
+  "k": "PMYO",
+  "a": "Polis Meslek Yüksekokulu",
+  "n": "TR · eğitim"
+ },
+ {
+  "k": "POMEM",
+  "a": "Polis Meslek Eğitim Merkezi",
+  "n": "TR · eğitim"
+ },
+ {
+  "k": "POSIX",
+  "a": "Portable Operating System Interface — taşınabilir işletim sistemi arayüzü",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "Prolog",
+  "a": "Programmation en logique — mantık programlama dili",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "PTFE",
+  "a": "Polytetrafluoroethylene — politetrafloroetilen (teflon)",
+  "n": "EN · bilim"
+ },
+ {
+  "k": "PTSD",
+  "a": "Post-Traumatic Stress Disorder — TSSB",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "QEMU",
+  "a": "Quick Emulator — açık kaynak emülatör",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "RACI",
+  "a": "Responsible, Accountable, Consulted, Informed — sorumluluk matrisi",
+  "n": "EN · yönetim"
+ },
+ {
+  "k": "RADAR",
+  "a": "Radio Detection and Ranging — radyo ile tespit ve mesafe ölçme",
+  "n": "EN · teknik"
+ },
+ {
+  "k": "RAID",
+  "a": "Redundant Array of Independent Disks — yedekli disk dizisi",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "RAII",
+  "a": "Resource Acquisition Is Initialization — C++ kaynak yönetimi deyimi",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "RBAC",
+  "a": "Role-Based Access Control — rol tabanlı erişim denetimi",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "RDBMS",
+  "a": "Relational Database Management System — ilişkisel veritabanı yönetim sistemi",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "REACH",
+  "a": "Registration, Evaluation, Authorisation and Restriction of Chemicals — AB kimyasallar tüzüğü",
+  "n": "EN · standart"
+ },
+ {
+  "k": "ReLU",
+  "a": "Rectified Linear Unit — doğrultulmuş doğrusal birim",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "REST",
+  "a": "Representational State Transfer — web API mimari biçemi",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "RFID",
+  "a": "Radio-Frequency Identification — radyo frekanslı tanımlama",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "RIPE",
+  "a": "Réseaux IP Européens — Avrupa IP Ağları",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "RISC",
+  "a": "Reduced Instruction Set Computer — indirgenmiş komut kümeli bilgisayar",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "RLHF",
+  "a": "Reinforcement Learning from Human Feedback — insan geri bildirimiyle pekiştirmeli öğrenme",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "RMSE",
+  "a": "Root Mean Square Error — kök ortalama kare hata",
+  "n": "EN · bilim"
+ },
+ {
+  "k": "ROFL",
+  "a": "Rolling On the Floor Laughing — yerlerde yuvarlanarak gülüyorum",
+  "n": "EN · sohbet"
+ },
+ {
+  "k": "RoHS",
+  "a": "Restriction of Hazardous Substances — tehlikeli madde kısıtlaması yönergesi",
+  "n": "EN · standart"
+ },
+ {
+  "k": "ROKETSAN",
+  "a": "Roket Sanayii ve Ticaret Anonim Şirketi",
+  "n": "TR · şirket"
+ },
+ {
+  "k": "rRNA",
+  "a": "ribosomal RNA — ribozomal RNA",
+  "n": "EN · bilim"
+ },
+ {
+  "k": "RSVP",
+  "a": "Répondez s'il vous plaît — lütfen yanıt veriniz",
+  "n": "EN · sohbet"
+ },
+ {
+  "k": "RTEÜ",
+  "a": "Recep Tayyip Erdoğan Üniversitesi",
+  "n": "TR · eğitim"
+ },
+ {
+  "k": "RTOS",
+  "a": "Real-Time Operating System — gerçek zamanlı işletim sistemi",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "RTÜK",
+  "a": "Radyo ve Televizyon Üst Kurulu",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "SAAB",
+  "a": "Svenska Aeroplan Aktiebolaget — İsveç havacılık şirketi",
+  "n": "EN · şirket"
+ },
+ {
+  "k": "SAARC",
+  "a": "South Asian Association for Regional Cooperation — Güney Asya Bölgesel İşbirliği Birliği",
+  "n": "EN · örgüt"
+ },
+ {
+  "k": "SaaS",
+  "a": "Software as a Service — hizmet olarak yazılım",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "SACEUR",
+  "a": "Supreme Allied Commander Europe — Avrupa Müttefik Kuvvetleri Yüksek Komutanı",
+  "n": "EN · askeri"
+ },
+ {
+  "k": "SAGE",
+  "a": "Savunma Sanayii Araştırma ve Geliştirme Enstitüsü (TÜBİTAK)",
+  "n": "TR · askeri"
+ },
+ {
+  "k": "SAML",
+  "a": "Security Assertion Markup Language — tek oturum açma standardı",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "SARS",
+  "a": "Severe Acute Respiratory Syndrome — Ağır Akut Solunum Sendromu",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "Sass",
+  "a": "Syntactically Awesome Style Sheets — CSS ön işlemcisi",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "SATA",
+  "a": "Serial AT Attachment — seri disk bağlantı arayüzü",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "SCADA",
+  "a": "Supervisory Control and Data Acquisition — denetleyici kontrol ve veri toplama",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "SCSI",
+  "a": "Small Computer System Interface — küçük bilgisayar sistem arayüzü",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "SCUBA",
+  "a": "Self-Contained Underwater Breathing Apparatus — tüplü dalış solunum aygıtı",
+  "n": "EN · teknik"
+ },
+ {
+  "k": "SDLC",
+  "a": "Software Development Life Cycle — yazılım geliştirme yaşam döngüsü",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "SDRAM",
+  "a": "Synchronous Dynamic Random-Access Memory — eşzamanlı DRAM",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "SEAD",
+  "a": "Suppression of Enemy Air Defenses — düşman hava savunmasının bastırılması",
+  "n": "EN · askeri"
+ },
+ {
+  "k": "SEAL",
+  "a": "Sea, Air, and Land — ABD Donanması özel harekât birlikleri",
+  "n": "EN · askeri"
+ },
+ {
+  "k": "SEAT",
+  "a": "Sociedad Española de Automóviles de Turismo — İspanyol otomobil üreticisi",
+  "n": "EN · şirket"
+ },
+ {
+  "k": "SEATO",
+  "a": "Southeast Asia Treaty Organization — Güneydoğu Asya Antlaşması Örgütü",
+  "n": "EN · örgüt"
+ },
+ {
+  "k": "SECAM",
+  "a": "Séquentiel couleur à mémoire — Fransız analog TV standardı",
+  "n": "EN · teknik"
+ },
+ {
+  "k": "SEPA",
+  "a": "Single Euro Payments Area — Tek Avro Ödeme Alanı",
+  "n": "EN · ekonomi"
+ },
+ {
+  "k": "SERP",
+  "a": "Search Engine Results Page — arama motoru sonuç sayfası",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "SESRIC",
+  "a": "Statistical, Economic and Social Research and Training Centre for Islamic Countries — İslam Ülkeleri İstatistik, Ekonomik ve Sosyal Araştırma ve Eğitim Merkezi",
+  "n": "EN · İslam"
+ },
+ {
+  "k": "SETA",
+  "a": "Siyaset, Ekonomi ve Toplum Araştırmaları Vakfı",
+  "n": "TR · düşünce kuruluşu"
+ },
+ {
+  "k": "SETI",
+  "a": "Search for Extraterrestrial Intelligence — Dünya dışı zekâ araştırması",
+  "n": "EN · uzay"
+ },
+ {
+  "k": "SFINAE",
+  "a": "Substitution Failure Is Not An Error — C++ şablon kuralı",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "SFTP",
+  "a": "SSH File Transfer Protocol — güvenli dosya aktarımı",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "SGML",
+  "a": "Standard Generalized Markup Language — standart genel işaretleme dili",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "SHAPE",
+  "a": "Supreme Headquarters Allied Powers Europe — Avrupa Müttefik Kuvvetleri Yüksek Karargâhı",
+  "n": "EN · askeri"
+ },
+ {
+  "k": "SHGM",
+  "a": "Sivil Havacılık Genel Müdürlüğü",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "SHÇEK",
+  "a": "Sosyal Hizmetler ve Çocuk Esirgeme Kurumu",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "SIDS",
+  "a": "Sudden Infant Death Syndrome — ani bebek ölümü sendromu",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "SIEM",
+  "a": "Security Information and Event Management — güvenlik olay yönetimi",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "SIGINT",
+  "a": "Signals Intelligence — sinyal istihbaratı",
+  "n": "EN · askeri"
+ },
+ {
+  "k": "SIMD",
+  "a": "Single Instruction, Multiple Data — tek komut çoklu veri",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "siRNA",
+  "a": "small interfering RNA — küçük engelleyici RNA",
+  "n": "EN · bilim"
+ },
+ {
+  "k": "SLBM",
+  "a": "Submarine-Launched Ballistic Missile — denizaltıdan atılan balistik füze",
+  "n": "EN · askeri"
+ },
+ {
+  "k": "SMART",
+  "a": "Self-Monitoring, Analysis and Reporting Technology — disk sağlık izleme",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "SMART",
+  "a": "Specific, Measurable, Achievable, Relevant, Time-bound — hedef koyma ölçütleri",
+  "n": "EN · yönetim"
+ },
+ {
+  "k": "SMED",
+  "a": "Single-Minute Exchange of Die — hızlı kalıp değişimi",
+  "n": "EN · mühendislik"
+ },
+ {
+  "k": "SMMM",
+  "a": "Serbest Muhasebeci Mali Müşavir",
+  "n": "TR · meslek"
+ },
+ {
+  "k": "SMTP",
+  "a": "Simple Mail Transfer Protocol — e-posta gönderme protokolü",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "SNCF",
+  "a": "Société nationale des chemins de fer français — Fransız Devlet Demiryolları",
+  "n": "EN · kurum"
+ },
+ {
+  "k": "SNMP",
+  "a": "Simple Network Management Protocol — ağ yönetim protokolü",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "SNRI",
+  "a": "Serotonin–Norepinephrine Reuptake Inhibitor — serotonin-noradrenalin geri alım inhibitörü",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "SOAP",
+  "a": "Simple Object Access Protocol — XML tabanlı servis protokolü",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "SOAS",
+  "a": "School of Oriental and African Studies — Londra Doğu ve Afrika Çalışmaları Okulu",
+  "n": "EN · eğitim"
+ },
+ {
+  "k": "SOCAR",
+  "a": "State Oil Company of Azerbaijan Republic — Azerbaycan Devlet Petrol Şirketi",
+  "n": "EN · şirket"
+ },
+ {
+  "k": "SOFR",
+  "a": "Secured Overnight Financing Rate — teminatlı gecelik finansman oranı",
+  "n": "EN · ekonomi"
+ },
+ {
+  "k": "SOHO",
+  "a": "Solar and Heliospheric Observatory — Güneş ve Heliosfer Gözlemevi",
+  "n": "EN · uzay"
+ },
+ {
+  "k": "SOLID",
+  "a": "Single responsibility, Open–closed, Liskov substitution, Interface segregation, Dependency inversion — nesne yönelimli tasarım ilkeleri",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "SOME",
+  "a": "Siber Olaylara Müdahale Ekibi",
+  "n": "TR · bilişim"
+ },
+ {
+  "k": "SONAR",
+  "a": "Sound Navigation and Ranging — ses ile yön bulma ve mesafe ölçme",
+  "n": "EN · teknik"
+ },
+ {
+  "k": "SPECT",
+  "a": "Single-Photon Emission Computed Tomography — tek foton emisyonlu bilgisayarlı tomografi",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "SPSS",
+  "a": "Statistical Package for the Social Sciences — sosyal bilimler istatistik paketi",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "SRAM",
+  "a": "Static Random-Access Memory — statik rastgele erişimli bellek",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "SSCB",
+  "a": "Sovyet Sosyalist Cumhuriyetler Birliği",
+  "n": "TR · ülke"
+ },
+ {
+  "k": "SSID",
+  "a": "Service Set Identifier — kablosuz ağ adı",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "SSRI",
+  "a": "Selective Serotonin Reuptake Inhibitor — seçici serotonin geri alım inhibitörü",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "STASI",
+  "a": "Staatssicherheit — Doğu Almanya Devlet Güvenlik Bakanlığı",
+  "n": "EN · tarih"
+ },
+ {
+  "k": "STEAM",
+  "a": "Science, Technology, Engineering, Arts, Mathematics — STEM + sanat",
+  "n": "EN · eğitim"
+ },
+ {
+  "k": "STEM",
+  "a": "Science, Technology, Engineering, Mathematics — fen, teknoloji, mühendislik, matematik",
+  "n": "EN · eğitim"
+ },
+ {
+  "k": "STOL",
+  "a": "Short Take-Off and Landing — kısa mesafede kalkış ve iniş",
+  "n": "EN · havacılık"
+ },
+ {
+  "k": "SUNY",
+  "a": "State University of New York — New York Eyalet Üniversitesi",
+  "n": "EN · eğitim"
+ },
+ {
+  "k": "SWAT",
+  "a": "Special Weapons and Tactics — özel silahlar ve taktikler (polis özel harekât)",
+  "n": "EN · güvenlik"
+ },
+ {
+  "k": "SWIFT",
+  "a": "Society for Worldwide Interbank Financial Telecommunication — bankalar arası iletişim ağı",
+  "n": "EN · ekonomi"
+ },
+ {
+  "k": "SWOT",
+  "a": "Strengths, Weaknesses, Opportunities, Threats — güçlü/zayıf yönler, fırsatlar, tehditler",
+  "n": "EN · yönetim"
+ },
+ {
+  "k": "SYDV",
+  "a": "Sosyal Yardımlaşma ve Dayanışma Vakfı",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "SİHA",
+  "a": "Silahlı İnsansız Hava Aracı",
+  "n": "TR · askeri"
+ },
+ {
+  "k": "TAEK",
+  "a": "Türkiye Atom Enerjisi Kurumu",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "TANAP",
+  "a": "Trans Anadolu Doğal Gaz Boru Hattı Projesi",
+  "n": "TR · ekonomi"
+ },
+ {
+  "k": "TAPDK",
+  "a": "Tütün ve Alkol Piyasası Düzenleme Kurumu",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "TASER",
+  "a": "Thomas A. Swift's Electric Rifle — elektroşok silahı",
+  "n": "EN · teknik"
+ },
+ {
+  "k": "TASS",
+  "a": "Telegrafnoye Agentstvo Sovetskogo Soyuza — Rus haber ajansı",
+  "n": "EN · medya"
+ },
+ {
+  "k": "TBMM",
+  "a": "Türkiye Büyük Millet Meclisi",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "TCAS",
+  "a": "Traffic Collision Avoidance System — trafik çarpışma önleme sistemi",
+  "n": "EN · havacılık"
+ },
+ {
+  "k": "TCDD",
+  "a": "Türkiye Cumhuriyeti Devlet Demiryolları",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "TCKN",
+  "a": "Türkiye Cumhuriyeti Kimlik Numarası",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "TCMB",
+  "a": "Türkiye Cumhuriyet Merkez Bankası",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "TDMA",
+  "a": "Time-Division Multiple Access — zaman bölmeli çoklu erişim",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "TEDAŞ",
+  "a": "Türkiye Elektrik Dağıtım Anonim Şirketi",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "TEDÜ",
+  "a": "TED Üniversitesi",
+  "n": "TR · eğitim"
+ },
+ {
+  "k": "TEFE",
+  "a": "Toptan Eşya Fiyat Endeksi",
+  "n": "TR · ekonomi"
+ },
+ {
+  "k": "TEFL",
+  "a": "Teaching English as a Foreign Language — yabancı dil olarak İngilizce öğretimi",
+  "n": "EN · eğitim"
+ },
+ {
+  "k": "TEGV",
+  "a": "Türkiye Eğitim Gönüllüleri Vakfı",
+  "n": "TR · vakıf"
+ },
+ {
+  "k": "TEMA",
+  "a": "Türkiye Erozyonla Mücadele, Ağaçlandırma ve Doğal Varlıkları Koruma Vakfı",
+  "n": "TR · vakıf"
+ },
+ {
+  "k": "TENMAK",
+  "a": "Türkiye Enerji, Nükleer ve Maden Araştırma Kurumu",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "TEOG",
+  "a": "Temel Eğitimden Ortaöğretime Geçiş",
+  "n": "TR · sınav"
+ },
+ {
+  "k": "TEPAV",
+  "a": "Türkiye Ekonomi Politikaları Araştırma Vakfı",
+  "n": "TR · düşünce kuruluşu"
+ },
+ {
+  "k": "TESEV",
+  "a": "Türkiye Ekonomik ve Sosyal Etüdler Vakfı",
+  "n": "TR · düşünce kuruluşu"
+ },
+ {
+  "k": "TESK",
+  "a": "Türkiye Esnaf ve Sanatkârları Konfederasyonu",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "TESOL",
+  "a": "Teaching English to Speakers of Other Languages — yabancılara İngilizce öğretimi",
+  "n": "EN · eğitim"
+ },
+ {
+  "k": "TESS",
+  "a": "Transiting Exoplanet Survey Satellite — Geçiş Yapan Ötegezegen Araştırma Uydusu",
+  "n": "EN · uzay"
+ },
+ {
+  "k": "TETAŞ",
+  "a": "Türkiye Elektrik Ticaret ve Taahhüt Anonim Şirketi",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "TEYDEB",
+  "a": "Teknoloji ve Yenilik Destek Programları Başkanlığı (TÜBİTAK)",
+  "n": "TR · bilim"
+ },
+ {
+  "k": "TEİAŞ",
+  "a": "Türkiye Elektrik İletim Anonim Şirketi",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "TFRS",
+  "a": "Türkiye Finansal Raporlama Standartları",
+  "n": "TR · ekonomi"
+ },
+ {
+  "k": "TGIF",
+  "a": "Thank God It's Friday — çok şükür cuma",
+  "n": "EN · sohbet"
+ },
+ {
+  "k": "TGRT",
+  "a": "Türkiye Gazete Radyo Televizyon",
+  "n": "TR · medya"
+ },
+ {
+  "k": "THAAD",
+  "a": "Terminal High Altitude Area Defense — yüksek irtifa bölge savunma sistemi",
+  "n": "EN · askeri"
+ },
+ {
+  "k": "TIFF",
+  "a": "Tagged Image File Format — etiketli görüntü dosya biçimi",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "TIMSS",
+  "a": "Trends in International Mathematics and Science Study — uluslararası matematik ve fen eğilimleri araştırması",
+  "n": "EN · eğitim"
+ },
+ {
+  "k": "TKBB",
+  "a": "Türkiye Katılım Bankaları Birliği",
+  "n": "TR · ekonomi"
+ },
+ {
+  "k": "TKGM",
+  "a": "Tapu ve Kadastro Genel Müdürlüğü",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "TLDR",
+  "a": "Too Long; Didn't Read — çok uzun, okumadım (özet)",
+  "n": "EN · sohbet"
+ },
+ {
+  "k": "TLREF",
+  "a": "Türk Lirası Gecelik Referans Faiz Oranı",
+  "n": "TR · ekonomi"
+ },
+ {
+  "k": "TMMOB",
+  "a": "Türk Mühendis ve Mimar Odaları Birliği",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "TMOK",
+  "a": "Türkiye Millî Olimpiyat Komitesi",
+  "n": "TR · spor"
+ },
+ {
+  "k": "TMSF",
+  "a": "Tasarruf Mevduatı Sigorta Fonu",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "TOBB",
+  "a": "Türkiye Odalar ve Borsalar Birliği",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "TODAİE",
+  "a": "Türkiye ve Orta Doğu Amme İdaresi Enstitüsü",
+  "n": "TR · eğitim"
+ },
+ {
+  "k": "TOEFL",
+  "a": "Test of English as a Foreign Language — yabancı dil olarak İngilizce sınavı",
+  "n": "EN · sınav"
+ },
+ {
+  "k": "TOEIC",
+  "a": "Test of English for International Communication — uluslararası iletişim için İngilizce sınavı",
+  "n": "EN · sınav"
+ },
+ {
+  "k": "TOFAŞ",
+  "a": "Türk Otomobil Fabrikası Anonim Şirketi",
+  "n": "TR · şirket"
+ },
+ {
+  "k": "TOGG",
+  "a": "Türkiye'nin Otomobili Girişim Grubu",
+  "n": "TR · şirket"
+ },
+ {
+  "k": "TOGÜ",
+  "a": "Tokat Gaziosmanpaşa Üniversitesi",
+  "n": "TR · eğitim"
+ },
+ {
+  "k": "TOKİ",
+  "a": "Toplu Konut İdaresi Başkanlığı",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "TOMA",
+  "a": "Toplumsal Olaylara Müdahale Aracı",
+  "n": "TR · güvenlik"
+ },
+ {
+  "k": "TOML",
+  "a": "Tom's Obvious, Minimal Language — yapılandırma dosyası biçimi",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "TOPSIS",
+  "a": "Technique for Order of Preference by Similarity to Ideal Solution — çok ölçütlü karar yöntemi",
+  "n": "EN · mühendislik"
+ },
+ {
+  "k": "TORCH",
+  "a": "Toxoplasmosis, Other, Rubella, Cytomegalovirus, Herpes — gebelik enfeksiyon taraması",
+  "n": "EN · tıp"
+ },
+ {
+  "k": "TOTP",
+  "a": "Time-based One-Time Password — zamana dayalı tek kullanımlık şifre",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "TPAO",
+  "a": "Türkiye Petrolleri Anonim Ortaklığı",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "tRNA",
+  "a": "transfer RNA — taşıyıcı RNA",
+  "n": "EN · bilim"
+ },
+ {
+  "k": "TRNC",
+  "a": "Turkish Republic of Northern Cyprus — KKTC",
+  "n": "EN · ülke"
+ },
+ {
+  "k": "TSPB",
+  "a": "Türkiye Sermaye Piyasaları Birliği",
+  "n": "TR · ekonomi"
+ },
+ {
+  "k": "TSSB",
+  "a": "Travma Sonrası Stres Bozukluğu",
+  "n": "TR · tıp"
+ },
+ {
+  "k": "TTYL",
+  "a": "Talk To You Later — sonra konuşuruz",
+  "n": "EN · sohbet"
+ },
+ {
+  "k": "TUSAŞ",
+  "a": "Türk Havacılık ve Uzay Sanayii Anonim Şirketi",
+  "n": "TR · şirket"
+ },
+ {
+  "k": "TZOB",
+  "a": "Türkiye Ziraat Odaları Birliği",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "TÖMER",
+  "a": "Türkçe Öğretim Merkezi",
+  "n": "TR · eğitim"
+ },
+ {
+  "k": "TÜBA",
+  "a": "Türkiye Bilimler Akademisi",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "TÜBİTAK",
+  "a": "Türkiye Bilimsel ve Teknolojik Araştırma Kurumu",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "TÜDEMSAŞ",
+  "a": "Türkiye Demiryolu Makinaları Sanayii Anonim Şirketi",
+  "n": "TR · şirket"
+ },
+ {
+  "k": "TÜFE",
+  "a": "Tüketici Fiyat Endeksi",
+  "n": "TR · ekonomi"
+ },
+ {
+  "k": "TÜGVA",
+  "a": "Türkiye Gençlik Vakfı",
+  "n": "TR · vakıf"
+ },
+ {
+  "k": "TÜLOMSAŞ",
+  "a": "Türkiye Lokomotif ve Motor Sanayii Anonim Şirketi",
+  "n": "TR · şirket"
+ },
+ {
+  "k": "TÜPRAŞ",
+  "a": "Türkiye Petrol Rafinerileri Anonim Şirketi",
+  "n": "TR · şirket"
+ },
+ {
+  "k": "TÜRASAŞ",
+  "a": "Türkiye Raylı Sistem Araçları Sanayii Anonim Şirketi",
+  "n": "TR · şirket"
+ },
+ {
+  "k": "TÜRGEV",
+  "a": "Türkiye Gençlik ve Eğitime Hizmet Vakfı",
+  "n": "TR · vakıf"
+ },
+ {
+  "k": "TÜRK-İŞ",
+  "a": "Türkiye İşçi Sendikaları Konfederasyonu",
+  "n": "TR · sendika"
+ },
+ {
+  "k": "TÜRKAK",
+  "a": "Türk Akreditasyon Kurumu",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "TÜRKPATENT",
+  "a": "Türk Patent ve Marka Kurumu",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "TÜRMOB",
+  "a": "Türkiye Serbest Muhasebeci Mali Müşavirler ve Yeminli Mali Müşavirler Odaları Birliği",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "TÜRSAB",
+  "a": "Türkiye Seyahat Acentaları Birliği",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "TÜSEB",
+  "a": "Türkiye Sağlık Enstitüleri Başkanlığı",
+  "n": "TR · tıp"
+ },
+ {
+  "k": "TÜSİAD",
+  "a": "Türk Sanayicileri ve İş İnsanları Derneği",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "TÜVASAŞ",
+  "a": "Türkiye Vagon Sanayii Anonim Şirketi",
+  "n": "TR · şirket"
+ },
+ {
+  "k": "TÜİK",
+  "a": "Türkiye İstatistik Kurumu",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "TİGEM",
+  "a": "Tarım İşletmeleri Genel Müdürlüğü",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "TİHA",
+  "a": "Taarruzi İnsansız Hava Aracı",
+  "n": "TR · askeri"
+ },
+ {
+  "k": "TİKA",
+  "a": "Türk İşbirliği ve Koordinasyon Ajansı Başkanlığı",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "TİSK",
+  "a": "Türkiye İşveren Sendikaları Konfederasyonu",
+  "n": "TR · sendika"
+ },
+ {
+  "k": "TİTCK",
+  "a": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+  "n": "TR · tıp"
+ },
+ {
+  "k": "UART",
+  "a": "Universal Asynchronous Receiver-Transmitter — seri haberleşme birimi",
+  "n": "EN · elektronik"
+ },
+ {
+  "k": "UCAV",
+  "a": "Unmanned Combat Aerial Vehicle — SİHA",
+  "n": "EN · askeri"
+ },
+ {
+  "k": "UCLA",
+  "a": "University of California, Los Angeles — Kaliforniya Üniversitesi Los Angeles",
+  "n": "EN · eğitim"
+ },
+ {
+  "k": "UEFA",
+  "a": "Union of European Football Associations — Avrupa Futbol Federasyonları Birliği",
+  "n": "EN · spor"
+ },
+ {
+  "k": "UEFI",
+  "a": "Unified Extensible Firmware Interface — birleşik genişletilebilir yazılım arayüzü",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "UETS",
+  "a": "Ulusal Elektronik Tebligat Sistemi",
+  "n": "TR · bilişim"
+ },
+ {
+  "k": "UFRS",
+  "a": "Uluslararası Finansal Raporlama Standartları",
+  "n": "TR · ekonomi"
+ },
+ {
+  "k": "ULAKBİM",
+  "a": "Ulusal Akademik Ağ ve Bilgi Merkezi",
+  "n": "TR · bilim"
+ },
+ {
+  "k": "UMTS",
+  "a": "Universal Mobile Telecommunications System — 3G mobil sistem",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "UNAIDS",
+  "a": "Joint United Nations Programme on HIV/AIDS — BM HIV/AIDS Ortak Programı",
+  "n": "EN · örgüt"
+ },
+ {
+  "k": "UNCLOS",
+  "a": "United Nations Convention on the Law of the Sea — BM Deniz Hukuku Sözleşmesi",
+  "n": "EN · hukuk"
+ },
+ {
+  "k": "UNCTAD",
+  "a": "United Nations Conference on Trade and Development — BM Ticaret ve Kalkınma Konferansı",
+  "n": "EN · örgüt"
+ },
+ {
+  "k": "UNDP",
+  "a": "United Nations Development Programme — BM Kalkınma Programı",
+  "n": "EN · örgüt"
+ },
+ {
+  "k": "UNEP",
+  "a": "United Nations Environment Programme — BM Çevre Programı",
+  "n": "EN · örgüt"
+ },
+ {
+  "k": "UNESCO",
+  "a": "United Nations Educational, Scientific and Cultural Organization — BM Eğitim, Bilim ve Kültür Örgütü",
+  "n": "EN · örgüt"
+ },
+ {
+  "k": "UNFCCC",
+  "a": "United Nations Framework Convention on Climate Change — BM İklim Değişikliği Çerçeve Sözleşmesi",
+  "n": "EN · örgüt"
+ },
+ {
+  "k": "UNFICYP",
+  "a": "United Nations Peacekeeping Force in Cyprus — BM Kıbrıs Barış Gücü",
+  "n": "EN · örgüt"
+ },
+ {
+  "k": "UNFPA",
+  "a": "United Nations Population Fund — BM Nüfus Fonu",
+  "n": "EN · örgüt"
+ },
+ {
+  "k": "UNGA",
+  "a": "United Nations General Assembly — BM Genel Kurulu",
+  "n": "EN · örgüt"
+ },
+ {
+  "k": "UNHCR",
+  "a": "United Nations High Commissioner for Refugees — BM Mülteciler Yüksek Komiserliği",
+  "n": "EN · örgüt"
+ },
+ {
+  "k": "UNHRC",
+  "a": "United Nations Human Rights Council — BM İnsan Hakları Konseyi",
+  "n": "EN · örgüt"
+ },
+ {
+  "k": "UNICEF",
+  "a": "United Nations International Children's Emergency Fund — BM Çocuklara Yardım Fonu",
+  "n": "EN · örgüt"
+ },
+ {
+  "k": "UNIDO",
+  "a": "United Nations Industrial Development Organization — BM Sınai Kalkınma Örgütü",
+  "n": "EN · örgüt"
+ },
+ {
+  "k": "UNIFIL",
+  "a": "United Nations Interim Force in Lebanon — BM Lübnan Geçici Görev Gücü",
+  "n": "EN · örgüt"
+ },
+ {
+  "k": "UNIVAC",
+  "a": "Universal Automatic Computer — erken ticari bilgisayar",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "UNODC",
+  "a": "United Nations Office on Drugs and Crime — BM Uyuşturucu ve Suç Ofisi",
+  "n": "EN · örgüt"
+ },
+ {
+  "k": "UNRWA",
+  "a": "United Nations Relief and Works Agency for Palestine Refugees in the Near East — BM Filistinli Mültecilere Yardım Ajansı",
+  "n": "EN · örgüt"
+ },
+ {
+  "k": "UNSC",
+  "a": "United Nations Security Council — BM Güvenlik Konseyi",
+  "n": "EN · örgüt"
+ },
+ {
+  "k": "UNWTO",
+  "a": "World Tourism Organization — Dünya Turizm Örgütü",
+  "n": "EN · örgüt"
+ },
+ {
+  "k": "USAID",
+  "a": "United States Agency for International Development — ABD Uluslararası Kalkınma Ajansı",
+  "n": "EN · kurum"
+ },
+ {
+  "k": "USMCA",
+  "a": "United States–Mexico–Canada Agreement — ABD-Meksika-Kanada Anlaşması",
+  "n": "EN · ekonomi"
+ },
+ {
+  "k": "USOM",
+  "a": "Ulusal Siber Olaylara Müdahale Merkezi",
+  "n": "TR · bilişim"
+ },
+ {
+  "k": "USPS",
+  "a": "United States Postal Service — ABD Posta Servisi",
+  "n": "EN · kurum"
+ },
+ {
+  "k": "USSR",
+  "a": "Union of Soviet Socialist Republics — SSCB",
+  "n": "EN · tarih"
+ },
+ {
+  "k": "UUID",
+  "a": "Universally Unique Identifier — evrensel benzersiz kimlik",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "UYAP",
+  "a": "Ulusal Yargı Ağı Projesi",
+  "n": "TR · bilişim"
+ },
+ {
+  "k": "VDSL",
+  "a": "Very High-Speed Digital Subscriber Line — çok yüksek hızlı DSL",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "VLAN",
+  "a": "Virtual Local Area Network — sanal yerel ağ",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "VLSI",
+  "a": "Very Large-Scale Integration — çok büyük ölçekli tümleştirme",
+  "n": "EN · elektronik"
+ },
+ {
+  "k": "VoIP",
+  "a": "Voice over Internet Protocol — internet üzerinden ses",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "VRAM",
+  "a": "Video Random-Access Memory — ekran kartı belleği",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "VTOL",
+  "a": "Vertical Take-Off and Landing — dikey kalkış ve iniş",
+  "n": "EN · havacılık"
+ },
+ {
+  "k": "VİOP",
+  "a": "Vadeli İşlem ve Opsiyon Piyasası",
+  "n": "TR · ekonomi"
+ },
+ {
+  "k": "WACC",
+  "a": "Weighted Average Cost of Capital — ağırlıklı ortalama sermaye maliyeti",
+  "n": "EN · ekonomi"
+ },
+ {
+  "k": "WADA",
+  "a": "World Anti-Doping Agency — Dünya Doping ile Mücadele Ajansı",
+  "n": "EN · spor"
+ },
+ {
+  "k": "WAMY",
+  "a": "World Assembly of Muslim Youth — Dünya Müslüman Gençler Asamblesi",
+  "n": "EN · İslam"
+ },
+ {
+  "k": "Wasm",
+  "a": "WebAssembly — web için ikili komut biçimi",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "WASP",
+  "a": "White Anglo-Saxon Protestant — beyaz Anglo-Sakson Protestan",
+  "n": "EN · toplum"
+ },
+ {
+  "k": "WiMAX",
+  "a": "Worldwide Interoperability for Microwave Access — kablosuz geniş bant",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "WIMP",
+  "a": "Weakly Interacting Massive Particle — zayıf etkileşimli kütleli parçacık",
+  "n": "EN · bilim"
+ },
+ {
+  "k": "WINE",
+  "a": "Wine Is Not an Emulator — Windows uyumluluk katmanı",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "WIPO",
+  "a": "World Intellectual Property Organization — Dünya Fikrî Mülkiyet Örgütü",
+  "n": "EN · örgüt"
+ },
+ {
+  "k": "WLAN",
+  "a": "Wireless Local Area Network — kablosuz yerel ağ",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "WMAP",
+  "a": "Wilkinson Microwave Anisotropy Probe — Wilkinson Mikrodalga Anizotropi Sondası",
+  "n": "EN · uzay"
+ },
+ {
+  "k": "WNBA",
+  "a": "Women's National Basketball Association — ABD Kadın Basketbol Ligi",
+  "n": "EN · spor"
+ },
+ {
+  "k": "WSDL",
+  "a": "Web Services Description Language — web servisi tanım dili",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "WYSIWYG",
+  "a": "What You See Is What You Get — ne görürsen onu alırsın",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "XHTML",
+  "a": "Extensible HyperText Markup Language — genişletilebilir HTML",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "XMPP",
+  "a": "Extensible Messaging and Presence Protocol — anlık mesajlaşma protokolü",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "XSLT",
+  "a": "Extensible Stylesheet Language Transformations — XML dönüştürme dili",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "YAGNI",
+  "a": "You Aren't Gonna Need It — ihtiyaç olmadan ekleme ilkesi",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "YAML",
+  "a": "YAML Ain't Markup Language — veri serileştirme biçimi",
+  "n": "EN · bilişim"
+ },
+ {
+  "k": "YDUS",
+  "a": "Yan Dal Uzmanlık Sınavı",
+  "n": "TR · sınav"
+ },
+ {
+  "k": "YOLO",
+  "a": "You Only Live Once — insan bir kere yaşar",
+  "n": "EN · sohbet"
+ },
+ {
+  "k": "YÖKDİL",
+  "a": "Yükseköğretim Kurumları Yabancı Dil Sınavı",
+  "n": "TR · sınav"
+ },
+ {
+  "k": "YİÜFE",
+  "a": "Yurt İçi Üretici Fiyat Endeksi",
+  "n": "TR · ekonomi"
+ },
+ {
+  "k": "ZBEÜ",
+  "a": "Zonguldak Bülent Ecevit Üniversitesi",
+  "n": "TR · eğitim"
+ },
+ {
+  "k": "ÇAYKUR",
+  "a": "Çay İşletmeleri Genel Müdürlüğü",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "ÇOMÜ",
+  "a": "Çanakkale Onsekiz Mart Üniversitesi",
+  "n": "TR · eğitim"
+ },
+ {
+  "k": "ÇYDD",
+  "a": "Çağdaş Yaşamı Destekleme Derneği",
+  "n": "TR · dernek"
+ },
+ {
+  "k": "ÖABT",
+  "a": "Öğretmenlik Alan Bilgisi Testi",
+  "n": "TR · sınav"
+ },
+ {
+  "k": "ÖSYM",
+  "a": "Ölçme, Seçme ve Yerleştirme Merkezi",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "ÖSYS",
+  "a": "Öğrenci Seçme ve Yerleştirme Sistemi",
+  "n": "TR · sınav"
+ },
+ {
+  "k": "İETT",
+  "a": "İstanbul Elektrik Tramvay ve Tünel İşletmeleri",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "İGDAŞ",
+  "a": "İstanbul Gaz Dağıtım Anonim Şirketi",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "İGEME",
+  "a": "İhracatı Geliştirme Etüd Merkezi",
+  "n": "TR · ekonomi"
+ },
+ {
+  "k": "İKSV",
+  "a": "İstanbul Kültür Sanat Vakfı",
+  "n": "TR · vakıf"
+ },
+ {
+  "k": "İMKB",
+  "a": "İstanbul Menkul Kıymetler Borsası",
+  "n": "TR · ekonomi"
+ },
+ {
+  "k": "İSAM",
+  "a": "İslâm Araştırmaları Merkezi (TDV)",
+  "n": "TR · İslam"
+ },
+ {
+  "k": "İSDEMİR",
+  "a": "İskenderun Demir ve Çelik",
+  "n": "TR · şirket"
+ },
+ {
+  "k": "İSEDAK",
+  "a": "İslam İşbirliği Teşkilatı Ekonomik ve Ticari İşbirliği Daimi Komitesi",
+  "n": "TR · İslam"
+ },
+ {
+  "k": "İSKİ",
+  "a": "İstanbul Su ve Kanalizasyon İdaresi",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "İSTE",
+  "a": "İskenderun Teknik Üniversitesi",
+  "n": "TR · eğitim"
+ },
+ {
+  "k": "İYTE",
+  "a": "İzmir Yüksek Teknoloji Enstitüsü",
+  "n": "TR · eğitim"
+ },
+ {
+  "k": "İYUK",
+  "a": "İdari Yargılama Usulü Kanunu",
+  "n": "TR · hukuk"
+ },
+ {
+  "k": "İYÖS",
+  "a": "İdari Yargı Ön Sınavı",
+  "n": "TR · sınav"
+ },
+ {
+  "k": "İZSU",
+  "a": "İzmir Su ve Kanalizasyon İdaresi",
+  "n": "TR · kurum"
+ },
+ {
+  "k": "İŞKUR",
+  "a": "Türkiye İş Kurumu",
+  "n": "TR · kurum"
+ }
+]

@@ -1,0 +1,4381 @@
+[
+ {
+  "k": "😀",
+  "a": "sırıtan yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "gülümseme",
+   "mutlu",
+   "grinning"
+  ]
+ },
+ {
+  "k": "😃",
+  "a": "kocaman gülen yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "mutlu",
+   "smile"
+  ]
+ },
+ {
+  "k": "😄",
+  "a": "gözleri gülen yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "neşe",
+   "smile"
+  ]
+ },
+ {
+  "k": "😁",
+  "a": "dişlerini gösteren yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "sırıtma",
+   "grin"
+  ]
+ },
+ {
+  "k": "😆",
+  "a": "kahkaha atan yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "gülme",
+   "laughing"
+  ]
+ },
+ {
+  "k": "😅",
+  "a": "terleyerek gülen yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "ter",
+   "sweat smile"
+  ]
+ },
+ {
+  "k": "🤣",
+  "a": "yerlere yatarak gülen yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "kahkaha",
+   "rofl"
+  ]
+ },
+ {
+  "k": "😂",
+  "a": "sevinç gözyaşları",
+  "n": "emoji · yüz",
+  "al": [
+   "gülmekten ağlamak",
+   "joy"
+  ]
+ },
+ {
+  "k": "🙂",
+  "a": "hafif gülümseyen yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "gülümseme",
+   "slight smile"
+  ]
+ },
+ {
+  "k": "🙃",
+  "a": "ters yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "ironi",
+   "upside down"
+  ]
+ },
+ {
+  "k": "😉",
+  "a": "göz kırpan yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "göz kırpma",
+   "wink"
+  ]
+ },
+ {
+  "k": "😊",
+  "a": "utangaç gülümseme",
+  "n": "emoji · yüz",
+  "al": [
+   "mutlu",
+   "blush"
+  ]
+ },
+ {
+  "k": "😇",
+  "a": "haleli yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "melek",
+   "masum",
+   "innocent"
+  ]
+ },
+ {
+  "k": "🥰",
+  "a": "kalpli yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "sevgi",
+   "aşk",
+   "smiling hearts"
+  ]
+ },
+ {
+  "k": "😍",
+  "a": "kalp gözlü yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "aşık",
+   "heart eyes"
+  ]
+ },
+ {
+  "k": "🤩",
+  "a": "yıldız gözlü yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "hayran",
+   "star struck"
+  ]
+ },
+ {
+  "k": "😘",
+  "a": "öpücük gönderen yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "öpücük",
+   "kiss"
+  ]
+ },
+ {
+  "k": "😋",
+  "a": "lezzetli yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "yemek",
+   "yum"
+  ]
+ },
+ {
+  "k": "😛",
+  "a": "dil çıkaran yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "dil",
+   "tongue"
+  ]
+ },
+ {
+  "k": "😜",
+  "a": "göz kırpıp dil çıkaran yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "şaka",
+   "wink tongue"
+  ]
+ },
+ {
+  "k": "🤪",
+  "a": "çılgın yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "deli",
+   "zany"
+  ]
+ },
+ {
+  "k": "🤑",
+  "a": "para ağızlı yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "para",
+   "money"
+  ]
+ },
+ {
+  "k": "🤗",
+  "a": "sarılan yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "kucaklama",
+   "hug"
+  ]
+ },
+ {
+  "k": "🤭",
+  "a": "ağzını kapatan yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "kıkırdama",
+   "hand over mouth"
+  ]
+ },
+ {
+  "k": "🤫",
+  "a": "sus işareti yapan yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "sessiz",
+   "shush"
+  ]
+ },
+ {
+  "k": "🤔",
+  "a": "düşünen yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "düşünce",
+   "thinking"
+  ]
+ },
+ {
+  "k": "🤐",
+  "a": "ağzı fermuarlı yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "sır",
+   "zipper"
+  ]
+ },
+ {
+  "k": "🤨",
+  "a": "kaşını kaldıran yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "şüphe",
+   "raised eyebrow"
+  ]
+ },
+ {
+  "k": "😐",
+  "a": "ifadesiz yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "nötr",
+   "neutral"
+  ]
+ },
+ {
+  "k": "😑",
+  "a": "duygusuz yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "expressionless"
+  ]
+ },
+ {
+  "k": "😶",
+  "a": "ağzı olmayan yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "suskun",
+   "no mouth"
+  ]
+ },
+ {
+  "k": "😏",
+  "a": "sinsi gülümseme",
+  "n": "emoji · yüz",
+  "al": [
+   "smirk"
+  ]
+ },
+ {
+  "k": "😒",
+  "a": "memnuniyetsiz yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "unamused"
+  ]
+ },
+ {
+  "k": "🙄",
+  "a": "göz deviren yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "bıkkın",
+   "eye roll"
+  ]
+ },
+ {
+  "k": "😬",
+  "a": "dişlerini sıkan yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "gergin",
+   "grimace"
+  ]
+ },
+ {
+  "k": "😌",
+  "a": "rahatlamış yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "huzur",
+   "relieved"
+  ]
+ },
+ {
+  "k": "😔",
+  "a": "dalgın yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "üzgün",
+   "pensive"
+  ]
+ },
+ {
+  "k": "😪",
+  "a": "uykulu yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "uyku",
+   "sleepy"
+  ]
+ },
+ {
+  "k": "🤤",
+  "a": "salyası akan yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "drool"
+  ]
+ },
+ {
+  "k": "😴",
+  "a": "uyuyan yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "uyku",
+   "sleeping"
+  ]
+ },
+ {
+  "k": "😷",
+  "a": "maskeli yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "hasta",
+   "mask"
+  ]
+ },
+ {
+  "k": "🤒",
+  "a": "ateşi olan yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "hasta",
+   "thermometer"
+  ]
+ },
+ {
+  "k": "🤕",
+  "a": "başı sargılı yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "yaralı",
+   "bandage"
+  ]
+ },
+ {
+  "k": "🤢",
+  "a": "midesi bulanan yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "mide bulantısı",
+   "nauseated"
+  ]
+ },
+ {
+  "k": "🤮",
+  "a": "kusan yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "vomit"
+  ]
+ },
+ {
+  "k": "🤧",
+  "a": "hapşıran yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "nezle",
+   "sneeze"
+  ]
+ },
+ {
+  "k": "🥵",
+  "a": "sıcaktan bunalmış yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "sıcak",
+   "hot"
+  ]
+ },
+ {
+  "k": "🥶",
+  "a": "üşüyen yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "soğuk",
+   "cold"
+  ]
+ },
+ {
+  "k": "🥴",
+  "a": "sersemlemiş yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "woozy"
+  ]
+ },
+ {
+  "k": "😵",
+  "a": "başı dönen yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "dizzy"
+  ]
+ },
+ {
+  "k": "🤯",
+  "a": "beyni patlayan yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "şok",
+   "mind blown"
+  ]
+ },
+ {
+  "k": "🤠",
+  "a": "kovboy şapkalı yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "kovboy",
+   "cowboy"
+  ]
+ },
+ {
+  "k": "🥳",
+  "a": "parti yüzü",
+  "n": "emoji · yüz",
+  "al": [
+   "kutlama",
+   "party"
+  ]
+ },
+ {
+  "k": "😎",
+  "a": "güneş gözlüklü yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "havalı",
+   "cool"
+  ]
+ },
+ {
+  "k": "🤓",
+  "a": "inek öğrenci yüzü",
+  "n": "emoji · yüz",
+  "al": [
+   "gözlük",
+   "nerd"
+  ]
+ },
+ {
+  "k": "🧐",
+  "a": "monokllü yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "inceleme",
+   "monocle"
+  ]
+ },
+ {
+  "k": "😕",
+  "a": "şaşkın yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "kafası karışık",
+   "confused"
+  ]
+ },
+ {
+  "k": "😟",
+  "a": "endişeli yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "kaygı",
+   "worried"
+  ]
+ },
+ {
+  "k": "🙁",
+  "a": "hafif asık yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "üzgün",
+   "frown"
+  ]
+ },
+ {
+  "k": "😮",
+  "a": "ağzı açık yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "hayret",
+   "open mouth"
+  ]
+ },
+ {
+  "k": "😲",
+  "a": "şaşırmış yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "astonished"
+  ]
+ },
+ {
+  "k": "😳",
+  "a": "kızarmış yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "utanç",
+   "flushed"
+  ]
+ },
+ {
+  "k": "🥺",
+  "a": "yalvaran yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "rica",
+   "pleading"
+  ]
+ },
+ {
+  "k": "😦",
+  "a": "kaşları çatık ağzı açık yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "frowning"
+  ]
+ },
+ {
+  "k": "😨",
+  "a": "korkmuş yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "korku",
+   "fearful"
+  ]
+ },
+ {
+  "k": "😰",
+  "a": "kaygılı terleyen yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "anxious"
+  ]
+ },
+ {
+  "k": "😥",
+  "a": "üzgün ama rahatlamış yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "sad relieved"
+  ]
+ },
+ {
+  "k": "😢",
+  "a": "ağlayan yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "gözyaşı",
+   "cry"
+  ]
+ },
+ {
+  "k": "😭",
+  "a": "hüngür hüngür ağlayan yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "ağlamak",
+   "sob"
+  ]
+ },
+ {
+  "k": "😱",
+  "a": "korkudan çığlık atan yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "çığlık",
+   "scream"
+  ]
+ },
+ {
+  "k": "😖",
+  "a": "şaşkın ve perişan yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "confounded"
+  ]
+ },
+ {
+  "k": "😣",
+  "a": "azim gösteren yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "persevere"
+  ]
+ },
+ {
+  "k": "😞",
+  "a": "hayal kırıklığına uğramış yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "disappointed"
+  ]
+ },
+ {
+  "k": "😓",
+  "a": "soğuk terli yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "sweat"
+  ]
+ },
+ {
+  "k": "😩",
+  "a": "bitkin yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "yorgun",
+   "weary"
+  ]
+ },
+ {
+  "k": "😫",
+  "a": "yorgun yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "tired"
+  ]
+ },
+ {
+  "k": "🥱",
+  "a": "esneyen yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "esneme",
+   "yawn"
+  ]
+ },
+ {
+  "k": "😤",
+  "a": "burnundan soluyan yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "hırs",
+   "triumph"
+  ]
+ },
+ {
+  "k": "😡",
+  "a": "öfkeli yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "kızgın",
+   "pouting"
+  ]
+ },
+ {
+  "k": "😠",
+  "a": "kızgın yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "angry"
+  ]
+ },
+ {
+  "k": "🤬",
+  "a": "küfreden yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "cursing"
+  ]
+ },
+ {
+  "k": "😈",
+  "a": "boynuzlu gülen yüz",
+  "n": "emoji · yüz",
+  "al": [
+   "şeytan",
+   "devil"
+  ]
+ },
+ {
+  "k": "💀",
+  "a": "kafatası",
+  "n": "emoji · yüz",
+  "al": [
+   "ölüm",
+   "skull"
+  ]
+ },
+ {
+  "k": "💩",
+  "a": "kaka",
+  "n": "emoji · yüz",
+  "al": [
+   "poop"
+  ]
+ },
+ {
+  "k": "🤡",
+  "a": "palyaço",
+  "n": "emoji · yüz",
+  "al": [
+   "clown"
+  ]
+ },
+ {
+  "k": "👻",
+  "a": "hayalet",
+  "n": "emoji · yüz",
+  "al": [
+   "ghost"
+  ]
+ },
+ {
+  "k": "👽",
+  "a": "uzaylı",
+  "n": "emoji · yüz",
+  "al": [
+   "alien"
+  ]
+ },
+ {
+  "k": "🤖",
+  "a": "robot",
+  "n": "emoji · yüz",
+  "al": [
+   "robot"
+  ]
+ },
+ {
+  "k": "😺",
+  "a": "gülen kedi",
+  "n": "emoji · yüz",
+  "al": [
+   "kedi",
+   "cat"
+  ]
+ },
+ {
+  "k": "👋",
+  "a": "el sallamak",
+  "n": "emoji · el",
+  "al": [
+   "merhaba",
+   "hoşça kal",
+   "wave"
+  ]
+ },
+ {
+  "k": "🤚",
+  "a": "kaldırılmış elin sırtı",
+  "n": "emoji · el",
+  "al": [
+   "raised back of hand"
+  ]
+ },
+ {
+  "k": "✋",
+  "a": "kaldırılmış el",
+  "n": "emoji · el",
+  "al": [
+   "dur",
+   "raised hand"
+  ]
+ },
+ {
+  "k": "🖐️",
+  "a": "parmakları açık el",
+  "n": "emoji · el",
+  "al": [
+   "beş",
+   "hand splayed",
+   "🖐"
+  ]
+ },
+ {
+  "k": "👌",
+  "a": "tamam işareti",
+  "n": "emoji · el",
+  "al": [
+   "ok",
+   "okay"
+  ]
+ },
+ {
+  "k": "🤌",
+  "a": "parmak uçları birleşik el",
+  "n": "emoji · el",
+  "al": [
+   "ne yani",
+   "pinched fingers"
+  ]
+ },
+ {
+  "k": "✌️",
+  "a": "zafer işareti",
+  "n": "emoji · el",
+  "al": [
+   "barış",
+   "victory",
+   "peace",
+   "✌"
+  ]
+ },
+ {
+  "k": "🤞",
+  "a": "çaprazlanmış parmaklar",
+  "n": "emoji · el",
+  "al": [
+   "şans",
+   "dilek",
+   "fingers crossed"
+  ]
+ },
+ {
+  "k": "🤟",
+  "a": "seni seviyorum işareti",
+  "n": "emoji · el",
+  "al": [
+   "love you gesture"
+  ]
+ },
+ {
+  "k": "🤘",
+  "a": "boynuz işareti",
+  "n": "emoji · el",
+  "al": [
+   "rock",
+   "horns"
+  ]
+ },
+ {
+  "k": "🤙",
+  "a": "beni ara işareti",
+  "n": "emoji · el",
+  "al": [
+   "call me"
+  ]
+ },
+ {
+  "k": "👈",
+  "a": "sola işaret eden el",
+  "n": "emoji · el",
+  "al": [
+   "sol",
+   "left"
+  ]
+ },
+ {
+  "k": "👉",
+  "a": "sağa işaret eden el",
+  "n": "emoji · el",
+  "al": [
+   "sağ",
+   "right"
+  ]
+ },
+ {
+  "k": "👆",
+  "a": "yukarı işaret eden el",
+  "n": "emoji · el",
+  "al": [
+   "yukarı",
+   "up"
+  ]
+ },
+ {
+  "k": "👇",
+  "a": "aşağı işaret eden el",
+  "n": "emoji · el",
+  "al": [
+   "aşağı",
+   "down"
+  ]
+ },
+ {
+  "k": "☝️",
+  "a": "işaret parmağı yukarı",
+  "n": "emoji · el",
+  "al": [
+   "bir",
+   "tevhid parmağı",
+   "index up",
+   "☝"
+  ]
+ },
+ {
+  "k": "👍",
+  "a": "başparmak yukarı",
+  "n": "emoji · el",
+  "al": [
+   "beğen",
+   "onay",
+   "like",
+   "thumbs up"
+  ]
+ },
+ {
+  "k": "👎",
+  "a": "başparmak aşağı",
+  "n": "emoji · el",
+  "al": [
+   "beğenmeme",
+   "dislike",
+   "thumbs down"
+  ]
+ },
+ {
+  "k": "✊",
+  "a": "kaldırılmış yumruk",
+  "n": "emoji · el",
+  "al": [
+   "direniş",
+   "fist"
+  ]
+ },
+ {
+  "k": "👊",
+  "a": "yumruk",
+  "n": "emoji · el",
+  "al": [
+   "fist bump",
+   "punch"
+  ]
+ },
+ {
+  "k": "👏",
+  "a": "alkışlayan eller",
+  "n": "emoji · el",
+  "al": [
+   "alkış",
+   "bravo",
+   "clap"
+  ]
+ },
+ {
+  "k": "🙌",
+  "a": "havaya kaldırılmış eller",
+  "n": "emoji · el",
+  "al": [
+   "kutlama",
+   "raising hands"
+  ]
+ },
+ {
+  "k": "👐",
+  "a": "açık eller",
+  "n": "emoji · el",
+  "al": [
+   "open hands"
+  ]
+ },
+ {
+  "k": "🤲",
+  "a": "avuçları yukarı birleşik eller",
+  "n": "emoji · el",
+  "al": [
+   "dua",
+   "duâ eden eller",
+   "palms up"
+  ]
+ },
+ {
+  "k": "🤝",
+  "a": "tokalaşma",
+  "n": "emoji · el",
+  "al": [
+   "anlaşma",
+   "handshake"
+  ]
+ },
+ {
+  "k": "🙏",
+  "a": "birleştirilmiş eller",
+  "n": "emoji · el",
+  "al": [
+   "dua",
+   "lütfen",
+   "teşekkürler",
+   "pray"
+  ]
+ },
+ {
+  "k": "✍️",
+  "a": "yazan el",
+  "n": "emoji · el",
+  "al": [
+   "yazmak",
+   "writing",
+   "✍"
+  ]
+ },
+ {
+  "k": "💅",
+  "a": "oje",
+  "n": "emoji · el",
+  "al": [
+   "manikür",
+   "nail polish"
+  ]
+ },
+ {
+  "k": "💪",
+  "a": "pazı",
+  "n": "emoji · el",
+  "al": [
+   "güç",
+   "kas",
+   "muscle"
+  ]
+ },
+ {
+  "k": "🧠",
+  "a": "beyin",
+  "n": "emoji · el",
+  "al": [
+   "akıl",
+   "zekâ",
+   "brain"
+  ]
+ },
+ {
+  "k": "👀",
+  "a": "gözler",
+  "n": "emoji · el",
+  "al": [
+   "bakmak",
+   "eyes"
+  ]
+ },
+ {
+  "k": "👁️",
+  "a": "göz",
+  "n": "emoji · el",
+  "al": [
+   "eye",
+   "👁"
+  ]
+ },
+ {
+  "k": "👂",
+  "a": "kulak",
+  "n": "emoji · el",
+  "al": [
+   "duymak",
+   "ear"
+  ]
+ },
+ {
+  "k": "👃",
+  "a": "burun",
+  "n": "emoji · el",
+  "al": [
+   "koku",
+   "nose"
+  ]
+ },
+ {
+  "k": "👄",
+  "a": "ağız",
+  "n": "emoji · el",
+  "al": [
+   "dudak",
+   "mouth"
+  ]
+ },
+ {
+  "k": "🦶",
+  "a": "ayak",
+  "n": "emoji · el",
+  "al": [
+   "foot"
+  ]
+ },
+ {
+  "k": "❤️",
+  "a": "kırmızı kalp",
+  "n": "emoji · kalp",
+  "al": [
+   "aşk",
+   "sevgi",
+   "red heart",
+   "❤"
+  ]
+ },
+ {
+  "k": "🧡",
+  "a": "turuncu kalp",
+  "n": "emoji · kalp",
+  "al": [
+   "orange heart"
+  ]
+ },
+ {
+  "k": "💛",
+  "a": "sarı kalp",
+  "n": "emoji · kalp",
+  "al": [
+   "yellow heart"
+  ]
+ },
+ {
+  "k": "💚",
+  "a": "yeşil kalp",
+  "n": "emoji · kalp",
+  "al": [
+   "green heart"
+  ]
+ },
+ {
+  "k": "💙",
+  "a": "mavi kalp",
+  "n": "emoji · kalp",
+  "al": [
+   "blue heart"
+  ]
+ },
+ {
+  "k": "💜",
+  "a": "mor kalp",
+  "n": "emoji · kalp",
+  "al": [
+   "purple heart"
+  ]
+ },
+ {
+  "k": "🖤",
+  "a": "siyah kalp",
+  "n": "emoji · kalp",
+  "al": [
+   "black heart"
+  ]
+ },
+ {
+  "k": "🤍",
+  "a": "beyaz kalp",
+  "n": "emoji · kalp",
+  "al": [
+   "white heart"
+  ]
+ },
+ {
+  "k": "🤎",
+  "a": "kahverengi kalp",
+  "n": "emoji · kalp",
+  "al": [
+   "brown heart"
+  ]
+ },
+ {
+  "k": "💔",
+  "a": "kırık kalp",
+  "n": "emoji · kalp",
+  "al": [
+   "ayrılık",
+   "broken heart"
+  ]
+ },
+ {
+  "k": "❣️",
+  "a": "ünlem kalp",
+  "n": "emoji · kalp",
+  "al": [
+   "heart exclamation",
+   "❣"
+  ]
+ },
+ {
+  "k": "💕",
+  "a": "iki kalp",
+  "n": "emoji · kalp",
+  "al": [
+   "two hearts"
+  ]
+ },
+ {
+  "k": "💞",
+  "a": "dönen kalpler",
+  "n": "emoji · kalp",
+  "al": [
+   "revolving hearts"
+  ]
+ },
+ {
+  "k": "💓",
+  "a": "atan kalp",
+  "n": "emoji · kalp",
+  "al": [
+   "beating heart"
+  ]
+ },
+ {
+  "k": "💗",
+  "a": "büyüyen kalp",
+  "n": "emoji · kalp",
+  "al": [
+   "growing heart"
+  ]
+ },
+ {
+  "k": "💖",
+  "a": "parlayan kalp",
+  "n": "emoji · kalp",
+  "al": [
+   "sparkling heart"
+  ]
+ },
+ {
+  "k": "💘",
+  "a": "oklu kalp",
+  "n": "emoji · kalp",
+  "al": [
+   "aşk oku",
+   "cupid"
+  ]
+ },
+ {
+  "k": "💝",
+  "a": "kurdeleli kalp",
+  "n": "emoji · kalp",
+  "al": [
+   "hediye",
+   "heart ribbon"
+  ]
+ },
+ {
+  "k": "❤️‍🔥",
+  "a": "yanan kalp",
+  "n": "emoji · kalp",
+  "al": [
+   "tutku",
+   "heart on fire",
+   "❤‍🔥"
+  ]
+ },
+ {
+  "k": "💋",
+  "a": "öpücük izi",
+  "n": "emoji · kalp",
+  "al": [
+   "ruj",
+   "kiss mark"
+  ]
+ },
+ {
+  "k": "💌",
+  "a": "aşk mektubu",
+  "n": "emoji · kalp",
+  "al": [
+   "love letter"
+  ]
+ },
+ {
+  "k": "👶",
+  "a": "bebek",
+  "n": "emoji · insan",
+  "al": [
+   "baby"
+  ]
+ },
+ {
+  "k": "🧒",
+  "a": "çocuk",
+  "n": "emoji · insan",
+  "al": [
+   "child"
+  ]
+ },
+ {
+  "k": "👦",
+  "a": "oğlan",
+  "n": "emoji · insan",
+  "al": [
+   "erkek çocuk",
+   "boy"
+  ]
+ },
+ {
+  "k": "👧",
+  "a": "kız",
+  "n": "emoji · insan",
+  "al": [
+   "kız çocuk",
+   "girl"
+  ]
+ },
+ {
+  "k": "🧑",
+  "a": "kişi",
+  "n": "emoji · insan",
+  "al": [
+   "insan",
+   "person"
+  ]
+ },
+ {
+  "k": "👨",
+  "a": "adam",
+  "n": "emoji · insan",
+  "al": [
+   "erkek",
+   "man"
+  ]
+ },
+ {
+  "k": "👩",
+  "a": "kadın",
+  "n": "emoji · insan",
+  "al": [
+   "woman"
+  ]
+ },
+ {
+  "k": "🧓",
+  "a": "yaşlı kişi",
+  "n": "emoji · insan",
+  "al": [
+   "older person"
+  ]
+ },
+ {
+  "k": "👴",
+  "a": "yaşlı adam",
+  "n": "emoji · insan",
+  "al": [
+   "dede",
+   "old man"
+  ]
+ },
+ {
+  "k": "👵",
+  "a": "yaşlı kadın",
+  "n": "emoji · insan",
+  "al": [
+   "nine",
+   "old woman"
+  ]
+ },
+ {
+  "k": "🧕",
+  "a": "başörtülü kadın",
+  "n": "emoji · insan",
+  "al": [
+   "tesettür",
+   "hijab",
+   "headscarf"
+  ]
+ },
+ {
+  "k": "👳",
+  "a": "sarıklı kişi",
+  "n": "emoji · insan",
+  "al": [
+   "sarık",
+   "turban"
+  ]
+ },
+ {
+  "k": "🧔",
+  "a": "sakallı kişi",
+  "n": "emoji · insan",
+  "al": [
+   "sakal",
+   "beard"
+  ]
+ },
+ {
+  "k": "👮",
+  "a": "polis",
+  "n": "emoji · insan",
+  "al": [
+   "police"
+  ]
+ },
+ {
+  "k": "👷",
+  "a": "inşaat işçisi",
+  "n": "emoji · insan",
+  "al": [
+   "construction worker"
+  ]
+ },
+ {
+  "k": "👨‍⚕️",
+  "a": "doktor",
+  "n": "emoji · insan",
+  "al": [
+   "hekim",
+   "doctor",
+   "👨‍⚕"
+  ]
+ },
+ {
+  "k": "👨‍🏫",
+  "a": "öğretmen",
+  "n": "emoji · insan",
+  "al": [
+   "hoca",
+   "teacher"
+  ]
+ },
+ {
+  "k": "👨‍🍳",
+  "a": "aşçı",
+  "n": "emoji · insan",
+  "al": [
+   "cook"
+  ]
+ },
+ {
+  "k": "👨‍🌾",
+  "a": "çiftçi",
+  "n": "emoji · insan",
+  "al": [
+   "farmer"
+  ]
+ },
+ {
+  "k": "🧑‍💻",
+  "a": "yazılımcı",
+  "n": "emoji · insan",
+  "al": [
+   "bilgisayar",
+   "technologist"
+  ]
+ },
+ {
+  "k": "🧑‍🚀",
+  "a": "astronot",
+  "n": "emoji · insan",
+  "al": [
+   "astronaut"
+  ]
+ },
+ {
+  "k": "👪",
+  "a": "aile",
+  "n": "emoji · insan",
+  "al": [
+   "family"
+  ]
+ },
+ {
+  "k": "🚶",
+  "a": "yürüyen kişi",
+  "n": "emoji · insan",
+  "al": [
+   "yürüyüş",
+   "walking"
+  ]
+ },
+ {
+  "k": "🏃",
+  "a": "koşan kişi",
+  "n": "emoji · insan",
+  "al": [
+   "koşu",
+   "running"
+  ]
+ },
+ {
+  "k": "🐶",
+  "a": "köpek yüzü",
+  "n": "emoji · hayvan",
+  "al": [
+   "köpek",
+   "dog"
+  ]
+ },
+ {
+  "k": "🐱",
+  "a": "kedi yüzü",
+  "n": "emoji · hayvan",
+  "al": [
+   "kedi",
+   "cat"
+  ]
+ },
+ {
+  "k": "🐭",
+  "a": "fare",
+  "n": "emoji · hayvan",
+  "al": [
+   "mouse"
+  ]
+ },
+ {
+  "k": "🐰",
+  "a": "tavşan",
+  "n": "emoji · hayvan",
+  "al": [
+   "rabbit"
+  ]
+ },
+ {
+  "k": "🦊",
+  "a": "tilki",
+  "n": "emoji · hayvan",
+  "al": [
+   "fox"
+  ]
+ },
+ {
+  "k": "🐻",
+  "a": "ayı",
+  "n": "emoji · hayvan",
+  "al": [
+   "bear"
+  ]
+ },
+ {
+  "k": "🐼",
+  "a": "panda",
+  "n": "emoji · hayvan",
+  "al": [
+   "panda"
+  ]
+ },
+ {
+  "k": "🐨",
+  "a": "koala",
+  "n": "emoji · hayvan",
+  "al": [
+   "koala"
+  ]
+ },
+ {
+  "k": "🐯",
+  "a": "kaplan",
+  "n": "emoji · hayvan",
+  "al": [
+   "tiger"
+  ]
+ },
+ {
+  "k": "🦁",
+  "a": "aslan",
+  "n": "emoji · hayvan",
+  "al": [
+   "lion"
+  ]
+ },
+ {
+  "k": "🐮",
+  "a": "inek",
+  "n": "emoji · hayvan",
+  "al": [
+   "cow"
+  ]
+ },
+ {
+  "k": "🐷",
+  "a": "domuz",
+  "n": "emoji · hayvan",
+  "al": [
+   "pig"
+  ]
+ },
+ {
+  "k": "🐸",
+  "a": "kurbağa",
+  "n": "emoji · hayvan",
+  "al": [
+   "frog"
+  ]
+ },
+ {
+  "k": "🐵",
+  "a": "maymun",
+  "n": "emoji · hayvan",
+  "al": [
+   "monkey"
+  ]
+ },
+ {
+  "k": "🐔",
+  "a": "tavuk",
+  "n": "emoji · hayvan",
+  "al": [
+   "chicken"
+  ]
+ },
+ {
+  "k": "🐧",
+  "a": "penguen",
+  "n": "emoji · hayvan",
+  "al": [
+   "penguin"
+  ]
+ },
+ {
+  "k": "🐦",
+  "a": "kuş",
+  "n": "emoji · hayvan",
+  "al": [
+   "bird"
+  ]
+ },
+ {
+  "k": "🕊️",
+  "a": "güvercin",
+  "n": "emoji · hayvan",
+  "al": [
+   "barış",
+   "dove",
+   "🕊"
+  ]
+ },
+ {
+  "k": "🦅",
+  "a": "kartal",
+  "n": "emoji · hayvan",
+  "al": [
+   "eagle"
+  ]
+ },
+ {
+  "k": "🦉",
+  "a": "baykuş",
+  "n": "emoji · hayvan",
+  "al": [
+   "owl"
+  ]
+ },
+ {
+  "k": "🐺",
+  "a": "kurt",
+  "n": "emoji · hayvan",
+  "al": [
+   "bozkurt",
+   "wolf"
+  ]
+ },
+ {
+  "k": "🐴",
+  "a": "at",
+  "n": "emoji · hayvan",
+  "al": [
+   "horse"
+  ]
+ },
+ {
+  "k": "🦄",
+  "a": "tek boynuzlu at",
+  "n": "emoji · hayvan",
+  "al": [
+   "unicorn"
+  ]
+ },
+ {
+  "k": "🐝",
+  "a": "arı",
+  "n": "emoji · hayvan",
+  "al": [
+   "bal arısı",
+   "nahl",
+   "bee"
+  ]
+ },
+ {
+  "k": "🦋",
+  "a": "kelebek",
+  "n": "emoji · hayvan",
+  "al": [
+   "butterfly"
+  ]
+ },
+ {
+  "k": "🐌",
+  "a": "salyangoz",
+  "n": "emoji · hayvan",
+  "al": [
+   "snail"
+  ]
+ },
+ {
+  "k": "🐞",
+  "a": "uğur böceği",
+  "n": "emoji · hayvan",
+  "al": [
+   "ladybug"
+  ]
+ },
+ {
+  "k": "🐜",
+  "a": "karınca",
+  "n": "emoji · hayvan",
+  "al": [
+   "neml",
+   "ant"
+  ]
+ },
+ {
+  "k": "🕷️",
+  "a": "örümcek",
+  "n": "emoji · hayvan",
+  "al": [
+   "ankebût",
+   "spider",
+   "🕷"
+  ]
+ },
+ {
+  "k": "🐢",
+  "a": "kaplumbağa",
+  "n": "emoji · hayvan",
+  "al": [
+   "turtle"
+  ]
+ },
+ {
+  "k": "🐍",
+  "a": "yılan",
+  "n": "emoji · hayvan",
+  "al": [
+   "snake"
+  ]
+ },
+ {
+  "k": "🐙",
+  "a": "ahtapot",
+  "n": "emoji · hayvan",
+  "al": [
+   "octopus"
+  ]
+ },
+ {
+  "k": "🐟",
+  "a": "balık",
+  "n": "emoji · hayvan",
+  "al": [
+   "fish"
+  ]
+ },
+ {
+  "k": "🐬",
+  "a": "yunus",
+  "n": "emoji · hayvan",
+  "al": [
+   "dolphin"
+  ]
+ },
+ {
+  "k": "🐳",
+  "a": "balina",
+  "n": "emoji · hayvan",
+  "al": [
+   "Yûnus'un balığı",
+   "whale"
+  ]
+ },
+ {
+  "k": "🦈",
+  "a": "köpek balığı",
+  "n": "emoji · hayvan",
+  "al": [
+   "shark"
+  ]
+ },
+ {
+  "k": "🐘",
+  "a": "fil",
+  "n": "emoji · hayvan",
+  "al": [
+   "fil",
+   "Fîl sûresi",
+   "elephant"
+  ]
+ },
+ {
+  "k": "🐪",
+  "a": "deve",
+  "n": "emoji · hayvan",
+  "al": [
+   "camel"
+  ]
+ },
+ {
+  "k": "🐫",
+  "a": "çift hörgüçlü deve",
+  "n": "emoji · hayvan",
+  "al": [
+   "camel"
+  ]
+ },
+ {
+  "k": "🐑",
+  "a": "koyun",
+  "n": "emoji · hayvan",
+  "al": [
+   "kurbanlık",
+   "sheep"
+  ]
+ },
+ {
+  "k": "🐐",
+  "a": "keçi",
+  "n": "emoji · hayvan",
+  "al": [
+   "goat"
+  ]
+ },
+ {
+  "k": "🐄",
+  "a": "inek",
+  "n": "emoji · hayvan",
+  "al": [
+   "bakara",
+   "cow"
+  ]
+ },
+ {
+  "k": "🌸",
+  "a": "kiraz çiçeği",
+  "n": "emoji · doğa",
+  "al": [
+   "bahar",
+   "cherry blossom"
+  ]
+ },
+ {
+  "k": "🌹",
+  "a": "gül",
+  "n": "emoji · doğa",
+  "al": [
+   "rose"
+  ]
+ },
+ {
+  "k": "🌷",
+  "a": "lale",
+  "n": "emoji · doğa",
+  "al": [
+   "tulip"
+  ]
+ },
+ {
+  "k": "🌻",
+  "a": "ayçiçeği",
+  "n": "emoji · doğa",
+  "al": [
+   "sunflower"
+  ]
+ },
+ {
+  "k": "🌼",
+  "a": "çiçek",
+  "n": "emoji · doğa",
+  "al": [
+   "blossom"
+  ]
+ },
+ {
+  "k": "🌺",
+  "a": "ebegümeci",
+  "n": "emoji · doğa",
+  "al": [
+   "hibiscus"
+  ]
+ },
+ {
+  "k": "💐",
+  "a": "buket",
+  "n": "emoji · doğa",
+  "al": [
+   "bouquet"
+  ]
+ },
+ {
+  "k": "🌱",
+  "a": "fide",
+  "n": "emoji · doğa",
+  "al": [
+   "filiz",
+   "seedling"
+  ]
+ },
+ {
+  "k": "🌿",
+  "a": "ot",
+  "n": "emoji · doğa",
+  "al": [
+   "yaprak",
+   "herb"
+  ]
+ },
+ {
+  "k": "☘️",
+  "a": "yonca",
+  "n": "emoji · doğa",
+  "al": [
+   "shamrock",
+   "☘"
+  ]
+ },
+ {
+  "k": "🍀",
+  "a": "dört yapraklı yonca",
+  "n": "emoji · doğa",
+  "al": [
+   "şans",
+   "four leaf clover"
+  ]
+ },
+ {
+  "k": "🍁",
+  "a": "akçaağaç yaprağı",
+  "n": "emoji · doğa",
+  "al": [
+   "sonbahar",
+   "maple"
+  ]
+ },
+ {
+  "k": "🍂",
+  "a": "düşen yapraklar",
+  "n": "emoji · doğa",
+  "al": [
+   "sonbahar",
+   "fallen leaf"
+  ]
+ },
+ {
+  "k": "🌳",
+  "a": "ağaç",
+  "n": "emoji · doğa",
+  "al": [
+   "tree"
+  ]
+ },
+ {
+  "k": "🌲",
+  "a": "çam ağacı",
+  "n": "emoji · doğa",
+  "al": [
+   "evergreen"
+  ]
+ },
+ {
+  "k": "🌴",
+  "a": "palmiye",
+  "n": "emoji · doğa",
+  "al": [
+   "hurma ağacı",
+   "palm tree"
+  ]
+ },
+ {
+  "k": "🌵",
+  "a": "kaktüs",
+  "n": "emoji · doğa",
+  "al": [
+   "cactus"
+  ]
+ },
+ {
+  "k": "🌾",
+  "a": "başak",
+  "n": "emoji · doğa",
+  "al": [
+   "buğday",
+   "ear of rice"
+  ]
+ },
+ {
+  "k": "🍄",
+  "a": "mantar",
+  "n": "emoji · doğa",
+  "al": [
+   "mushroom"
+  ]
+ },
+ {
+  "k": "🌊",
+  "a": "dalga",
+  "n": "emoji · doğa",
+  "al": [
+   "deniz",
+   "wave"
+  ]
+ },
+ {
+  "k": "🔥",
+  "a": "ateş",
+  "n": "emoji · doğa",
+  "al": [
+   "alev",
+   "fire"
+  ]
+ },
+ {
+  "k": "💧",
+  "a": "damla",
+  "n": "emoji · doğa",
+  "al": [
+   "su",
+   "droplet"
+  ]
+ },
+ {
+  "k": "🏔️",
+  "a": "karlı dağ",
+  "n": "emoji · doğa",
+  "al": [
+   "dağ",
+   "mountain",
+   "🏔"
+  ]
+ },
+ {
+  "k": "⛰️",
+  "a": "dağ",
+  "n": "emoji · doğa",
+  "al": [
+   "mountain",
+   "⛰"
+  ]
+ },
+ {
+  "k": "🌋",
+  "a": "yanardağ",
+  "n": "emoji · doğa",
+  "al": [
+   "volkan",
+   "volcano"
+  ]
+ },
+ {
+  "k": "🏜️",
+  "a": "çöl",
+  "n": "emoji · doğa",
+  "al": [
+   "desert",
+   "🏜"
+  ]
+ },
+ {
+  "k": "🏝️",
+  "a": "ada",
+  "n": "emoji · doğa",
+  "al": [
+   "island",
+   "🏝"
+  ]
+ },
+ {
+  "k": "🌍",
+  "a": "dünya (Afrika-Avrupa)",
+  "n": "emoji · doğa",
+  "al": [
+   "yeryüzü",
+   "globe"
+  ]
+ },
+ {
+  "k": "🌏",
+  "a": "dünya (Asya-Avustralya)",
+  "n": "emoji · doğa",
+  "al": [
+   "globe"
+  ]
+ },
+ {
+  "k": "🌙",
+  "a": "hilal",
+  "n": "emoji · gök",
+  "al": [
+   "ay",
+   "crescent moon"
+  ]
+ },
+ {
+  "k": "🌕",
+  "a": "dolunay",
+  "n": "emoji · gök",
+  "al": [
+   "bedir",
+   "full moon"
+  ]
+ },
+ {
+  "k": "🌑",
+  "a": "yeni ay",
+  "n": "emoji · gök",
+  "al": [
+   "new moon"
+  ]
+ },
+ {
+  "k": "🌛",
+  "a": "yüzlü ilk dördün",
+  "n": "emoji · gök",
+  "al": [
+   "moon face"
+  ]
+ },
+ {
+  "k": "☀️",
+  "a": "güneş",
+  "n": "emoji · gök",
+  "al": [
+   "şems",
+   "sun",
+   "☀"
+  ]
+ },
+ {
+  "k": "🌞",
+  "a": "yüzlü güneş",
+  "n": "emoji · gök",
+  "al": [
+   "sun face"
+  ]
+ },
+ {
+  "k": "⭐",
+  "a": "yıldız",
+  "n": "emoji · gök",
+  "al": [
+   "necm",
+   "star"
+  ]
+ },
+ {
+  "k": "🌟",
+  "a": "parlayan yıldız",
+  "n": "emoji · gök",
+  "al": [
+   "glowing star"
+  ]
+ },
+ {
+  "k": "✨",
+  "a": "pırıltı",
+  "n": "emoji · gök",
+  "al": [
+   "ışıltı",
+   "sparkles"
+  ]
+ },
+ {
+  "k": "💫",
+  "a": "baş dönmesi yıldızı",
+  "n": "emoji · gök",
+  "al": [
+   "dizzy"
+  ]
+ },
+ {
+  "k": "☄️",
+  "a": "kuyruklu yıldız",
+  "n": "emoji · gök",
+  "al": [
+   "comet",
+   "☄"
+  ]
+ },
+ {
+  "k": "🌠",
+  "a": "kayan yıldız",
+  "n": "emoji · gök",
+  "al": [
+   "shooting star"
+  ]
+ },
+ {
+  "k": "🌌",
+  "a": "Samanyolu",
+  "n": "emoji · gök",
+  "al": [
+   "galaksi",
+   "milky way"
+  ]
+ },
+ {
+  "k": "🪐",
+  "a": "halkalı gezegen",
+  "n": "emoji · gök",
+  "al": [
+   "Satürn",
+   "planet"
+  ]
+ },
+ {
+  "k": "🌈",
+  "a": "gökkuşağı",
+  "n": "emoji · gök",
+  "al": [
+   "rainbow"
+  ]
+ },
+ {
+  "k": "☁️",
+  "a": "bulut",
+  "n": "emoji · gök",
+  "al": [
+   "cloud",
+   "☁"
+  ]
+ },
+ {
+  "k": "⛅",
+  "a": "bulut arkasında güneş",
+  "n": "emoji · gök",
+  "al": [
+   "parçalı bulutlu"
+  ]
+ },
+ {
+  "k": "🌧️",
+  "a": "yağmur bulutu",
+  "n": "emoji · gök",
+  "al": [
+   "yağmur",
+   "rain",
+   "🌧"
+  ]
+ },
+ {
+  "k": "⛈️",
+  "a": "şimşekli bulut",
+  "n": "emoji · gök",
+  "al": [
+   "fırtına",
+   "storm",
+   "⛈"
+  ]
+ },
+ {
+  "k": "⚡",
+  "a": "yıldırım",
+  "n": "emoji · gök",
+  "al": [
+   "şimşek",
+   "elektrik",
+   "lightning"
+  ]
+ },
+ {
+  "k": "❄️",
+  "a": "kar tanesi",
+  "n": "emoji · gök",
+  "al": [
+   "kar",
+   "snowflake",
+   "❄"
+  ]
+ },
+ {
+  "k": "☃️",
+  "a": "kardan adam",
+  "n": "emoji · gök",
+  "al": [
+   "snowman",
+   "☃"
+  ]
+ },
+ {
+  "k": "🌪️",
+  "a": "hortum",
+  "n": "emoji · gök",
+  "al": [
+   "tornado",
+   "🌪"
+  ]
+ },
+ {
+  "k": "🌫️",
+  "a": "sis",
+  "n": "emoji · gök",
+  "al": [
+   "fog",
+   "🌫"
+  ]
+ },
+ {
+  "k": "☔",
+  "a": "şemsiye ve yağmur",
+  "n": "emoji · gök",
+  "al": [
+   "umbrella rain"
+  ]
+ },
+ {
+  "k": "🍎",
+  "a": "kırmızı elma",
+  "n": "emoji · yiyecek",
+  "al": [
+   "elma",
+   "apple"
+  ]
+ },
+ {
+  "k": "🍐",
+  "a": "armut",
+  "n": "emoji · yiyecek",
+  "al": [
+   "pear"
+  ]
+ },
+ {
+  "k": "🍊",
+  "a": "mandalina",
+  "n": "emoji · yiyecek",
+  "al": [
+   "portakal",
+   "tangerine"
+  ]
+ },
+ {
+  "k": "🍋",
+  "a": "limon",
+  "n": "emoji · yiyecek",
+  "al": [
+   "lemon"
+  ]
+ },
+ {
+  "k": "🍌",
+  "a": "muz",
+  "n": "emoji · yiyecek",
+  "al": [
+   "banana"
+  ]
+ },
+ {
+  "k": "🍉",
+  "a": "karpuz",
+  "n": "emoji · yiyecek",
+  "al": [
+   "watermelon"
+  ]
+ },
+ {
+  "k": "🍇",
+  "a": "üzüm",
+  "n": "emoji · yiyecek",
+  "al": [
+   "grapes"
+  ]
+ },
+ {
+  "k": "🍓",
+  "a": "çilek",
+  "n": "emoji · yiyecek",
+  "al": [
+   "strawberry"
+  ]
+ },
+ {
+  "k": "🍒",
+  "a": "kiraz",
+  "n": "emoji · yiyecek",
+  "al": [
+   "cherries"
+  ]
+ },
+ {
+  "k": "🍑",
+  "a": "şeftali",
+  "n": "emoji · yiyecek",
+  "al": [
+   "peach"
+  ]
+ },
+ {
+  "k": "🥭",
+  "a": "mango",
+  "n": "emoji · yiyecek",
+  "al": [
+   "mango"
+  ]
+ },
+ {
+  "k": "🍍",
+  "a": "ananas",
+  "n": "emoji · yiyecek",
+  "al": [
+   "pineapple"
+  ]
+ },
+ {
+  "k": "🥥",
+  "a": "hindistan cevizi",
+  "n": "emoji · yiyecek",
+  "al": [
+   "coconut"
+  ]
+ },
+ {
+  "k": "🥝",
+  "a": "kivi",
+  "n": "emoji · yiyecek",
+  "al": [
+   "kiwi"
+  ]
+ },
+ {
+  "k": "🍅",
+  "a": "domates",
+  "n": "emoji · yiyecek",
+  "al": [
+   "tomato"
+  ]
+ },
+ {
+  "k": "🍆",
+  "a": "patlıcan",
+  "n": "emoji · yiyecek",
+  "al": [
+   "eggplant"
+  ]
+ },
+ {
+  "k": "🥑",
+  "a": "avokado",
+  "n": "emoji · yiyecek",
+  "al": [
+   "avocado"
+  ]
+ },
+ {
+  "k": "🥕",
+  "a": "havuç",
+  "n": "emoji · yiyecek",
+  "al": [
+   "carrot"
+  ]
+ },
+ {
+  "k": "🌽",
+  "a": "mısır",
+  "n": "emoji · yiyecek",
+  "al": [
+   "corn"
+  ]
+ },
+ {
+  "k": "🌶️",
+  "a": "acı biber",
+  "n": "emoji · yiyecek",
+  "al": [
+   "pepper",
+   "🌶"
+  ]
+ },
+ {
+  "k": "🥒",
+  "a": "salatalık",
+  "n": "emoji · yiyecek",
+  "al": [
+   "cucumber"
+  ]
+ },
+ {
+  "k": "🧄",
+  "a": "sarımsak",
+  "n": "emoji · yiyecek",
+  "al": [
+   "garlic"
+  ]
+ },
+ {
+  "k": "🧅",
+  "a": "soğan",
+  "n": "emoji · yiyecek",
+  "al": [
+   "onion"
+  ]
+ },
+ {
+  "k": "🥔",
+  "a": "patates",
+  "n": "emoji · yiyecek",
+  "al": [
+   "potato"
+  ]
+ },
+ {
+  "k": "🫒",
+  "a": "zeytin",
+  "n": "emoji · yiyecek",
+  "al": [
+   "zeytun",
+   "olive"
+  ]
+ },
+ {
+  "k": "🌰",
+  "a": "kestane",
+  "n": "emoji · yiyecek",
+  "al": [
+   "chestnut"
+  ]
+ },
+ {
+  "k": "🍞",
+  "a": "ekmek",
+  "n": "emoji · yiyecek",
+  "al": [
+   "bread"
+  ]
+ },
+ {
+  "k": "🥖",
+  "a": "baget",
+  "n": "emoji · yiyecek",
+  "al": [
+   "baguette"
+  ]
+ },
+ {
+  "k": "🥨",
+  "a": "pretzel",
+  "n": "emoji · yiyecek",
+  "al": [
+   "simit",
+   "pretzel"
+  ]
+ },
+ {
+  "k": "🧀",
+  "a": "peynir",
+  "n": "emoji · yiyecek",
+  "al": [
+   "cheese"
+  ]
+ },
+ {
+  "k": "🥚",
+  "a": "yumurta",
+  "n": "emoji · yiyecek",
+  "al": [
+   "egg"
+  ]
+ },
+ {
+  "k": "🍳",
+  "a": "tavada yumurta",
+  "n": "emoji · yiyecek",
+  "al": [
+   "sahanda yumurta",
+   "cooking"
+  ]
+ },
+ {
+  "k": "🥞",
+  "a": "krep",
+  "n": "emoji · yiyecek",
+  "al": [
+   "pancake"
+  ]
+ },
+ {
+  "k": "🍔",
+  "a": "hamburger",
+  "n": "emoji · yiyecek",
+  "al": [
+   "burger"
+  ]
+ },
+ {
+  "k": "🍕",
+  "a": "pizza",
+  "n": "emoji · yiyecek",
+  "al": [
+   "pizza"
+  ]
+ },
+ {
+  "k": "🌭",
+  "a": "sosisli",
+  "n": "emoji · yiyecek",
+  "al": [
+   "hot dog"
+  ]
+ },
+ {
+  "k": "🥙",
+  "a": "dürüm",
+  "n": "emoji · yiyecek",
+  "al": [
+   "döner",
+   "pita",
+   "stuffed flatbread"
+  ]
+ },
+ {
+  "k": "🧆",
+  "a": "falafel",
+  "n": "emoji · yiyecek",
+  "al": [
+   "falafel"
+  ]
+ },
+ {
+  "k": "🍝",
+  "a": "makarna",
+  "n": "emoji · yiyecek",
+  "al": [
+   "spaghetti"
+  ]
+ },
+ {
+  "k": "🍜",
+  "a": "çorba kâsesi",
+  "n": "emoji · yiyecek",
+  "al": [
+   "ramen",
+   "noodle"
+  ]
+ },
+ {
+  "k": "🍲",
+  "a": "tencere yemeği",
+  "n": "emoji · yiyecek",
+  "al": [
+   "güveç",
+   "stew"
+  ]
+ },
+ {
+  "k": "🍚",
+  "a": "pilav",
+  "n": "emoji · yiyecek",
+  "al": [
+   "rice"
+  ]
+ },
+ {
+  "k": "🍣",
+  "a": "suşi",
+  "n": "emoji · yiyecek",
+  "al": [
+   "sushi"
+  ]
+ },
+ {
+  "k": "🍦",
+  "a": "külah dondurma",
+  "n": "emoji · yiyecek",
+  "al": [
+   "dondurma",
+   "ice cream"
+  ]
+ },
+ {
+  "k": "🍰",
+  "a": "pasta dilimi",
+  "n": "emoji · yiyecek",
+  "al": [
+   "kek",
+   "cake"
+  ]
+ },
+ {
+  "k": "🎂",
+  "a": "doğum günü pastası",
+  "n": "emoji · yiyecek",
+  "al": [
+   "birthday cake"
+  ]
+ },
+ {
+  "k": "🍫",
+  "a": "çikolata",
+  "n": "emoji · yiyecek",
+  "al": [
+   "chocolate"
+  ]
+ },
+ {
+  "k": "🍬",
+  "a": "şeker",
+  "n": "emoji · yiyecek",
+  "al": [
+   "candy"
+  ]
+ },
+ {
+  "k": "🍯",
+  "a": "bal kavanozu",
+  "n": "emoji · yiyecek",
+  "al": [
+   "bal",
+   "honey"
+  ]
+ },
+ {
+  "k": "🥛",
+  "a": "bir bardak süt",
+  "n": "emoji · yiyecek",
+  "al": [
+   "süt",
+   "milk"
+  ]
+ },
+ {
+  "k": "☕",
+  "a": "sıcak içecek",
+  "n": "emoji · yiyecek",
+  "al": [
+   "kahve",
+   "çay",
+   "coffee"
+  ]
+ },
+ {
+  "k": "🫖",
+  "a": "demlik",
+  "n": "emoji · yiyecek",
+  "al": [
+   "çaydanlık",
+   "teapot"
+  ]
+ },
+ {
+  "k": "🍵",
+  "a": "fincanda çay",
+  "n": "emoji · yiyecek",
+  "al": [
+   "yeşil çay",
+   "tea"
+  ]
+ },
+ {
+  "k": "🧃",
+  "a": "meyve suyu kutusu",
+  "n": "emoji · yiyecek",
+  "al": [
+   "juice"
+  ]
+ },
+ {
+  "k": "🥤",
+  "a": "pipetli bardak",
+  "n": "emoji · yiyecek",
+  "al": [
+   "soda",
+   "cup straw"
+  ]
+ },
+ {
+  "k": "🧂",
+  "a": "tuz",
+  "n": "emoji · yiyecek",
+  "al": [
+   "salt"
+  ]
+ },
+ {
+  "k": "⌚",
+  "a": "kol saati",
+  "n": "emoji · nesne",
+  "al": [
+   "saat",
+   "watch"
+  ]
+ },
+ {
+  "k": "📱",
+  "a": "cep telefonu",
+  "n": "emoji · nesne",
+  "al": [
+   "telefon",
+   "mobile"
+  ]
+ },
+ {
+  "k": "💻",
+  "a": "dizüstü bilgisayar",
+  "n": "emoji · nesne",
+  "al": [
+   "laptop"
+  ]
+ },
+ {
+  "k": "⌨️",
+  "a": "klavye",
+  "n": "emoji · nesne",
+  "al": [
+   "keyboard",
+   "⌨"
+  ]
+ },
+ {
+  "k": "🖥️",
+  "a": "masaüstü bilgisayar",
+  "n": "emoji · nesne",
+  "al": [
+   "desktop",
+   "🖥"
+  ]
+ },
+ {
+  "k": "📷",
+  "a": "fotoğraf makinesi",
+  "n": "emoji · nesne",
+  "al": [
+   "kamera",
+   "camera"
+  ]
+ },
+ {
+  "k": "📺",
+  "a": "televizyon",
+  "n": "emoji · nesne",
+  "al": [
+   "tv"
+  ]
+ },
+ {
+  "k": "📻",
+  "a": "radyo",
+  "n": "emoji · nesne",
+  "al": [
+   "radio"
+  ]
+ },
+ {
+  "k": "⏰",
+  "a": "çalar saat",
+  "n": "emoji · nesne",
+  "al": [
+   "alarm clock"
+  ]
+ },
+ {
+  "k": "⏳",
+  "a": "kum saati",
+  "n": "emoji · nesne",
+  "al": [
+   "zaman",
+   "hourglass"
+  ]
+ },
+ {
+  "k": "💡",
+  "a": "ampul",
+  "n": "emoji · nesne",
+  "al": [
+   "fikir",
+   "light bulb"
+  ]
+ },
+ {
+  "k": "🔦",
+  "a": "el feneri",
+  "n": "emoji · nesne",
+  "al": [
+   "flashlight"
+  ]
+ },
+ {
+  "k": "🕯️",
+  "a": "mum",
+  "n": "emoji · nesne",
+  "al": [
+   "candle",
+   "🕯"
+  ]
+ },
+ {
+  "k": "🪔",
+  "a": "kandil",
+  "n": "emoji · nesne",
+  "al": [
+   "kandil gecesi",
+   "diya lamp"
+  ]
+ },
+ {
+  "k": "💰",
+  "a": "para kesesi",
+  "n": "emoji · nesne",
+  "al": [
+   "money bag"
+  ]
+ },
+ {
+  "k": "💵",
+  "a": "dolar banknot",
+  "n": "emoji · nesne",
+  "al": [
+   "dollar"
+  ]
+ },
+ {
+  "k": "💳",
+  "a": "kredi kartı",
+  "n": "emoji · nesne",
+  "al": [
+   "credit card"
+  ]
+ },
+ {
+  "k": "💎",
+  "a": "elmas",
+  "n": "emoji · nesne",
+  "al": [
+   "mücevher",
+   "gem"
+  ]
+ },
+ {
+  "k": "⚖️",
+  "a": "terazi",
+  "n": "emoji · nesne",
+  "al": [
+   "adalet",
+   "mîzan",
+   "balance scale",
+   "⚖"
+  ]
+ },
+ {
+  "k": "🔧",
+  "a": "anahtar",
+  "n": "emoji · nesne",
+  "al": [
+   "İngiliz anahtarı",
+   "wrench"
+  ]
+ },
+ {
+  "k": "🔨",
+  "a": "çekiç",
+  "n": "emoji · nesne",
+  "al": [
+   "hammer"
+  ]
+ },
+ {
+  "k": "⚙️",
+  "a": "dişli",
+  "n": "emoji · nesne",
+  "al": [
+   "ayarlar",
+   "gear",
+   "⚙"
+  ]
+ },
+ {
+  "k": "🔗",
+  "a": "bağlantı",
+  "n": "emoji · nesne",
+  "al": [
+   "link"
+  ]
+ },
+ {
+  "k": "🧲",
+  "a": "mıknatıs",
+  "n": "emoji · nesne",
+  "al": [
+   "magnet"
+  ]
+ },
+ {
+  "k": "🔑",
+  "a": "anahtar",
+  "n": "emoji · nesne",
+  "al": [
+   "key"
+  ]
+ },
+ {
+  "k": "🔒",
+  "a": "kilit",
+  "n": "emoji · nesne",
+  "al": [
+   "lock"
+  ]
+ },
+ {
+  "k": "🚪",
+  "a": "kapı",
+  "n": "emoji · nesne",
+  "al": [
+   "door"
+  ]
+ },
+ {
+  "k": "🛏️",
+  "a": "yatak",
+  "n": "emoji · nesne",
+  "al": [
+   "bed",
+   "🛏"
+  ]
+ },
+ {
+  "k": "🎁",
+  "a": "hediye",
+  "n": "emoji · nesne",
+  "al": [
+   "paket",
+   "gift"
+  ]
+ },
+ {
+  "k": "🎈",
+  "a": "balon",
+  "n": "emoji · nesne",
+  "al": [
+   "balloon"
+  ]
+ },
+ {
+  "k": "🎉",
+  "a": "konfeti patlatıcı",
+  "n": "emoji · nesne",
+  "al": [
+   "kutlama",
+   "party popper"
+  ]
+ },
+ {
+  "k": "🎊",
+  "a": "konfeti topu",
+  "n": "emoji · nesne",
+  "al": [
+   "confetti"
+  ]
+ },
+ {
+  "k": "✉️",
+  "a": "zarf",
+  "n": "emoji · nesne",
+  "al": [
+   "mektup",
+   "envelope",
+   "✉"
+  ]
+ },
+ {
+  "k": "📦",
+  "a": "paket",
+  "n": "emoji · nesne",
+  "al": [
+   "kutu",
+   "package"
+  ]
+ },
+ {
+  "k": "📖",
+  "a": "açık kitap",
+  "n": "emoji · nesne",
+  "al": [
+   "kitap",
+   "okumak",
+   "book"
+  ]
+ },
+ {
+  "k": "📚",
+  "a": "kitaplar",
+  "n": "emoji · nesne",
+  "al": [
+   "books"
+  ]
+ },
+ {
+  "k": "📝",
+  "a": "not",
+  "n": "emoji · nesne",
+  "al": [
+   "memo"
+  ]
+ },
+ {
+  "k": "✏️",
+  "a": "kurşun kalem",
+  "n": "emoji · nesne",
+  "al": [
+   "pencil",
+   "✏"
+  ]
+ },
+ {
+  "k": "🖊️",
+  "a": "tükenmez kalem",
+  "n": "emoji · nesne",
+  "al": [
+   "pen",
+   "🖊"
+  ]
+ },
+ {
+  "k": "✂️",
+  "a": "makas",
+  "n": "emoji · nesne",
+  "al": [
+   "scissors",
+   "✂"
+  ]
+ },
+ {
+  "k": "📌",
+  "a": "raptiye",
+  "n": "emoji · nesne",
+  "al": [
+   "pushpin"
+  ]
+ },
+ {
+  "k": "📎",
+  "a": "ataş",
+  "n": "emoji · nesne",
+  "al": [
+   "paperclip"
+  ]
+ },
+ {
+  "k": "📅",
+  "a": "takvim",
+  "n": "emoji · nesne",
+  "al": [
+   "calendar"
+  ]
+ },
+ {
+  "k": "📊",
+  "a": "çubuk grafik",
+  "n": "emoji · nesne",
+  "al": [
+   "bar chart"
+  ]
+ },
+ {
+  "k": "🔍",
+  "a": "büyüteç",
+  "n": "emoji · nesne",
+  "al": [
+   "arama",
+   "magnifier"
+  ]
+ },
+ {
+  "k": "🔬",
+  "a": "mikroskop",
+  "n": "emoji · nesne",
+  "al": [
+   "microscope"
+  ]
+ },
+ {
+  "k": "🔭",
+  "a": "teleskop",
+  "n": "emoji · nesne",
+  "al": [
+   "telescope"
+  ]
+ },
+ {
+  "k": "💊",
+  "a": "hap",
+  "n": "emoji · nesne",
+  "al": [
+   "ilaç",
+   "pill"
+  ]
+ },
+ {
+  "k": "💉",
+  "a": "şırınga",
+  "n": "emoji · nesne",
+  "al": [
+   "aşı",
+   "syringe"
+  ]
+ },
+ {
+  "k": "🧪",
+  "a": "deney tüpü",
+  "n": "emoji · nesne",
+  "al": [
+   "test tube"
+  ]
+ },
+ {
+  "k": "🧭",
+  "a": "pusula",
+  "n": "emoji · nesne",
+  "al": [
+   "kıble",
+   "compass"
+  ]
+ },
+ {
+  "k": "🗝️",
+  "a": "eski anahtar",
+  "n": "emoji · nesne",
+  "al": [
+   "old key",
+   "🗝"
+  ]
+ },
+ {
+  "k": "🏆",
+  "a": "kupa",
+  "n": "emoji · nesne",
+  "al": [
+   "ödül",
+   "trophy"
+  ]
+ },
+ {
+  "k": "🥇",
+  "a": "altın madalya",
+  "n": "emoji · nesne",
+  "al": [
+   "birincilik",
+   "gold medal"
+  ]
+ },
+ {
+  "k": "⚽",
+  "a": "futbol topu",
+  "n": "emoji · nesne",
+  "al": [
+   "soccer"
+  ]
+ },
+ {
+  "k": "🏀",
+  "a": "basketbol topu",
+  "n": "emoji · nesne",
+  "al": [
+   "basketball"
+  ]
+ },
+ {
+  "k": "♟️",
+  "a": "satranç piyonu",
+  "n": "emoji · nesne",
+  "al": [
+   "satranç",
+   "chess",
+   "♟"
+  ]
+ },
+ {
+  "k": "🎲",
+  "a": "zar",
+  "n": "emoji · nesne",
+  "al": [
+   "tavla",
+   "die"
+  ]
+ },
+ {
+  "k": "🎯",
+  "a": "tam isabet",
+  "n": "emoji · nesne",
+  "al": [
+   "hedef",
+   "dart"
+  ]
+ },
+ {
+  "k": "🎵",
+  "a": "nota",
+  "n": "emoji · nesne",
+  "al": [
+   "müzik",
+   "music"
+  ]
+ },
+ {
+  "k": "🎸",
+  "a": "gitar",
+  "n": "emoji · nesne",
+  "al": [
+   "guitar"
+  ]
+ },
+ {
+  "k": "🎨",
+  "a": "ressam paleti",
+  "n": "emoji · nesne",
+  "al": [
+   "sanat",
+   "palette"
+  ]
+ },
+ {
+  "k": "🎬",
+  "a": "klaket",
+  "n": "emoji · nesne",
+  "al": [
+   "film",
+   "clapper"
+  ]
+ },
+ {
+  "k": "🚗",
+  "a": "otomobil",
+  "n": "emoji · nesne",
+  "al": [
+   "araba",
+   "car"
+  ]
+ },
+ {
+  "k": "🚌",
+  "a": "otobüs",
+  "n": "emoji · nesne",
+  "al": [
+   "bus"
+  ]
+ },
+ {
+  "k": "🚲",
+  "a": "bisiklet",
+  "n": "emoji · nesne",
+  "al": [
+   "bicycle"
+  ]
+ },
+ {
+  "k": "✈️",
+  "a": "uçak",
+  "n": "emoji · nesne",
+  "al": [
+   "airplane",
+   "✈"
+  ]
+ },
+ {
+  "k": "🚀",
+  "a": "roket",
+  "n": "emoji · nesne",
+  "al": [
+   "rocket"
+  ]
+ },
+ {
+  "k": "⛵",
+  "a": "yelkenli",
+  "n": "emoji · nesne",
+  "al": [
+   "sailboat"
+  ]
+ },
+ {
+  "k": "🚢",
+  "a": "gemi",
+  "n": "emoji · nesne",
+  "al": [
+   "ship"
+  ]
+ },
+ {
+  "k": "🏠",
+  "a": "ev",
+  "n": "emoji · nesne",
+  "al": [
+   "house"
+  ]
+ },
+ {
+  "k": "🏰",
+  "a": "kale",
+  "n": "emoji · nesne",
+  "al": [
+   "castle"
+  ]
+ },
+ {
+  "k": "🗼",
+  "a": "kule",
+  "n": "emoji · nesne",
+  "al": [
+   "tower"
+  ]
+ },
+ {
+  "k": "🌉",
+  "a": "gece köprü",
+  "n": "emoji · nesne",
+  "al": [
+   "köprü",
+   "bridge"
+  ]
+ },
+ {
+  "k": "🕌",
+  "a": "cami",
+  "n": "emoji · din",
+  "al": [
+   "mescid",
+   "mosque"
+  ]
+ },
+ {
+  "k": "🕋",
+  "a": "Kâbe",
+  "n": "emoji · din",
+  "al": [
+   "Kabe",
+   "Beytullah",
+   "kaaba"
+  ]
+ },
+ {
+  "k": "📿",
+  "a": "tesbih",
+  "n": "emoji · din",
+  "al": [
+   "tespih",
+   "prayer beads"
+  ]
+ },
+ {
+  "k": "☪️",
+  "a": "yıldız ve hilal",
+  "n": "emoji · din",
+  "al": [
+   "İslam",
+   "hilal",
+   "star and crescent",
+   "☪"
+  ]
+ },
+ {
+  "k": "🛐",
+  "a": "ibadet yeri",
+  "n": "emoji · din",
+  "al": [
+   "ibadet",
+   "place of worship"
+  ]
+ },
+ {
+  "k": "🕍",
+  "a": "sinagog",
+  "n": "emoji · din",
+  "al": [
+   "havra",
+   "synagogue"
+  ]
+ },
+ {
+  "k": "⛪",
+  "a": "kilise",
+  "n": "emoji · din",
+  "al": [
+   "church"
+  ]
+ },
+ {
+  "k": "✡️",
+  "a": "Dâvûd yıldızı",
+  "n": "emoji · din",
+  "al": [
+   "star of David",
+   "✡"
+  ]
+ },
+ {
+  "k": "🕎",
+  "a": "menora",
+  "n": "emoji · din",
+  "al": [
+   "menorah"
+  ]
+ },
+ {
+  "k": "✝️",
+  "a": "haç",
+  "n": "emoji · din",
+  "al": [
+   "Latin haçı",
+   "cross",
+   "✝"
+  ]
+ },
+ {
+  "k": "☦️",
+  "a": "Ortodoks haçı",
+  "n": "emoji · din",
+  "al": [
+   "orthodox cross",
+   "☦"
+  ]
+ },
+ {
+  "k": "🕉️",
+  "a": "om",
+  "n": "emoji · din",
+  "al": [
+   "om",
+   "🕉"
+  ]
+ },
+ {
+  "k": "☸️",
+  "a": "dharma çarkı",
+  "n": "emoji · din",
+  "al": [
+   "Budizm",
+   "dharma wheel",
+   "☸"
+  ]
+ },
+ {
+  "k": "☯️",
+  "a": "yin yang",
+  "n": "emoji · din",
+  "al": [
+   "Taoizm",
+   "yin yang",
+   "☯"
+  ]
+ },
+ {
+  "k": "🪯",
+  "a": "khanda",
+  "n": "emoji · din",
+  "al": [
+   "Sihizm",
+   "khanda"
+  ]
+ },
+ {
+  "k": "✅",
+  "a": "onay kutusu",
+  "n": "emoji · sembol",
+  "al": [
+   "tamam",
+   "check"
+  ]
+ },
+ {
+  "k": "✔️",
+  "a": "onay işareti",
+  "n": "emoji · sembol",
+  "al": [
+   "tik",
+   "check mark",
+   "✔"
+  ]
+ },
+ {
+  "k": "❌",
+  "a": "çarpı",
+  "n": "emoji · sembol",
+  "al": [
+   "hayır",
+   "cross mark"
+  ]
+ },
+ {
+  "k": "❓",
+  "a": "soru işareti",
+  "n": "emoji · sembol",
+  "al": [
+   "soru",
+   "question"
+  ]
+ },
+ {
+  "k": "❗",
+  "a": "ünlem işareti",
+  "n": "emoji · sembol",
+  "al": [
+   "ünlem",
+   "exclamation"
+  ]
+ },
+ {
+  "k": "⚠️",
+  "a": "uyarı",
+  "n": "emoji · sembol",
+  "al": [
+   "dikkat",
+   "warning",
+   "⚠"
+  ]
+ },
+ {
+  "k": "⛔",
+  "a": "giriş yok",
+  "n": "emoji · sembol",
+  "al": [
+   "yasak",
+   "no entry"
+  ]
+ },
+ {
+  "k": "🚫",
+  "a": "yasak",
+  "n": "emoji · sembol",
+  "al": [
+   "prohibited"
+  ]
+ },
+ {
+  "k": "♻️",
+  "a": "geri dönüşüm",
+  "n": "emoji · sembol",
+  "al": [
+   "recycle",
+   "♻"
+  ]
+ },
+ {
+  "k": "💯",
+  "a": "yüz puan",
+  "n": "emoji · sembol",
+  "al": [
+   "tam not",
+   "100"
+  ]
+ },
+ {
+  "k": "🔴",
+  "a": "kırmızı daire",
+  "n": "emoji · sembol",
+  "al": [
+   "red circle"
+  ]
+ },
+ {
+  "k": "🟢",
+  "a": "yeşil daire",
+  "n": "emoji · sembol",
+  "al": [
+   "green circle"
+  ]
+ },
+ {
+  "k": "🔵",
+  "a": "mavi daire",
+  "n": "emoji · sembol",
+  "al": [
+   "blue circle"
+  ]
+ },
+ {
+  "k": "⬛",
+  "a": "siyah kare",
+  "n": "emoji · sembol",
+  "al": [
+   "black square"
+  ]
+ },
+ {
+  "k": "⬜",
+  "a": "beyaz kare",
+  "n": "emoji · sembol",
+  "al": [
+   "white square"
+  ]
+ },
+ {
+  "k": "➕",
+  "a": "artı",
+  "n": "emoji · sembol",
+  "al": [
+   "toplama",
+   "plus"
+  ]
+ },
+ {
+  "k": "➖",
+  "a": "eksi",
+  "n": "emoji · sembol",
+  "al": [
+   "çıkarma",
+   "minus"
+  ]
+ },
+ {
+  "k": "✖️",
+  "a": "çarpma",
+  "n": "emoji · sembol",
+  "al": [
+   "multiply",
+   "✖"
+  ]
+ },
+ {
+  "k": "➗",
+  "a": "bölme",
+  "n": "emoji · sembol",
+  "al": [
+   "divide"
+  ]
+ },
+ {
+  "k": "♾️",
+  "a": "sonsuzluk",
+  "n": "emoji · sembol",
+  "al": [
+   "sonsuz",
+   "infinity",
+   "♾"
+  ]
+ },
+ {
+  "k": "💲",
+  "a": "dolar işareti",
+  "n": "emoji · sembol",
+  "al": [
+   "dollar sign"
+  ]
+ },
+ {
+  "k": "©️",
+  "a": "telif hakkı",
+  "n": "emoji · sembol",
+  "al": [
+   "copyright",
+   "©"
+  ]
+ },
+ {
+  "k": "®️",
+  "a": "tescilli",
+  "n": "emoji · sembol",
+  "al": [
+   "registered",
+   "®"
+  ]
+ },
+ {
+  "k": "™️",
+  "a": "ticari marka",
+  "n": "emoji · sembol",
+  "al": [
+   "trademark",
+   "™"
+  ]
+ },
+ {
+  "k": "🔞",
+  "a": "18 yaş altı yasak",
+  "n": "emoji · sembol",
+  "al": [
+   "on sekiz",
+   "18"
+  ]
+ },
+ {
+  "k": "🆗",
+  "a": "OK düğmesi",
+  "n": "emoji · sembol",
+  "al": [
+   "ok"
+  ]
+ },
+ {
+  "k": "🆕",
+  "a": "yeni",
+  "n": "emoji · sembol",
+  "al": [
+   "new"
+  ]
+ },
+ {
+  "k": "🆓",
+  "a": "ücretsiz",
+  "n": "emoji · sembol",
+  "al": [
+   "free"
+  ]
+ },
+ {
+  "k": "🔝",
+  "a": "en üst",
+  "n": "emoji · sembol",
+  "al": [
+   "top"
+  ]
+ },
+ {
+  "k": "🔜",
+  "a": "yakında",
+  "n": "emoji · sembol",
+  "al": [
+   "soon"
+  ]
+ },
+ {
+  "k": "⏩",
+  "a": "ileri sar",
+  "n": "emoji · sembol",
+  "al": [
+   "fast forward"
+  ]
+ },
+ {
+  "k": "▶️",
+  "a": "oynat",
+  "n": "emoji · sembol",
+  "al": [
+   "play",
+   "▶"
+  ]
+ },
+ {
+  "k": "⏸️",
+  "a": "duraklat",
+  "n": "emoji · sembol",
+  "al": [
+   "pause",
+   "⏸"
+  ]
+ },
+ {
+  "k": "🔁",
+  "a": "tekrarla",
+  "n": "emoji · sembol",
+  "al": [
+   "repeat"
+  ]
+ },
+ {
+  "k": "🔊",
+  "a": "hoparlör",
+  "n": "emoji · sembol",
+  "al": [
+   "ses",
+   "speaker"
+  ]
+ },
+ {
+  "k": "🔇",
+  "a": "sessiz",
+  "n": "emoji · sembol",
+  "al": [
+   "mute"
+  ]
+ },
+ {
+  "k": "🔔",
+  "a": "zil",
+  "n": "emoji · sembol",
+  "al": [
+   "bildirim",
+   "bell"
+  ]
+ },
+ {
+  "k": "🎶",
+  "a": "notalar",
+  "n": "emoji · sembol",
+  "al": [
+   "melodi",
+   "notes"
+  ]
+ },
+ {
+  "k": "☮️",
+  "a": "barış simgesi",
+  "n": "emoji · sembol",
+  "al": [
+   "peace",
+   "☮"
+  ]
+ },
+ {
+  "k": "⚛️",
+  "a": "atom",
+  "n": "emoji · sembol",
+  "al": [
+   "atom",
+   "⚛"
+  ]
+ },
+ {
+  "k": "☢️",
+  "a": "radyoaktif",
+  "n": "emoji · sembol",
+  "al": [
+   "radioactive",
+   "☢"
+  ]
+ },
+ {
+  "k": "☣️",
+  "a": "biyolojik tehlike",
+  "n": "emoji · sembol",
+  "al": [
+   "biohazard",
+   "☣"
+  ]
+ },
+ {
+  "k": "♈",
+  "a": "Koç burcu",
+  "n": "emoji · sembol",
+  "al": [
+   "aries"
+  ]
+ },
+ {
+  "k": "♉",
+  "a": "Boğa burcu",
+  "n": "emoji · sembol",
+  "al": [
+   "taurus"
+  ]
+ },
+ {
+  "k": "♊",
+  "a": "İkizler burcu",
+  "n": "emoji · sembol",
+  "al": [
+   "gemini"
+  ]
+ },
+ {
+  "k": "♋",
+  "a": "Yengeç burcu",
+  "n": "emoji · sembol",
+  "al": [
+   "cancer"
+  ]
+ },
+ {
+  "k": "♌",
+  "a": "Aslan burcu",
+  "n": "emoji · sembol",
+  "al": [
+   "leo"
+  ]
+ },
+ {
+  "k": "♍",
+  "a": "Başak burcu",
+  "n": "emoji · sembol",
+  "al": [
+   "virgo"
+  ]
+ },
+ {
+  "k": "♎",
+  "a": "Terazi burcu",
+  "n": "emoji · sembol",
+  "al": [
+   "libra"
+  ]
+ },
+ {
+  "k": "♏",
+  "a": "Akrep burcu",
+  "n": "emoji · sembol",
+  "al": [
+   "scorpio"
+  ]
+ },
+ {
+  "k": "♐",
+  "a": "Yay burcu",
+  "n": "emoji · sembol",
+  "al": [
+   "sagittarius"
+  ]
+ },
+ {
+  "k": "♑",
+  "a": "Oğlak burcu",
+  "n": "emoji · sembol",
+  "al": [
+   "capricorn"
+  ]
+ },
+ {
+  "k": "♒",
+  "a": "Kova burcu",
+  "n": "emoji · sembol",
+  "al": [
+   "aquarius"
+  ]
+ },
+ {
+  "k": "♓",
+  "a": "Balık burcu",
+  "n": "emoji · sembol",
+  "al": [
+   "pisces"
+  ]
+ },
+ {
+  "k": "⏏️",
+  "a": "çıkar",
+  "n": "emoji · sembol",
+  "al": [
+   "eject",
+   "⏏"
+  ]
+ },
+ {
+  "k": "🏳️",
+  "a": "beyaz bayrak",
+  "n": "emoji · sembol",
+  "al": [
+   "teslim",
+   "white flag",
+   "🏳"
+  ]
+ },
+ {
+  "k": "🏴",
+  "a": "siyah bayrak",
+  "n": "emoji · sembol",
+  "al": [
+   "black flag"
+  ]
+ },
+ {
+  "k": "🏁",
+  "a": "damalı bayrak",
+  "n": "emoji · sembol",
+  "al": [
+   "yarış",
+   "finiş",
+   "chequered flag"
+  ]
+ },
+ {
+  "k": "🇹🇷",
+  "a": "Türkiye bayrağı",
+  "n": "emoji · bayrak",
+  "al": [
+   "Türkiye",
+   "ay yıldız",
+   "turkey"
+  ]
+ },
+ {
+  "k": "🇦🇿",
+  "a": "Azerbaycan bayrağı",
+  "n": "emoji · bayrak",
+  "al": [
+   "Azerbaycan",
+   "azerbaijan"
+  ]
+ },
+ {
+  "k": "🇹🇲",
+  "a": "Türkmenistan bayrağı",
+  "n": "emoji · bayrak",
+  "al": [
+   "turkmenistan"
+  ]
+ },
+ {
+  "k": "🇰🇿",
+  "a": "Kazakistan bayrağı",
+  "n": "emoji · bayrak",
+  "al": [
+   "kazakhstan"
+  ]
+ },
+ {
+  "k": "🇺🇿",
+  "a": "Özbekistan bayrağı",
+  "n": "emoji · bayrak",
+  "al": [
+   "uzbekistan"
+  ]
+ },
+ {
+  "k": "🇰🇬",
+  "a": "Kırgızistan bayrağı",
+  "n": "emoji · bayrak",
+  "al": [
+   "kyrgyzstan"
+  ]
+ },
+ {
+  "k": "🇧🇦",
+  "a": "Bosna-Hersek bayrağı",
+  "n": "emoji · bayrak",
+  "al": [
+   "Bosna",
+   "bosnia"
+  ]
+ },
+ {
+  "k": "🇸🇦",
+  "a": "Suudi Arabistan bayrağı",
+  "n": "emoji · bayrak",
+  "al": [
+   "saudi arabia"
+  ]
+ },
+ {
+  "k": "🇵🇸",
+  "a": "Filistin bayrağı",
+  "n": "emoji · bayrak",
+  "al": [
+   "palestine"
+  ]
+ },
+ {
+  "k": "🇪🇬",
+  "a": "Mısır bayrağı",
+  "n": "emoji · bayrak",
+  "al": [
+   "egypt"
+  ]
+ },
+ {
+  "k": "🇮🇶",
+  "a": "Irak bayrağı",
+  "n": "emoji · bayrak",
+  "al": [
+   "iraq"
+  ]
+ },
+ {
+  "k": "🇸🇾",
+  "a": "Suriye bayrağı",
+  "n": "emoji · bayrak",
+  "al": [
+   "syria"
+  ]
+ },
+ {
+  "k": "🇮🇷",
+  "a": "İran bayrağı",
+  "n": "emoji · bayrak",
+  "al": [
+   "iran"
+  ]
+ },
+ {
+  "k": "🇶🇦",
+  "a": "Katar bayrağı",
+  "n": "emoji · bayrak",
+  "al": [
+   "qatar"
+  ]
+ },
+ {
+  "k": "🇦🇪",
+  "a": "Birleşik Arap Emirlikleri bayrağı",
+  "n": "emoji · bayrak",
+  "al": [
+   "BAE",
+   "uae"
+  ]
+ },
+ {
+  "k": "🇲🇦",
+  "a": "Fas bayrağı",
+  "n": "emoji · bayrak",
+  "al": [
+   "morocco"
+  ]
+ },
+ {
+  "k": "🇵🇰",
+  "a": "Pakistan bayrağı",
+  "n": "emoji · bayrak",
+  "al": [
+   "pakistan"
+  ]
+ },
+ {
+  "k": "🇮🇩",
+  "a": "Endonezya bayrağı",
+  "n": "emoji · bayrak",
+  "al": [
+   "indonesia"
+  ]
+ },
+ {
+  "k": "🇲🇾",
+  "a": "Malezya bayrağı",
+  "n": "emoji · bayrak",
+  "al": [
+   "malaysia"
+  ]
+ },
+ {
+  "k": "🇮🇳",
+  "a": "Hindistan bayrağı",
+  "n": "emoji · bayrak",
+  "al": [
+   "india"
+  ]
+ },
+ {
+  "k": "🇨🇳",
+  "a": "Çin bayrağı",
+  "n": "emoji · bayrak",
+  "al": [
+   "china"
+  ]
+ },
+ {
+  "k": "🇯🇵",
+  "a": "Japonya bayrağı",
+  "n": "emoji · bayrak",
+  "al": [
+   "japan"
+  ]
+ },
+ {
+  "k": "🇰🇷",
+  "a": "Güney Kore bayrağı",
+  "n": "emoji · bayrak",
+  "al": [
+   "korea"
+  ]
+ },
+ {
+  "k": "🇷🇺",
+  "a": "Rusya bayrağı",
+  "n": "emoji · bayrak",
+  "al": [
+   "russia"
+  ]
+ },
+ {
+  "k": "🇺🇦",
+  "a": "Ukrayna bayrağı",
+  "n": "emoji · bayrak",
+  "al": [
+   "ukraine"
+  ]
+ },
+ {
+  "k": "🇩🇪",
+  "a": "Almanya bayrağı",
+  "n": "emoji · bayrak",
+  "al": [
+   "germany"
+  ]
+ },
+ {
+  "k": "🇫🇷",
+  "a": "Fransa bayrağı",
+  "n": "emoji · bayrak",
+  "al": [
+   "france"
+  ]
+ },
+ {
+  "k": "🇬🇧",
+  "a": "Birleşik Krallık bayrağı",
+  "n": "emoji · bayrak",
+  "al": [
+   "İngiltere",
+   "uk"
+  ]
+ },
+ {
+  "k": "🇮🇹",
+  "a": "İtalya bayrağı",
+  "n": "emoji · bayrak",
+  "al": [
+   "italy"
+  ]
+ },
+ {
+  "k": "🇪🇸",
+  "a": "İspanya bayrağı",
+  "n": "emoji · bayrak",
+  "al": [
+   "spain"
+  ]
+ },
+ {
+  "k": "🇳🇱",
+  "a": "Hollanda bayrağı",
+  "n": "emoji · bayrak",
+  "al": [
+   "netherlands"
+  ]
+ },
+ {
+  "k": "🇬🇷",
+  "a": "Yunanistan bayrağı",
+  "n": "emoji · bayrak",
+  "al": [
+   "greece"
+  ]
+ },
+ {
+  "k": "🇺🇸",
+  "a": "ABD bayrağı",
+  "n": "emoji · bayrak",
+  "al": [
+   "Amerika",
+   "usa"
+  ]
+ },
+ {
+  "k": "🇨🇦",
+  "a": "Kanada bayrağı",
+  "n": "emoji · bayrak",
+  "al": [
+   "canada"
+  ]
+ },
+ {
+  "k": "🇧🇷",
+  "a": "Brezilya bayrağı",
+  "n": "emoji · bayrak",
+  "al": [
+   "brazil"
+  ]
+ },
+ {
+  "k": "🇦🇷",
+  "a": "Arjantin bayrağı",
+  "n": "emoji · bayrak",
+  "al": [
+   "argentina"
+  ]
+ },
+ {
+  "k": "🇪🇺",
+  "a": "Avrupa Birliği bayrağı",
+  "n": "emoji · bayrak",
+  "al": [
+   "AB",
+   "eu"
+  ]
+ },
+ {
+  "k": "🇺🇳",
+  "a": "Birleşmiş Milletler bayrağı",
+  "n": "emoji · bayrak",
+  "al": [
+   "BM",
+   "un"
+  ]
+ }
+]

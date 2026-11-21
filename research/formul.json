@@ -1,0 +1,787 @@
+[
+ {
+  "k": "H2O",
+  "a": "Su (water)",
+  "n": "H₂O"
+ },
+ {
+  "k": "D2O",
+  "a": "Ağır su (heavy water)",
+  "n": "D₂O"
+ },
+ {
+  "k": "H2O2",
+  "a": "Hidrojen peroksit, oksijenli su (hydrogen peroxide)",
+  "n": "H₂O₂"
+ },
+ {
+  "k": "NaCl",
+  "a": "Sofra tuzu, sodyum klorür (table salt)",
+  "n": "NaCl"
+ },
+ {
+  "k": "CO2",
+  "a": "Karbondioksit (carbon dioxide)",
+  "n": "CO₂"
+ },
+ {
+  "k": "CO",
+  "a": "Karbonmonoksit (carbon monoxide)",
+  "n": "CO"
+ },
+ {
+  "k": "O2",
+  "a": "Oksijen (oxygen)",
+  "n": "O₂"
+ },
+ {
+  "k": "O3",
+  "a": "Ozon (ozone)",
+  "n": "O₃"
+ },
+ {
+  "k": "N2",
+  "a": "Azot, nitrojen (nitrogen)",
+  "n": "N₂"
+ },
+ {
+  "k": "H2",
+  "a": "Hidrojen (hydrogen)",
+  "n": "H₂"
+ },
+ {
+  "k": "Cl2",
+  "a": "Klor (chlorine)",
+  "n": "Cl₂"
+ },
+ {
+  "k": "F2",
+  "a": "Flor (fluorine)",
+  "n": "F₂"
+ },
+ {
+  "k": "Br2",
+  "a": "Brom (bromine)",
+  "n": "Br₂"
+ },
+ {
+  "k": "I2",
+  "a": "İyot (iodine)",
+  "n": "I₂"
+ },
+ {
+  "k": "He",
+  "a": "Helyum (helium)",
+  "n": "He"
+ },
+ {
+  "k": "Ne",
+  "a": "Neon (neon)",
+  "n": "Ne"
+ },
+ {
+  "k": "Ar",
+  "a": "Argon (argon)",
+  "n": "Ar"
+ },
+ {
+  "k": "S8",
+  "a": "Kükürt (sulfur)",
+  "n": "S₈"
+ },
+ {
+  "k": "P4",
+  "a": "Beyaz fosfor (white phosphorus)",
+  "n": "P₄"
+ },
+ {
+  "k": "C60",
+  "a": "Fulleren, buckminsterfulleren (fullerene)",
+  "n": "C₆₀"
+ },
+ {
+  "k": "NH3",
+  "a": "Amonyak (ammonia)",
+  "n": "NH₃"
+ },
+ {
+  "k": "N2O",
+  "a": "Diazot monoksit, güldürücü gaz (nitrous oxide)",
+  "n": "N₂O"
+ },
+ {
+  "k": "NO",
+  "a": "Azot monoksit (nitric oxide)",
+  "n": "NO"
+ },
+ {
+  "k": "NO2",
+  "a": "Azot dioksit (nitrogen dioxide)",
+  "n": "NO₂"
+ },
+ {
+  "k": "SO2",
+  "a": "Kükürt dioksit (sulfur dioxide)",
+  "n": "SO₂"
+ },
+ {
+  "k": "SO3",
+  "a": "Kükürt trioksit (sulfur trioxide)",
+  "n": "SO₃"
+ },
+ {
+  "k": "H2S",
+  "a": "Hidrojen sülfür (hydrogen sulfide)",
+  "n": "H₂S"
+ },
+ {
+  "k": "HCN",
+  "a": "Hidrojen siyanür (hydrogen cyanide)",
+  "n": "HCN"
+ },
+ {
+  "k": "SF6",
+  "a": "Kükürt hekzaflorür (sulfur hexafluoride)",
+  "n": "SF₆"
+ },
+ {
+  "k": "UF6",
+  "a": "Uranyum hekzaflorür (uranium hexafluoride)",
+  "n": "UF₆"
+ },
+ {
+  "k": "CH4",
+  "a": "Metan (methane)",
+  "n": "CH₄"
+ },
+ {
+  "k": "C2H6",
+  "a": "Etan (ethane)",
+  "n": "C₂H₆"
+ },
+ {
+  "k": "C3H8",
+  "a": "Propan (propane)",
+  "n": "C₃H₈"
+ },
+ {
+  "k": "C4H10",
+  "a": "Bütan (butane)",
+  "n": "C₄H₁₀"
+ },
+ {
+  "k": "C8H18",
+  "a": "Oktan (octane)",
+  "n": "C₈H₁₈"
+ },
+ {
+  "k": "C2H4",
+  "a": "Etilen, eten (ethylene)",
+  "n": "C₂H₄"
+ },
+ {
+  "k": "C2H2",
+  "a": "Asetilen, etin (acetylene)",
+  "n": "C₂H₂"
+ },
+ {
+  "k": "C6H6",
+  "a": "Benzen (benzene)",
+  "n": "C₆H₆"
+ },
+ {
+  "k": "C7H8",
+  "a": "Toluen (toluene)",
+  "n": "C₇H₈"
+ },
+ {
+  "k": "C8H8",
+  "a": "Stiren (styrene)",
+  "n": "C₈H₈"
+ },
+ {
+  "k": "C10H8",
+  "a": "Naftalin (naphthalene)",
+  "n": "C₁₀H₈"
+ },
+ {
+  "k": "C2H3Cl",
+  "a": "Vinil klorür (vinyl chloride)",
+  "n": "C₂H₃Cl"
+ },
+ {
+  "k": "C2F4",
+  "a": "Tetrafloroetilen, teflon monomeri (tetrafluoroethylene)",
+  "n": "C₂F₄"
+ },
+ {
+  "k": "CCl2F2",
+  "a": "Freon-12, diklorodiflorometan (dichlorodifluoromethane)",
+  "n": "CCl₂F₂"
+ },
+ {
+  "k": "CHCl3",
+  "a": "Kloroform (chloroform)",
+  "n": "CHCl₃"
+ },
+ {
+  "k": "CCl4",
+  "a": "Karbon tetraklorür (carbon tetrachloride)",
+  "n": "CCl₄"
+ },
+ {
+  "k": "CH3OH",
+  "a": "Metanol, metil alkol (methanol)",
+  "n": "CH₃OH"
+ },
+ {
+  "k": "C2H5OH",
+  "a": "Etanol, etil alkol (ethanol)",
+  "n": "C₂H₅OH"
+ },
+ {
+  "k": "C3H8O",
+  "a": "İzopropil alkol (isopropyl alcohol)",
+  "n": "C₃H₈O"
+ },
+ {
+  "k": "C2H6O2",
+  "a": "Etilen glikol, antifriz (ethylene glycol)",
+  "n": "C₂H₆O₂"
+ },
+ {
+  "k": "C3H8O3",
+  "a": "Gliserin (glycerol)",
+  "n": "C₃H₈O₃"
+ },
+ {
+  "k": "C4H10O",
+  "a": "Dietil eter (diethyl ether)",
+  "n": "C₄H₁₀O"
+ },
+ {
+  "k": "C3H6O",
+  "a": "Aseton (acetone)",
+  "n": "C₃H₆O"
+ },
+ {
+  "k": "CH2O",
+  "a": "Formaldehit (formaldehyde)",
+  "n": "CH₂O"
+ },
+ {
+  "k": "C6H5OH",
+  "a": "Fenol (phenol)",
+  "n": "C₆H₅OH"
+ },
+ {
+  "k": "HCOOH",
+  "a": "Formik asit, karınca asidi (formic acid)",
+  "n": "HCOOH"
+ },
+ {
+  "k": "CH3COOH",
+  "a": "Asetik asit, sirke asidi (acetic acid)",
+  "n": "CH₃COOH"
+ },
+ {
+  "k": "C3H6O3",
+  "a": "Laktik asit, süt asidi (lactic acid)",
+  "n": "C₃H₆O₃"
+ },
+ {
+  "k": "C2H2O4",
+  "a": "Okzalik asit (oxalic acid)",
+  "n": "C₂H₂O₄"
+ },
+ {
+  "k": "C6H8O7",
+  "a": "Sitrik asit, limon tuzu (citric acid)",
+  "n": "C₆H₈O₇"
+ },
+ {
+  "k": "C6H8O6",
+  "a": "Askorbik asit, C vitamini (ascorbic acid)",
+  "n": "C₆H₈O₆"
+ },
+ {
+  "k": "C6H5COOH",
+  "a": "Benzoik asit (benzoic acid)",
+  "n": "C₆H₅COOH"
+ },
+ {
+  "k": "C7H6O3",
+  "a": "Salisilik asit (salicylic acid)",
+  "n": "C₇H₆O₃"
+ },
+ {
+  "k": "C9H8O4",
+  "a": "Aspirin, asetilsalisilik asit (aspirin)",
+  "n": "C₉H₈O₄"
+ },
+ {
+  "k": "C8H9NO2",
+  "a": "Parasetamol (paracetamol)",
+  "n": "C₈H₉NO₂"
+ },
+ {
+  "k": "C8H10N4O2",
+  "a": "Kafein (caffeine)",
+  "n": "C₈H₁₀N₄O₂"
+ },
+ {
+  "k": "C10H14N2",
+  "a": "Nikotin (nicotine)",
+  "n": "C₁₀H₁₄N₂"
+ },
+ {
+  "k": "C17H19NO3",
+  "a": "Morfin (morphine)",
+  "n": "C₁₇H₁₉NO₃"
+ },
+ {
+  "k": "C10H20O",
+  "a": "Mentol (menthol)",
+  "n": "C₁₀H₂₀O"
+ },
+ {
+  "k": "C10H16O",
+  "a": "Kâfur (camphor)",
+  "n": "C₁₀H₁₆O"
+ },
+ {
+  "k": "C6H12O6",
+  "a": "Glikoz (glucose)",
+  "n": "C₆H₁₂O₆"
+ },
+ {
+  "k": "C12H22O11",
+  "a": "Sakaroz, sofra şekeri (sucrose)",
+  "n": "C₁₂H₂₂O₁₁"
+ },
+ {
+  "k": "(C6H10O5)n",
+  "a": "Nişasta, selüloz (starch, cellulose)",
+  "n": "(C₆H₁₀O₅)ₙ"
+ },
+ {
+  "k": "C27H46O",
+  "a": "Kolesterol (cholesterol)",
+  "n": "C₂₇H₄₆O"
+ },
+ {
+  "k": "C40H56",
+  "a": "Beta karoten (beta-carotene)",
+  "n": "C₄₀H₅₆"
+ },
+ {
+  "k": "C55H72MgN4O5",
+  "a": "Klorofil a (chlorophyll a)",
+  "n": "C₅₅H₇₂MgN₄O₅"
+ },
+ {
+  "k": "C5H5N5",
+  "a": "Adenin (adenine)",
+  "n": "C₅H₅N₅"
+ },
+ {
+  "k": "C2H5NO2",
+  "a": "Glisin (glycine)",
+  "n": "C₂H₅NO₂"
+ },
+ {
+  "k": "C5H8NNaO4",
+  "a": "Monosodyum glutamat (MSG)",
+  "n": "C₅H₈NNaO₄"
+ },
+ {
+  "k": "CO(NH2)2",
+  "a": "Üre (urea)",
+  "n": "CO(NH₂)₂"
+ },
+ {
+  "k": "C3H5N3O9",
+  "a": "Nitrogliserin (nitroglycerin)",
+  "n": "C₃H₅N₃O₉"
+ },
+ {
+  "k": "C7H5N3O6",
+  "a": "TNT, trinitrotoluen (trinitrotoluene)",
+  "n": "C₇H₅N₃O₆"
+ },
+ {
+  "k": "C8H11NO2",
+  "a": "Dopamin (dopamine)",
+  "n": "C₈H₁₁NO₂"
+ },
+ {
+  "k": "C10H12N2O",
+  "a": "Serotonin (serotonin)",
+  "n": "C₁₀H₁₂N₂O"
+ },
+ {
+  "k": "HCl",
+  "a": "Hidroklorik asit, tuz ruhu (hydrochloric acid)",
+  "n": "HCl"
+ },
+ {
+  "k": "H2SO4",
+  "a": "Sülfürik asit, zaç yağı (sulfuric acid)",
+  "n": "H₂SO₄"
+ },
+ {
+  "k": "HNO3",
+  "a": "Nitrik asit, kezzap (nitric acid)",
+  "n": "HNO₃"
+ },
+ {
+  "k": "H3PO4",
+  "a": "Fosforik asit (phosphoric acid)",
+  "n": "H₃PO₄"
+ },
+ {
+  "k": "H2CO3",
+  "a": "Karbonik asit (carbonic acid)",
+  "n": "H₂CO₃"
+ },
+ {
+  "k": "HF",
+  "a": "Hidroflorik asit (hydrofluoric acid)",
+  "n": "HF"
+ },
+ {
+  "k": "HClO4",
+  "a": "Perklorik asit (perchloric acid)",
+  "n": "HClO₄"
+ },
+ {
+  "k": "H3BO3",
+  "a": "Borik asit (boric acid)",
+  "n": "H₃BO₃"
+ },
+ {
+  "k": "NaOH",
+  "a": "Sodyum hidroksit, sud kostik (sodium hydroxide)",
+  "n": "NaOH"
+ },
+ {
+  "k": "KOH",
+  "a": "Potasyum hidroksit, potas kostik (potassium hydroxide)",
+  "n": "KOH"
+ },
+ {
+  "k": "Ca(OH)2",
+  "a": "Sönmüş kireç, kalsiyum hidroksit (slaked lime)",
+  "n": "Ca(OH)₂"
+ },
+ {
+  "k": "Mg(OH)2",
+  "a": "Magnezyum hidroksit, magnezya sütü (milk of magnesia)",
+  "n": "Mg(OH)₂"
+ },
+ {
+  "k": "CaO",
+  "a": "Sönmemiş kireç, kalsiyum oksit (quicklime)",
+  "n": "CaO"
+ },
+ {
+  "k": "MgO",
+  "a": "Magnezyum oksit (magnesium oxide)",
+  "n": "MgO"
+ },
+ {
+  "k": "ZnO",
+  "a": "Çinko oksit (zinc oxide)",
+  "n": "ZnO"
+ },
+ {
+  "k": "CaCO3",
+  "a": "Kalsiyum karbonat, kireç taşı, kalsit (calcium carbonate)",
+  "n": "CaCO₃"
+ },
+ {
+  "k": "NaHCO3",
+  "a": "Karbonat, sodyum bikarbonat (baking soda)",
+  "n": "NaHCO₃"
+ },
+ {
+  "k": "Na2CO3",
+  "a": "Çamaşır sodası, sodyum karbonat (washing soda)",
+  "n": "Na₂CO₃"
+ },
+ {
+  "k": "NaClO",
+  "a": "Sodyum hipoklorit, çamaşır suyu (bleach)",
+  "n": "NaClO"
+ },
+ {
+  "k": "KCl",
+  "a": "Potasyum klorür (potassium chloride)",
+  "n": "KCl"
+ },
+ {
+  "k": "KI",
+  "a": "Potasyum iyodür (potassium iodide)",
+  "n": "KI"
+ },
+ {
+  "k": "NaF",
+  "a": "Sodyum florür (sodium fluoride)",
+  "n": "NaF"
+ },
+ {
+  "k": "CaCl2",
+  "a": "Kalsiyum klorür (calcium chloride)",
+  "n": "CaCl₂"
+ },
+ {
+  "k": "MgCl2",
+  "a": "Magnezyum klorür (magnesium chloride)",
+  "n": "MgCl₂"
+ },
+ {
+  "k": "KNO3",
+  "a": "Güherçile, potasyum nitrat (saltpeter)",
+  "n": "KNO₃"
+ },
+ {
+  "k": "NaNO3",
+  "a": "Şili güherçilesi, sodyum nitrat (Chile saltpeter)",
+  "n": "NaNO₃"
+ },
+ {
+  "k": "NaNO2",
+  "a": "Sodyum nitrit (sodium nitrite)",
+  "n": "NaNO₂"
+ },
+ {
+  "k": "NH4Cl",
+  "a": "Nişadır, amonyum klorür (ammonium chloride)",
+  "n": "NH₄Cl"
+ },
+ {
+  "k": "NH4NO3",
+  "a": "Amonyum nitrat (ammonium nitrate)",
+  "n": "NH₄NO₃"
+ },
+ {
+  "k": "(NH4)2SO4",
+  "a": "Amonyum sülfat (ammonium sulfate)",
+  "n": "(NH₄)₂SO₄"
+ },
+ {
+  "k": "Na2SO4",
+  "a": "Sodyum sülfat (sodium sulfate)",
+  "n": "Na₂SO₄"
+ },
+ {
+  "k": "Na2S2O3",
+  "a": "Sodyum tiyosülfat (sodium thiosulfate)",
+  "n": "Na₂S₂O₃"
+ },
+ {
+  "k": "KMnO4",
+  "a": "Potasyum permanganat (potassium permanganate)",
+  "n": "KMnO₄"
+ },
+ {
+  "k": "K2Cr2O7",
+  "a": "Potasyum dikromat (potassium dichromate)",
+  "n": "K₂Cr₂O₇"
+ },
+ {
+  "k": "KClO3",
+  "a": "Potasyum klorat (potassium chlorate)",
+  "n": "KClO₃"
+ },
+ {
+  "k": "AgNO3",
+  "a": "Gümüş nitrat, cehennem taşı (silver nitrate)",
+  "n": "AgNO₃"
+ },
+ {
+  "k": "AgCl",
+  "a": "Gümüş klorür (silver chloride)",
+  "n": "AgCl"
+ },
+ {
+  "k": "NaN3",
+  "a": "Sodyum azid, hava yastığı gazı kaynağı (sodium azide)",
+  "n": "NaN₃"
+ },
+ {
+  "k": "CaC2",
+  "a": "Kalsiyum karbür, karpit (calcium carbide)",
+  "n": "CaC₂"
+ },
+ {
+  "k": "SiC",
+  "a": "Silisyum karbür (silicon carbide)",
+  "n": "SiC"
+ },
+ {
+  "k": "Li2CO3",
+  "a": "Lityum karbonat (lithium carbonate)",
+  "n": "Li₂CO₃"
+ },
+ {
+  "k": "Ca3(PO4)2",
+  "a": "Kalsiyum fosfat (calcium phosphate)",
+  "n": "Ca₃(PO₄)₂"
+ },
+ {
+  "k": "CuSO4.5H2O",
+  "a": "Göztaşı, bakır(II) sülfat pentahidrat (blue vitriol)",
+  "n": "CuSO₄·5H₂O"
+ },
+ {
+  "k": "MgSO4.7H2O",
+  "a": "İngiliz tuzu, Epsom tuzu (Epsom salt)",
+  "n": "MgSO₄·7H₂O"
+ },
+ {
+  "k": "CaSO4.2H2O",
+  "a": "Alçı taşı, jips (gypsum)",
+  "n": "CaSO₄·2H₂O"
+ },
+ {
+  "k": "Na2B4O7.10H2O",
+  "a": "Boraks (borax)",
+  "n": "Na₂B₄O₇·10H₂O"
+ },
+ {
+  "k": "SiO2",
+  "a": "Silika, kuvars, kum (silica, quartz)",
+  "n": "SiO₂"
+ },
+ {
+  "k": "Al2O3",
+  "a": "Alüminyum oksit, korund (corundum)",
+  "n": "Al₂O₃"
+ },
+ {
+  "k": "Fe2O3",
+  "a": "Hematit, demir(III) oksit, pas (hematite)",
+  "n": "Fe₂O₃"
+ },
+ {
+  "k": "Fe3O4",
+  "a": "Manyetit (magnetite)",
+  "n": "Fe₃O₄"
+ },
+ {
+  "k": "FeS2",
+  "a": "Pirit, aptal altını (pyrite)",
+  "n": "FeS₂"
+ },
+ {
+  "k": "FeCO3",
+  "a": "Siderit (siderite)",
+  "n": "FeCO₃"
+ },
+ {
+  "k": "FeCr2O4",
+  "a": "Kromit (chromite)",
+  "n": "FeCr₂O₄"
+ },
+ {
+  "k": "PbS",
+  "a": "Galen (galena)",
+  "n": "PbS"
+ },
+ {
+  "k": "ZnS",
+  "a": "Sfalerit (sphalerite)",
+  "n": "ZnS"
+ },
+ {
+  "k": "HgS",
+  "a": "Zinober (cinnabar)",
+  "n": "HgS"
+ },
+ {
+  "k": "Cu2S",
+  "a": "Kalkosit (chalcocite)",
+  "n": "Cu₂S"
+ },
+ {
+  "k": "CuFeS2",
+  "a": "Kalkopirit (chalcopyrite)",
+  "n": "CuFeS₂"
+ },
+ {
+  "k": "MoS2",
+  "a": "Molibdenit (molybdenite)",
+  "n": "MoS₂"
+ },
+ {
+  "k": "SnO2",
+  "a": "Kasiterit (cassiterite)",
+  "n": "SnO₂"
+ },
+ {
+  "k": "TiO2",
+  "a": "Titanyum dioksit, rutil (rutile)",
+  "n": "TiO₂"
+ },
+ {
+  "k": "MnO2",
+  "a": "Piroluzit, mangan dioksit (pyrolusite)",
+  "n": "MnO₂"
+ },
+ {
+  "k": "CaF2",
+  "a": "Florit (fluorite)",
+  "n": "CaF₂"
+ },
+ {
+  "k": "BaSO4",
+  "a": "Barit (baryte)",
+  "n": "BaSO₄"
+ },
+ {
+  "k": "MgCO3",
+  "a": "Manyezit (magnesite)",
+  "n": "MgCO₃"
+ },
+ {
+  "k": "CaMg(CO3)2",
+  "a": "Dolomit (dolomite)",
+  "n": "CaMg(CO₃)₂"
+ },
+ {
+  "k": "ZrSiO4",
+  "a": "Zirkon (zircon)",
+  "n": "ZrSiO₄"
+ },
+ {
+  "k": "KAlSi3O8",
+  "a": "Ortoklaz, potasyum feldspat (orthoclase)",
+  "n": "KAlSi₃O₈"
+ },
+ {
+  "k": "NaAlSi3O8",
+  "a": "Albit (albite)",
+  "n": "NaAlSi₃O₈"
+ },
+ {
+  "k": "Mg3Si4O10(OH)2",
+  "a": "Talk (talc)",
+  "n": "Mg₃Si₄O₁₀(OH)₂"
+ },
+ {
+  "k": "Be3Al2Si6O18",
+  "a": "Beril, zümrüt (beryl, emerald)",
+  "n": "Be₃Al₂Si₆O₁₈"
+ },
+ {
+  "k": "Ca5(PO4)3(OH)",
+  "a": "Hidroksiapatit, kemik ve diş minerali (hydroxyapatite)",
+  "n": "Ca₅(PO₄)₃(OH)"
+ },
+ {
+  "k": "Pb3O4",
+  "a": "Sülüğen, minyum (red lead)",
+  "n": "Pb₃O₄"
+ }
+]

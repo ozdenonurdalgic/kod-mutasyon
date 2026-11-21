@@ -1,0 +1,2867 @@
+[
+ {
+  "k": "-776",
+  "a": "İlk Olimpiyat Oyunları",
+  "n": "Antik Yunan · Olympia"
+ },
+ {
+  "k": "-753",
+  "a": "Roma'nın kuruluşu (efsaneye göre)",
+  "n": "Roma · Romulus"
+ },
+ {
+  "k": "-490",
+  "a": "Maraton Savaşı",
+  "n": "Antik Yunan · Atina–Pers"
+ },
+ {
+  "k": "-480",
+  "a": "Termopylai ve Salamis savaşları",
+  "n": "Antik Yunan · Leonidas"
+ },
+ {
+  "k": "-399",
+  "a": "Sokrates'in idamı",
+  "n": "Antik Yunan · felsefe"
+ },
+ {
+  "k": "-336",
+  "a": "Büyük İskender'in tahta çıkışı",
+  "n": "Makedonya · İskender"
+ },
+ {
+  "k": "-333",
+  "a": "İssos Savaşı",
+  "n": "Makedonya · İskender–III. Darius"
+ },
+ {
+  "k": "-331",
+  "a": "Gaugamela Savaşı",
+  "n": "Makedonya · İskender"
+ },
+ {
+  "k": "-323",
+  "a": "Büyük İskender'in ölümü",
+  "n": "Makedonya · Babil"
+ },
+ {
+  "k": "-221",
+  "a": "Çin'in birleşmesi, Qin hanedanı",
+  "n": "Çin · Qin Shi Huang"
+ },
+ {
+  "k": "-209",
+  "a": "Mete Han'ın Hun tahtına çıkışı",
+  "n": "Asya Hun · Mete Han"
+ },
+ {
+  "k": "-44",
+  "a": "Jül Sezar'ın öldürülmesi",
+  "n": "Roma · Sezar"
+ },
+ {
+  "k": "-31",
+  "a": "Aktium Savaşı",
+  "n": "Roma · Octavianus–Antonius"
+ },
+ {
+  "k": "-27",
+  "a": "Augustus'un imparatorluğu",
+  "n": "Roma · Augustus"
+ },
+ {
+  "k": "70",
+  "a": "Kudüs'ün ve Mabed'in Romalılarca yıkılışı",
+  "n": "Roma · Titus"
+ },
+ {
+  "k": "79",
+  "a": "Vezüv patlaması, Pompeii'nin gömülmesi",
+  "n": "Roma · Pompeii"
+ },
+ {
+  "k": "313",
+  "a": "Milano Fermanı",
+  "n": "Roma · Konstantin"
+ },
+ {
+  "k": "325",
+  "a": "I. İznik Konsili",
+  "n": "Roma · Konstantin"
+ },
+ {
+  "k": "330",
+  "a": "Konstantinopolis'in başkent oluşu",
+  "n": "Roma · Konstantin"
+ },
+ {
+  "k": "375",
+  "a": "Kavimler Göçü'nün başlaması",
+  "n": "Avrupa · Hunlar"
+ },
+ {
+  "k": "395",
+  "a": "Roma İmparatorluğu'nun ikiye ayrılması",
+  "n": "Roma · Theodosius"
+ },
+ {
+  "k": "410",
+  "a": "Roma'nın Vizigotlarca yağması",
+  "n": "Roma · Alarik"
+ },
+ {
+  "k": "451",
+  "a": "Katalaun Savaşı",
+  "n": "Avrupa Hun · Attila"
+ },
+ {
+  "k": "453",
+  "a": "Attila'nın ölümü",
+  "n": "Avrupa Hun · Attila"
+ },
+ {
+  "k": "476",
+  "a": "Batı Roma'nın yıkılışı",
+  "n": "Roma · Odoaker"
+ },
+ {
+  "k": "537",
+  "a": "Ayasofya'nın tamamlanması",
+  "n": "Bizans · Justinianus"
+ },
+ {
+  "k": "552",
+  "a": "Göktürk Devleti'nin kuruluşu",
+  "n": "Göktürk · Bumin Kağan"
+ },
+ {
+  "k": "571",
+  "a": "Hz. Muhammed'in doğumu (Fil Yılı)",
+  "n": "Mekke · Hz. Peygamber"
+ },
+ {
+  "k": "610",
+  "a": "İlk vahiy (Hira)",
+  "n": "İslâm · Hz. Peygamber"
+ },
+ {
+  "k": "615",
+  "a": "Habeşistan'a ilk hicret",
+  "n": "İslâm · Hz. Osman, Hz. Rukiyye"
+ },
+ {
+  "k": "619",
+  "a": "Hüzün Yılı: Hz. Hatice ve Ebû Tâlib'in vefatı",
+  "n": "İslâm · Hz. Peygamber"
+ },
+ {
+  "k": "621",
+  "a": "Birinci Akabe Biatı",
+  "n": "İslâm · Medineliler"
+ },
+ {
+  "k": "622",
+  "a": "Hicret",
+  "n": "İslâm · Mekke'den Medine'ye"
+ },
+ {
+  "k": "622",
+  "a": "İkinci Akabe Biatı",
+  "n": "İslâm · Medineliler"
+ },
+ {
+  "k": "624",
+  "a": "Bedir Savaşı",
+  "n": "İslâm · Hz. Peygamber"
+ },
+ {
+  "k": "624",
+  "a": "Kıblenin Kâbe'ye çevrilmesi",
+  "n": "İslâm · Medine"
+ },
+ {
+  "k": "625",
+  "a": "Uhud Savaşı",
+  "n": "İslâm · Hz. Hamza'nın şehâdeti"
+ },
+ {
+  "k": "627",
+  "a": "Hendek Savaşı",
+  "n": "İslâm · Medine müdafaası"
+ },
+ {
+  "k": "628",
+  "a": "Hudeybiye Antlaşması",
+  "n": "İslâm · Hz. Peygamber–Kureyş"
+ },
+ {
+  "k": "628",
+  "a": "Hayber'in fethi",
+  "n": "İslâm · Hz. Ali"
+ },
+ {
+  "k": "629",
+  "a": "Mûte Savaşı",
+  "n": "İslâm · Zeyd b. Hârise, Câfer-i Tayyâr"
+ },
+ {
+  "k": "630",
+  "a": "Mekke'nin fethi",
+  "n": "İslâm · Hz. Peygamber"
+ },
+ {
+  "k": "630",
+  "a": "Huneyn Savaşı",
+  "n": "İslâm · Hevâzin"
+ },
+ {
+  "k": "630",
+  "a": "Tebük Seferi",
+  "n": "İslâm · Bizans sınırı"
+ },
+ {
+  "k": "630",
+  "a": "Doğu Göktürk Kağanlığı'nın Çin'e bağlanması",
+  "n": "Göktürk · Tang"
+ },
+ {
+  "k": "632",
+  "a": "Veda Haccı",
+  "n": "İslâm · Arafat hutbesi"
+ },
+ {
+  "k": "632",
+  "a": "Hz. Muhammed'in vefatı",
+  "n": "İslâm · Medine"
+ },
+ {
+  "k": "632",
+  "a": "Hz. Ebû Bekir'in halifeliği",
+  "n": "Hulefâ-yi Râşidîn · Hz. Ebû Bekir"
+ },
+ {
+  "k": "634",
+  "a": "Hz. Ömer'in halifeliği",
+  "n": "Hulefâ-yi Râşidîn · Hz. Ömer"
+ },
+ {
+  "k": "634",
+  "a": "Ecnâdeyn Savaşı",
+  "n": "İslâm · Hâlid b. Velîd"
+ },
+ {
+  "k": "636",
+  "a": "Yermük Savaşı",
+  "n": "İslâm · Hâlid b. Velîd–Bizans"
+ },
+ {
+  "k": "636",
+  "a": "Kādisiyye Savaşı",
+  "n": "İslâm · Sa'd b. Ebû Vakkās–Sâsânî"
+ },
+ {
+  "k": "637",
+  "a": "Kudüs'ün fethi",
+  "n": "İslâm · Hz. Ömer"
+ },
+ {
+  "k": "642",
+  "a": "Nihâvend Savaşı (Fethu'l-fütûh)",
+  "n": "İslâm · Sâsânîlerin çöküşü"
+ },
+ {
+  "k": "644",
+  "a": "Hz. Ömer'in şehâdeti, Hz. Osman'ın halifeliği",
+  "n": "Hulefâ-yi Râşidîn · Hz. Osman"
+ },
+ {
+  "k": "651",
+  "a": "Son Sâsânî hükümdarı III. Yezdicerd'in ölümü",
+  "n": "İran · Sâsânî"
+ },
+ {
+  "k": "656",
+  "a": "Hz. Osman'ın şehâdeti, Hz. Ali'nin halifeliği",
+  "n": "Hulefâ-yi Râşidîn · Hz. Ali"
+ },
+ {
+  "k": "656",
+  "a": "Cemel Vak'ası",
+  "n": "İslâm · Hz. Ali–Hz. Âişe"
+ },
+ {
+  "k": "657",
+  "a": "Sıffîn Savaşı",
+  "n": "İslâm · Hz. Ali–Muâviye"
+ },
+ {
+  "k": "661",
+  "a": "Hz. Ali'nin şehâdeti",
+  "n": "Hulefâ-yi Râşidîn · Kûfe"
+ },
+ {
+  "k": "661",
+  "a": "Emevî Devleti'nin kuruluşu",
+  "n": "Emevî · Muâviye"
+ },
+ {
+  "k": "674",
+  "a": "İstanbul'un ilk Arap kuşatması",
+  "n": "Emevî · Muâviye"
+ },
+ {
+  "k": "680",
+  "a": "Kerbelâ",
+  "n": "Emevî · Hz. Hüseyin'in şehâdeti"
+ },
+ {
+  "k": "682",
+  "a": "İkinci Göktürk Kağanlığı'nın kuruluşu",
+  "n": "Göktürk · İlteriş Kutluk Kağan"
+ },
+ {
+  "k": "691",
+  "a": "Kubbetü's-Sahre'nin tamamlanması",
+  "n": "Emevî · Abdülmelik"
+ },
+ {
+  "k": "692",
+  "a": "Abdullah b. Zübeyr'in şehâdeti",
+  "n": "Emevî · Haccâc, Mekke kuşatması"
+ },
+ {
+  "k": "711",
+  "a": "Endülüs'ün fethi",
+  "n": "Emevî · Târık b. Ziyâd"
+ },
+ {
+  "k": "717",
+  "a": "İstanbul'un ikinci Arap kuşatması",
+  "n": "Emevî · Mesleme"
+ },
+ {
+  "k": "732",
+  "a": "Puvatya (Tours) Savaşı",
+  "n": "Emevî · Abdurrahman el-Gâfikī–Charles Martel"
+ },
+ {
+  "k": "732",
+  "a": "Kül Tigin Yazıtı",
+  "n": "Göktürk · Orhun Yazıtları"
+ },
+ {
+  "k": "735",
+  "a": "Bilge Kağan Yazıtı",
+  "n": "Göktürk · Orhun Yazıtları"
+ },
+ {
+  "k": "744",
+  "a": "Uygur Kağanlığı'nın kuruluşu",
+  "n": "Uygur · Kutluk Bilge Kül Kağan"
+ },
+ {
+  "k": "750",
+  "a": "Abbâsî Devleti'nin kuruluşu (Zâb Savaşı)",
+  "n": "Abbâsî · Ebü'l-Abbas es-Seffâh"
+ },
+ {
+  "k": "751",
+  "a": "Talas Savaşı",
+  "n": "Abbâsî–Çin · Ziyâd b. Sâlih"
+ },
+ {
+  "k": "756",
+  "a": "Endülüs Emevî Devleti'nin kuruluşu",
+  "n": "Endülüs · I. Abdurrahman"
+ },
+ {
+  "k": "762",
+  "a": "Bağdat'ın kuruluşu",
+  "n": "Abbâsî · Ebû Ca'fer el-Mansûr"
+ },
+ {
+  "k": "767",
+  "a": "İmam Ebû Hanîfe'nin vefatı",
+  "n": "Fıkıh · Hanefî mezhebi"
+ },
+ {
+  "k": "786",
+  "a": "Hârûnürreşîd'in halifeliği",
+  "n": "Abbâsî · Hârûnürreşîd"
+ },
+ {
+  "k": "795",
+  "a": "İmam Mâlik'in vefatı",
+  "n": "Fıkıh · Mâlikî mezhebi"
+ },
+ {
+  "k": "800",
+  "a": "Şarlman'ın imparator taç giymesi",
+  "n": "Frank · Şarlman"
+ },
+ {
+  "k": "820",
+  "a": "İmam Şâfiî'nin vefatı",
+  "n": "Fıkıh · Şâfiî mezhebi"
+ },
+ {
+  "k": "833",
+  "a": "Mihne döneminin başlaması",
+  "n": "Abbâsî · Me'mûn"
+ },
+ {
+  "k": "840",
+  "a": "Uygur Kağanlığı'nın Kırgızlarca yıkılışı",
+  "n": "Uygur · Ötüken"
+ },
+ {
+  "k": "855",
+  "a": "İmam Ahmed b. Hanbel'in vefatı",
+  "n": "Fıkıh · Hanbelî mezhebi"
+ },
+ {
+  "k": "870",
+  "a": "İmam Buhârî'nin vefatı",
+  "n": "Hadis · el-Câmiu's-sahîh"
+ },
+ {
+  "k": "875",
+  "a": "İmam Müslim'in vefatı",
+  "n": "Hadis · Sahîh-i Müslim"
+ },
+ {
+  "k": "909",
+  "a": "Fâtımî Devleti'nin kuruluşu",
+  "n": "Fâtımî · Ubeydullah el-Mehdî"
+ },
+ {
+  "k": "922",
+  "a": "İtil Bulgarlarının İslâm'ı resmen kabulü",
+  "n": "İtil Bulgar · İbn Fadlân elçiliği"
+ },
+ {
+  "k": "923",
+  "a": "Taberî'nin vefatı",
+  "n": "Tefsir-tarih · Taberî"
+ },
+ {
+  "k": "929",
+  "a": "Endülüs'te halifelik ilanı",
+  "n": "Endülüs Emevî · III. Abdurrahman"
+ },
+ {
+  "k": "944",
+  "a": "İmam Mâtürîdî'nin vefatı",
+  "n": "Kelâm · Mâtürîdîlik"
+ },
+ {
+  "k": "945",
+  "a": "Büveyhîlerin Bağdat'a girişi",
+  "n": "Büveyhî · Muizzüddevle"
+ },
+ {
+  "k": "950",
+  "a": "Fârâbî'nin vefatı",
+  "n": "Felsefe · Muallim-i Sânî"
+ },
+ {
+  "k": "960",
+  "a": "Karahanlılarda 200 bin çadır Türk'ün Müslüman oluşu",
+  "n": "Karahanlı · İslâmlaşma"
+ },
+ {
+  "k": "963",
+  "a": "Gazneliler'in kuruluşu",
+  "n": "Gazneli · Alptegin"
+ },
+ {
+  "k": "969",
+  "a": "Fâtımîlerin Mısır'ı fethi ve Kahire'nin kuruluşu",
+  "n": "Fâtımî · Cevher es-Sıkıllî"
+ },
+ {
+  "k": "970",
+  "a": "Ezher Camii'nin inşasına başlanması",
+  "n": "Fâtımî · Kahire"
+ },
+ {
+  "k": "1030",
+  "a": "Gazneli Mahmud'un vefatı",
+  "n": "Gazneli · Sultan Mahmud"
+ },
+ {
+  "k": "1031",
+  "a": "Endülüs Emevî Devleti'nin sona ermesi",
+  "n": "Endülüs · Mülûkü't-tavâif"
+ },
+ {
+  "k": "1037",
+  "a": "İbn Sînâ'nın vefatı",
+  "n": "Tıp-felsefe · el-Kānûn"
+ },
+ {
+  "k": "1040",
+  "a": "Dandanakan Savaşı, Büyük Selçuklu'nun kuruluşu",
+  "n": "Büyük Selçuklu · Tuğrul ve Çağrı Bey"
+ },
+ {
+  "k": "1048",
+  "a": "Pasinler Savaşı",
+  "n": "Büyük Selçuklu–Bizans · İbrahim Yınal"
+ },
+ {
+  "k": "1054",
+  "a": "Doğu ve Batı kiliselerinin ayrılışı",
+  "n": "Hristiyanlık · Büyük Şizma"
+ },
+ {
+  "k": "1055",
+  "a": "Tuğrul Bey'in Bağdat'a girişi",
+  "n": "Büyük Selçuklu · Tuğrul Bey"
+ },
+ {
+  "k": "1063",
+  "a": "Alparslan'ın sultanlığı",
+  "n": "Büyük Selçuklu · Alparslan"
+ },
+ {
+  "k": "1064",
+  "a": "Ani'nin fethi",
+  "n": "Büyük Selçuklu · Alparslan"
+ },
+ {
+  "k": "1066",
+  "a": "Hastings Savaşı",
+  "n": "İngiltere · Fatih William"
+ },
+ {
+  "k": "1067",
+  "a": "Bağdat Nizâmiye Medresesi'nin açılışı",
+  "n": "Büyük Selçuklu · Nizâmülmülk"
+ },
+ {
+  "k": "1069",
+  "a": "Kutadgu Bilig",
+  "n": "Karahanlı · Yusuf Has Hâcib"
+ },
+ {
+  "k": "1071",
+  "a": "Malazgirt Zaferi",
+  "n": "Büyük Selçuklu · Alparslan–Romen Diyojen"
+ },
+ {
+  "k": "1072",
+  "a": "Alparslan'ın vefatı, Melikşah'ın sultanlığı",
+  "n": "Büyük Selçuklu · Melikşah"
+ },
+ {
+  "k": "1077",
+  "a": "Türkiye Selçuklu Devleti'nin kuruluşu",
+  "n": "Türkiye Selçuklu · Kutalmışoğlu Süleyman Şah"
+ },
+ {
+  "k": "1092",
+  "a": "Nizâmülmülk'ün öldürülmesi ve Melikşah'ın vefatı",
+  "n": "Büyük Selçuklu · Melikşah"
+ },
+ {
+  "k": "1096",
+  "a": "Birinci Haçlı Seferi",
+  "n": "Haçlılar · Papa II. Urbanus"
+ },
+ {
+  "k": "1097",
+  "a": "İznik'in kaybı ve Eskişehir (Dorylaion) Savaşı",
+  "n": "Türkiye Selçuklu · I. Kılıçarslan"
+ },
+ {
+  "k": "1099",
+  "a": "Kudüs'ün Haçlılarca işgali",
+  "n": "Haçlılar · Kudüs Krallığı"
+ },
+ {
+  "k": "1111",
+  "a": "İmam Gazzâlî'nin vefatı",
+  "n": "Tasavvuf-kelâm · İhyâu ulûmi'd-dîn"
+ },
+ {
+  "k": "1141",
+  "a": "Katvân Savaşı",
+  "n": "Büyük Selçuklu · Sultan Sencer–Karahıtaylar"
+ },
+ {
+  "k": "1153",
+  "a": "Sultan Sencer'in Oğuzlara esir düşmesi",
+  "n": "Büyük Selçuklu · Sultan Sencer"
+ },
+ {
+  "k": "1157",
+  "a": "Sultan Sencer'in vefatı",
+  "n": "Büyük Selçuklu · Merv"
+ },
+ {
+  "k": "1166",
+  "a": "Ahmed Yesevî'nin vefatı",
+  "n": "Tasavvuf · Pîr-i Türkistan"
+ },
+ {
+  "k": "1166",
+  "a": "Abdülkādir Geylânî'nin vefatı",
+  "n": "Tasavvuf · Kādiriyye"
+ },
+ {
+  "k": "1171",
+  "a": "Selâhaddîn'in Fâtımîlere son vermesi",
+  "n": "Eyyûbî · Selâhaddîn Eyyûbî"
+ },
+ {
+  "k": "1176",
+  "a": "Miryokefalon Zaferi",
+  "n": "Türkiye Selçuklu · II. Kılıçarslan"
+ },
+ {
+  "k": "1187",
+  "a": "Hıttîn Savaşı ve Kudüs'ün fethi",
+  "n": "Eyyûbî · Selâhaddîn Eyyûbî"
+ },
+ {
+  "k": "1198",
+  "a": "İbn Rüşd'ün vefatı",
+  "n": "Felsefe · Endülüs"
+ },
+ {
+  "k": "1204",
+  "a": "IV. Haçlı Seferi, İstanbul'un yağması",
+  "n": "Bizans · Latin İmparatorluğu"
+ },
+ {
+  "k": "1206",
+  "a": "Cengiz Han'ın Moğol birliğini kurması",
+  "n": "Moğol · Cengiz Han"
+ },
+ {
+  "k": "1206",
+  "a": "Delhi Sultanlığı'nın kuruluşu",
+  "n": "Hindistan · Kutbüddin Aybeg"
+ },
+ {
+  "k": "1207",
+  "a": "Antalya'nın fethi",
+  "n": "Türkiye Selçuklu · I. Gıyâseddin Keyhusrev"
+ },
+ {
+  "k": "1207",
+  "a": "Mevlânâ Celâleddîn-i Rûmî'nin doğumu",
+  "n": "Tasavvuf · Belh"
+ },
+ {
+  "k": "1209",
+  "a": "Fahreddin Râzî'nin vefatı",
+  "n": "Tefsir-kelâm · Mefâtîhu'l-gayb"
+ },
+ {
+  "k": "1214",
+  "a": "Sinop'un fethi",
+  "n": "Türkiye Selçuklu · I. İzzeddin Keykâvus"
+ },
+ {
+  "k": "1215",
+  "a": "Magna Carta",
+  "n": "İngiltere · Kral John"
+ },
+ {
+  "k": "1230",
+  "a": "Yassıçemen Savaşı",
+  "n": "Türkiye Selçuklu · Alâeddin Keykubad–Celâleddin Harezmşah"
+ },
+ {
+  "k": "1240",
+  "a": "Babaî İsyanı",
+  "n": "Türkiye Selçuklu · Baba İlyas"
+ },
+ {
+  "k": "1240",
+  "a": "İbnü'l-Arabî'nin vefatı",
+  "n": "Tasavvuf · Şeyh-i Ekber"
+ },
+ {
+  "k": "1243",
+  "a": "Kösedağ Savaşı",
+  "n": "Türkiye Selçuklu · Moğollar"
+ },
+ {
+  "k": "1250",
+  "a": "Memlûk Devleti'nin kuruluşu",
+  "n": "Memlûk · Mısır"
+ },
+ {
+  "k": "1258",
+  "a": "Bağdat'ın Moğollarca yıkılışı",
+  "n": "Abbâsî · Hülâgû"
+ },
+ {
+  "k": "1260",
+  "a": "Aynicâlût Savaşı",
+  "n": "Memlûk · Kutuz ve Baybars"
+ },
+ {
+  "k": "1271",
+  "a": "Marco Polo'nun Doğu seyahati",
+  "n": "Venedik · Marco Polo"
+ },
+ {
+  "k": "1273",
+  "a": "Mevlânâ'nın vefatı (Şeb-i Arûs)",
+  "n": "Tasavvuf · Konya"
+ },
+ {
+  "k": "1277",
+  "a": "Karamanoğlu Mehmed Bey'in Türkçe fermanı",
+  "n": "Karamanoğulları · Türkçe"
+ },
+ {
+  "k": "1299",
+  "a": "Osmanlı Devleti'nin kuruluşu",
+  "n": "Osmanlı · Osman Gazi"
+ },
+ {
+  "k": "1302",
+  "a": "Koyunhisar (Bafeus) Savaşı",
+  "n": "Osmanlı · Osman Gazi"
+ },
+ {
+  "k": "1320",
+  "a": "Yunus Emre'nin vefatı (rivayete göre)",
+  "n": "Tasavvuf-edebiyat · Yunus Emre"
+ },
+ {
+  "k": "1325",
+  "a": "İbn Battûta'nın seyahatinin başlaması",
+  "n": "Seyyah · İbn Battûta"
+ },
+ {
+  "k": "1326",
+  "a": "Bursa'nın fethi",
+  "n": "Osmanlı · Orhan Gazi"
+ },
+ {
+  "k": "1328",
+  "a": "İbn Teymiyye'nin vefatı",
+  "n": "Fıkıh-kelâm · Dımaşk"
+ },
+ {
+  "k": "1329",
+  "a": "Palekanon (Maltepe) Savaşı",
+  "n": "Osmanlı · Orhan Gazi"
+ },
+ {
+  "k": "1331",
+  "a": "İznik'in fethi, ilk Osmanlı medresesi",
+  "n": "Osmanlı · Orhan Gazi"
+ },
+ {
+  "k": "1335",
+  "a": "İlhanlı Devleti'nin dağılması",
+  "n": "İlhanlı · Ebû Saîd Han"
+ },
+ {
+  "k": "1336",
+  "a": "Timur'un doğumu",
+  "n": "Timurlu · Keş"
+ },
+ {
+  "k": "1337",
+  "a": "İzmit'in fethi",
+  "n": "Osmanlı · Orhan Gazi"
+ },
+ {
+  "k": "1337",
+  "a": "Yüz Yıl Savaşları'nın başlaması",
+  "n": "İngiltere–Fransa"
+ },
+ {
+  "k": "1347",
+  "a": "Kara Ölüm (veba) salgınının Avrupa'ya ulaşması",
+  "n": "Avrupa · veba"
+ },
+ {
+  "k": "1354",
+  "a": "Gelibolu'nun alınması",
+  "n": "Osmanlı · Süleyman Paşa"
+ },
+ {
+  "k": "1368",
+  "a": "Ming hanedanı",
+  "n": "Çin · Hongwu"
+ },
+ {
+  "k": "1370",
+  "a": "Timur'un hükümdarlığı",
+  "n": "Timurlu · Semerkant"
+ },
+ {
+  "k": "1371",
+  "a": "Çirmen (Meriç) Savaşı",
+  "n": "Osmanlı · Lala Şahin Paşa"
+ },
+ {
+  "k": "1377",
+  "a": "İbn Haldûn'un Mukaddime'yi tamamlaması",
+  "n": "Tarih-sosyoloji · İbn Haldûn"
+ },
+ {
+  "k": "1389",
+  "a": "I. Kosova Savaşı, Murad Hüdâvendigâr'ın şehâdeti",
+  "n": "Osmanlı · I. Murad"
+ },
+ {
+  "k": "1396",
+  "a": "Niğbolu Savaşı",
+  "n": "Osmanlı · Yıldırım Bayezid"
+ },
+ {
+  "k": "1402",
+  "a": "Ankara Savaşı",
+  "n": "Osmanlı · Yıldırım Bayezid–Timur"
+ },
+ {
+  "k": "1405",
+  "a": "Timur'un vefatı",
+  "n": "Timurlu · Otrar"
+ },
+ {
+  "k": "1406",
+  "a": "İbn Haldûn'un vefatı",
+  "n": "Tarih · Kahire"
+ },
+ {
+  "k": "1413",
+  "a": "Fetret Devri'nin sona ermesi",
+  "n": "Osmanlı · Çelebi Mehmed"
+ },
+ {
+  "k": "1422",
+  "a": "II. Murad'ın İstanbul kuşatması",
+  "n": "Osmanlı · II. Murad"
+ },
+ {
+  "k": "1430",
+  "a": "Selanik'in fethi",
+  "n": "Osmanlı · II. Murad"
+ },
+ {
+  "k": "1431",
+  "a": "Jeanne d'Arc'ın yakılması",
+  "n": "Fransa · Yüz Yıl Savaşları"
+ },
+ {
+  "k": "1444",
+  "a": "Varna Savaşı",
+  "n": "Osmanlı · II. Murad"
+ },
+ {
+  "k": "1444",
+  "a": "Fatih'in ilk saltanatı",
+  "n": "Osmanlı · II. Mehmed"
+ },
+ {
+  "k": "1448",
+  "a": "II. Kosova Savaşı",
+  "n": "Osmanlı · II. Murad–Hunyadi"
+ },
+ {
+  "k": "1449",
+  "a": "Uluğ Bey'in öldürülmesi",
+  "n": "Timurlu · astronomi"
+ },
+ {
+  "k": "1451",
+  "a": "Fatih Sultan Mehmed'in ikinci kez tahta çıkışı",
+  "n": "Osmanlı · II. Mehmed"
+ },
+ {
+  "k": "1452",
+  "a": "Rumelihisarı'nın inşası",
+  "n": "Osmanlı · Fatih Sultan Mehmed"
+ },
+ {
+  "k": "1453",
+  "a": "İstanbul'un fethi",
+  "n": "Osmanlı · Fatih Sultan Mehmed"
+ },
+ {
+  "k": "1453",
+  "a": "Bizans'ın yıkılışı, Orta Çağ'ın sonu",
+  "n": "Bizans · XI. Konstantinos"
+ },
+ {
+  "k": "1453",
+  "a": "Yüz Yıl Savaşları'nın sona ermesi",
+  "n": "İngiltere–Fransa"
+ },
+ {
+  "k": "1456",
+  "a": "Belgrad kuşatması",
+  "n": "Osmanlı · Fatih–Hunyadi"
+ },
+ {
+  "k": "1459",
+  "a": "Sırbistan'ın fethi (Semendire)",
+  "n": "Osmanlı · Fatih Sultan Mehmed"
+ },
+ {
+  "k": "1460",
+  "a": "Mora'nın fethi",
+  "n": "Osmanlı · Fatih Sultan Mehmed"
+ },
+ {
+  "k": "1461",
+  "a": "Trabzon Rum İmparatorluğu'nun fethi",
+  "n": "Osmanlı · Fatih Sultan Mehmed"
+ },
+ {
+  "k": "1463",
+  "a": "Bosna'nın fethi",
+  "n": "Osmanlı · Fatih Sultan Mehmed"
+ },
+ {
+  "k": "1470",
+  "a": "Eğriboz'un fethi",
+  "n": "Osmanlı · Fatih Sultan Mehmed"
+ },
+ {
+  "k": "1473",
+  "a": "Otlukbeli Savaşı",
+  "n": "Osmanlı · Fatih–Uzun Hasan"
+ },
+ {
+  "k": "1475",
+  "a": "Kırım Hanlığı'nın Osmanlı'ya bağlanması",
+  "n": "Osmanlı · Gedik Ahmed Paşa"
+ },
+ {
+  "k": "1480",
+  "a": "Otranto'nun alınması",
+  "n": "Osmanlı · Gedik Ahmed Paşa"
+ },
+ {
+  "k": "1481",
+  "a": "Fatih'in vefatı, II. Bayezid'in tahta çıkışı",
+  "n": "Osmanlı · II. Bayezid"
+ },
+ {
+  "k": "1484",
+  "a": "Kili ve Akkerman'ın fethi",
+  "n": "Osmanlı · II. Bayezid"
+ },
+ {
+  "k": "1485",
+  "a": "Osmanlı–Memlûk savaşlarının başlaması",
+  "n": "Osmanlı · II. Bayezid"
+ },
+ {
+  "k": "1492",
+  "a": "Kolomb'un Amerika'ya ulaşması",
+  "n": "İspanya · Kristof Kolomb"
+ },
+ {
+  "k": "1492",
+  "a": "Gırnata'nın düşüşü, Endülüs'ün sonu",
+  "n": "Endülüs · Benî Ahmer"
+ },
+ {
+  "k": "1492",
+  "a": "Sefarad Yahudilerinin Osmanlı'ya kabulü",
+  "n": "Osmanlı · II. Bayezid"
+ },
+ {
+  "k": "1498",
+  "a": "Vasco da Gama'nın Hindistan'a ulaşması",
+  "n": "Portekiz · Ümit Burnu yolu"
+ },
+ {
+  "k": "1501",
+  "a": "Safevî Devleti'nin kuruluşu",
+  "n": "Safevî · Şah İsmâil"
+ },
+ {
+  "k": "1512",
+  "a": "Yavuz Sultan Selim'in tahta çıkışı",
+  "n": "Osmanlı · I. Selim"
+ },
+ {
+  "k": "1512",
+  "a": "Sistina Şapeli tavan freskleri",
+  "n": "Rönesans · Michelangelo"
+ },
+ {
+  "k": "1513",
+  "a": "Pîrî Reis'in dünya haritası",
+  "n": "Osmanlı · Pîrî Reis"
+ },
+ {
+  "k": "1514",
+  "a": "Çaldıran Savaşı",
+  "n": "Osmanlı · Yavuz–Şah İsmâil"
+ },
+ {
+  "k": "1516",
+  "a": "Mercidâbık Savaşı",
+  "n": "Osmanlı · Yavuz Sultan Selim"
+ },
+ {
+  "k": "1517",
+  "a": "Ridâniye Savaşı ve Mısır'ın fethi",
+  "n": "Osmanlı · Yavuz Sultan Selim"
+ },
+ {
+  "k": "1517",
+  "a": "Hilâfetin Osmanlı'ya geçişi",
+  "n": "Osmanlı · Yavuz Sultan Selim"
+ },
+ {
+  "k": "1517",
+  "a": "Luther'in 95 Tezi, Reform",
+  "n": "Almanya · Martin Luther"
+ },
+ {
+  "k": "1519",
+  "a": "Macellan seferinin başlaması",
+  "n": "İspanya · Macellan"
+ },
+ {
+  "k": "1520",
+  "a": "Kanûnî Sultan Süleyman'ın tahta çıkışı",
+  "n": "Osmanlı · I. Süleyman"
+ },
+ {
+  "k": "1521",
+  "a": "Belgrad'ın fethi",
+  "n": "Osmanlı · Kanûnî"
+ },
+ {
+  "k": "1522",
+  "a": "Rodos'un fethi",
+  "n": "Osmanlı · Kanûnî"
+ },
+ {
+  "k": "1522",
+  "a": "İlk dünya turunun tamamlanması",
+  "n": "İspanya · Elcano"
+ },
+ {
+  "k": "1523",
+  "a": "Pargalı İbrahim Paşa'nın sadrazamlığı",
+  "n": "Osmanlı · Kanûnî"
+ },
+ {
+  "k": "1526",
+  "a": "Mohaç Meydan Muharebesi",
+  "n": "Osmanlı · Kanûnî"
+ },
+ {
+  "k": "1526",
+  "a": "Babür İmparatorluğu'nun kuruluşu (Panipat)",
+  "n": "Hindistan · Bâbür Şah"
+ },
+ {
+  "k": "1529",
+  "a": "I. Viyana kuşatması",
+  "n": "Osmanlı · Kanûnî"
+ },
+ {
+  "k": "1533",
+  "a": "Barbaros Hayreddin'in kaptan-ı deryalığı",
+  "n": "Osmanlı · Barbaros"
+ },
+ {
+  "k": "1534",
+  "a": "Irakeyn Seferi, Bağdat'ın alınması",
+  "n": "Osmanlı · Kanûnî"
+ },
+ {
+  "k": "1536",
+  "a": "Pargalı İbrahim Paşa'nın idamı",
+  "n": "Osmanlı · Kanûnî"
+ },
+ {
+  "k": "1538",
+  "a": "Preveze Deniz Savaşı",
+  "n": "Osmanlı · Barbaros Hayreddin"
+ },
+ {
+  "k": "1541",
+  "a": "Budin'in alınması",
+  "n": "Osmanlı · Kanûnî"
+ },
+ {
+  "k": "1543",
+  "a": "Kopernik: güneş merkezli sistem",
+  "n": "Bilim · Kopernik"
+ },
+ {
+  "k": "1551",
+  "a": "Trablusgarp'ın fethi",
+  "n": "Osmanlı · Turgut Reis"
+ },
+ {
+  "k": "1552",
+  "a": "Kazan Hanlığı'nın Rusya'ca alınması",
+  "n": "Rusya · Korkunç İvan"
+ },
+ {
+  "k": "1553",
+  "a": "Şehzade Mustafa'nın idamı",
+  "n": "Osmanlı · Kanûnî"
+ },
+ {
+  "k": "1555",
+  "a": "Amasya Antlaşması",
+  "n": "Osmanlı–Safevî · Kanûnî"
+ },
+ {
+  "k": "1556",
+  "a": "Ekber Şah'ın tahta çıkışı",
+  "n": "Babür · Ekber Şah"
+ },
+ {
+  "k": "1557",
+  "a": "Süleymaniye Camii'nin tamamlanması",
+  "n": "Osmanlı · Mimar Sinan"
+ },
+ {
+  "k": "1564",
+  "a": "Shakespeare'in doğumu",
+  "n": "Edebiyat · İngiltere"
+ },
+ {
+  "k": "1565",
+  "a": "Malta kuşatması",
+  "n": "Osmanlı · Turgut Reis"
+ },
+ {
+  "k": "1566",
+  "a": "Kanûnî'nin vefatı, Zigetvar",
+  "n": "Osmanlı · Kanûnî"
+ },
+ {
+  "k": "1571",
+  "a": "Kıbrıs'ın fethi",
+  "n": "Osmanlı · Lala Mustafa Paşa"
+ },
+ {
+  "k": "1571",
+  "a": "İnebahtı Deniz Savaşı",
+  "n": "Osmanlı · Kutsal İttifak"
+ },
+ {
+  "k": "1574",
+  "a": "Tunus'un fethi",
+  "n": "Osmanlı · Koca Sinan Paşa, Kılıç Ali Paşa"
+ },
+ {
+  "k": "1577",
+  "a": "İstanbul Rasathanesi",
+  "n": "Osmanlı · Takıyyüddin"
+ },
+ {
+  "k": "1582",
+  "a": "Gregoryen takvim",
+  "n": "Avrupa · Papa XIII. Gregorius"
+ },
+ {
+  "k": "1588",
+  "a": "Mimar Sinan'ın vefatı",
+  "n": "Osmanlı · Mimar Sinan"
+ },
+ {
+  "k": "1588",
+  "a": "İspanyol Armadası'nın yenilgisi",
+  "n": "İspanya–İngiltere"
+ },
+ {
+  "k": "1590",
+  "a": "Ferhad Paşa Antlaşması",
+  "n": "Osmanlı–Safevî"
+ },
+ {
+  "k": "1596",
+  "a": "Haçova Meydan Muharebesi",
+  "n": "Osmanlı · III. Mehmed"
+ },
+ {
+  "k": "1600",
+  "a": "İngiliz Doğu Hindistan Şirketi",
+  "n": "İngiltere · sömürgecilik"
+ },
+ {
+  "k": "1603",
+  "a": "I. Ahmed'in tahta çıkışı",
+  "n": "Osmanlı · I. Ahmed"
+ },
+ {
+  "k": "1605",
+  "a": "Don Kişot",
+  "n": "Edebiyat · Cervantes"
+ },
+ {
+  "k": "1606",
+  "a": "Zitvatorok Antlaşması",
+  "n": "Osmanlı–Avusturya"
+ },
+ {
+  "k": "1609",
+  "a": "Galile'nin teleskopla gözlemleri",
+  "n": "Bilim · Galileo Galilei"
+ },
+ {
+  "k": "1616",
+  "a": "Shakespeare ve Cervantes'in ölümü",
+  "n": "Edebiyat"
+ },
+ {
+  "k": "1618",
+  "a": "Otuz Yıl Savaşları'nın başlaması",
+  "n": "Avrupa · Prag"
+ },
+ {
+  "k": "1620",
+  "a": "Mayflower'ın Amerika'ya varışı",
+  "n": "Amerika · Hacı Babalar"
+ },
+ {
+  "k": "1622",
+  "a": "Genç Osman'ın öldürülmesi",
+  "n": "Osmanlı · II. Osman"
+ },
+ {
+  "k": "1624",
+  "a": "İmam-ı Rabbânî'nin vefatı",
+  "n": "Tasavvuf · Nakşibendiyye-Müceddidiyye"
+ },
+ {
+  "k": "1633",
+  "a": "Galile'nin yargılanması",
+  "n": "Bilim · Engizisyon"
+ },
+ {
+  "k": "1638",
+  "a": "Bağdat'ın geri alınması",
+  "n": "Osmanlı · IV. Murad"
+ },
+ {
+  "k": "1639",
+  "a": "Kasr-ı Şirin Antlaşması",
+  "n": "Osmanlı–Safevî · IV. Murad"
+ },
+ {
+  "k": "1645",
+  "a": "Girit Savaşı'nın başlaması",
+  "n": "Osmanlı–Venedik"
+ },
+ {
+  "k": "1648",
+  "a": "Vestfalya Barışı",
+  "n": "Avrupa · Otuz Yıl Savaşları'nın sonu"
+ },
+ {
+  "k": "1648",
+  "a": "IV. Mehmed'in tahta çıkışı",
+  "n": "Osmanlı · Avcı Mehmed"
+ },
+ {
+  "k": "1656",
+  "a": "Köprülü Mehmed Paşa'nın sadrazamlığı",
+  "n": "Osmanlı · Köprülüler"
+ },
+ {
+  "k": "1657",
+  "a": "Kâtib Çelebi'nin vefatı",
+  "n": "Osmanlı · Keşfü'z-zunûn"
+ },
+ {
+  "k": "1664",
+  "a": "Vasvar Antlaşması (St. Gotthard)",
+  "n": "Osmanlı–Avusturya · Fazıl Ahmed Paşa"
+ },
+ {
+  "k": "1666",
+  "a": "Büyük Londra yangını",
+  "n": "İngiltere"
+ },
+ {
+  "k": "1669",
+  "a": "Girit'in fethi (Kandiye)",
+  "n": "Osmanlı · Fazıl Ahmed Paşa"
+ },
+ {
+  "k": "1672",
+  "a": "Bucaş Antlaşması",
+  "n": "Osmanlı–Lehistan · IV. Mehmed"
+ },
+ {
+  "k": "1683",
+  "a": "II. Viyana kuşatması",
+  "n": "Osmanlı · Merzifonlu Kara Mustafa Paşa"
+ },
+ {
+  "k": "1687",
+  "a": "Newton: Principia",
+  "n": "Bilim · Isaac Newton"
+ },
+ {
+  "k": "1697",
+  "a": "Zenta yenilgisi",
+  "n": "Osmanlı · II. Mustafa"
+ },
+ {
+  "k": "1699",
+  "a": "Karlofça Antlaşması",
+  "n": "Osmanlı · ilk büyük toprak kaybı"
+ },
+ {
+  "k": "1703",
+  "a": "Edirne Vak'ası",
+  "n": "Osmanlı · III. Ahmed"
+ },
+ {
+  "k": "1711",
+  "a": "Prut Savaşı",
+  "n": "Osmanlı–Rusya · Baltacı Mehmed Paşa"
+ },
+ {
+  "k": "1715",
+  "a": "Mora'nın geri alınması",
+  "n": "Osmanlı · III. Ahmed"
+ },
+ {
+  "k": "1718",
+  "a": "Pasarofça Antlaşması, Lâle Devri",
+  "n": "Osmanlı · Nevşehirli İbrahim Paşa"
+ },
+ {
+  "k": "1720",
+  "a": "Yirmisekiz Mehmed Çelebi'nin Paris elçiliği",
+  "n": "Osmanlı · Fransa"
+ },
+ {
+  "k": "1727",
+  "a": "İlk Türk matbaası",
+  "n": "Osmanlı · İbrahim Müteferrika"
+ },
+ {
+  "k": "1729",
+  "a": "İlk basılı Türkçe kitap: Vankulu Lügati",
+  "n": "Osmanlı · İbrahim Müteferrika"
+ },
+ {
+  "k": "1730",
+  "a": "Patrona Halil İsyanı, Lâle Devri'nin sonu",
+  "n": "Osmanlı · III. Ahmed"
+ },
+ {
+  "k": "1736",
+  "a": "Safevî Devleti'nin sona ermesi",
+  "n": "İran · Nâdir Şah"
+ },
+ {
+  "k": "1739",
+  "a": "Belgrad Antlaşması",
+  "n": "Osmanlı · Fransa arabuluculuğu"
+ },
+ {
+  "k": "1762",
+  "a": "Şah Veliyyullah ed-Dihlevî'nin vefatı",
+  "n": "Hindistan · hadis-düşünce"
+ },
+ {
+  "k": "1762",
+  "a": "Toplum Sözleşmesi",
+  "n": "Felsefe · Rousseau"
+ },
+ {
+  "k": "1768",
+  "a": "Osmanlı–Rus Savaşı'nın başlaması",
+  "n": "Osmanlı · III. Mustafa"
+ },
+ {
+  "k": "1769",
+  "a": "Watt'ın buhar makinesi patenti",
+  "n": "Sanayi · James Watt"
+ },
+ {
+  "k": "1770",
+  "a": "Çeşme Baskını",
+  "n": "Osmanlı–Rusya"
+ },
+ {
+  "k": "1773",
+  "a": "Mühendishâne-i Bahrî-i Hümâyun",
+  "n": "Osmanlı · Deniz mühendis okulu"
+ },
+ {
+  "k": "1774",
+  "a": "Küçük Kaynarca Antlaşması",
+  "n": "Osmanlı–Rusya · I. Abdülhamid"
+ },
+ {
+  "k": "1776",
+  "a": "ABD Bağımsızlık Bildirgesi",
+  "n": "ABD · Jefferson"
+ },
+ {
+  "k": "1783",
+  "a": "Kırım'ın Rusya'ca ilhakı",
+  "n": "Rusya · II. Katerina"
+ },
+ {
+  "k": "1789",
+  "a": "Fransız İhtilali",
+  "n": "Fransa · Bastille"
+ },
+ {
+  "k": "1789",
+  "a": "III. Selim'in tahta çıkışı",
+  "n": "Osmanlı · III. Selim"
+ },
+ {
+  "k": "1792",
+  "a": "Yaş Antlaşması",
+  "n": "Osmanlı–Rusya · III. Selim"
+ },
+ {
+  "k": "1793",
+  "a": "Nizâm-ı Cedîd ordusu",
+  "n": "Osmanlı · III. Selim"
+ },
+ {
+  "k": "1795",
+  "a": "Mühendishâne-i Berrî-i Hümâyun",
+  "n": "Osmanlı · Kara mühendis okulu"
+ },
+ {
+  "k": "1796",
+  "a": "Çiçek aşısı",
+  "n": "Bilim · Edward Jenner"
+ },
+ {
+  "k": "1798",
+  "a": "Napolyon'un Mısır seferi",
+  "n": "Fransa · Napolyon"
+ },
+ {
+  "k": "1800",
+  "a": "İlk elektrik pili",
+  "n": "Bilim · Volta"
+ },
+ {
+  "k": "1804",
+  "a": "Sırp isyanı",
+  "n": "Osmanlı · Karađorđe"
+ },
+ {
+  "k": "1804",
+  "a": "Napolyon'un imparatorluğu",
+  "n": "Fransa · Napolyon"
+ },
+ {
+  "k": "1807",
+  "a": "Kabakçı Mustafa İsyanı",
+  "n": "Osmanlı · III. Selim"
+ },
+ {
+  "k": "1808",
+  "a": "Sened-i İttifak",
+  "n": "Osmanlı · Alemdar Mustafa Paşa"
+ },
+ {
+  "k": "1808",
+  "a": "II. Mahmud'un tahta çıkışı",
+  "n": "Osmanlı · II. Mahmud"
+ },
+ {
+  "k": "1811",
+  "a": "Kavalalı Mehmed Ali'nin Memlûkleri ortadan kaldırması",
+  "n": "Mısır · Kavalalı Mehmed Ali"
+ },
+ {
+  "k": "1812",
+  "a": "Bükreş Antlaşması",
+  "n": "Osmanlı–Rusya"
+ },
+ {
+  "k": "1812",
+  "a": "Napolyon'un Rusya seferi",
+  "n": "Fransa–Rusya · Napolyon"
+ },
+ {
+  "k": "1815",
+  "a": "Waterloo Savaşı ve Viyana Kongresi",
+  "n": "Avrupa · Napolyon'un sonu"
+ },
+ {
+  "k": "1818",
+  "a": "Dir'iyye'nin düşüşü, I. Suud Devleti'nin sonu",
+  "n": "Arabistan · İbrâhim Paşa"
+ },
+ {
+  "k": "1821",
+  "a": "Rum (Mora) İsyanı",
+  "n": "Osmanlı · Yunan bağımsızlık savaşı"
+ },
+ {
+  "k": "1825",
+  "a": "İlk yolcu demiryolu (Stockton–Darlington)",
+  "n": "Sanayi · Stephenson"
+ },
+ {
+  "k": "1826",
+  "a": "Vak'a-i Hayriyye, Yeniçeriliğin kaldırılması",
+  "n": "Osmanlı · II. Mahmud"
+ },
+ {
+  "k": "1827",
+  "a": "Navarin baskını",
+  "n": "Osmanlı · Avrupa donanmaları"
+ },
+ {
+  "k": "1827",
+  "a": "Tıphâne-i Âmire",
+  "n": "Osmanlı · Tıp okulu"
+ },
+ {
+  "k": "1829",
+  "a": "Edirne Antlaşması",
+  "n": "Osmanlı–Rusya · II. Mahmud"
+ },
+ {
+  "k": "1830",
+  "a": "Yunanistan'ın bağımsızlığı",
+  "n": "Yunanistan · Londra Protokolü"
+ },
+ {
+  "k": "1830",
+  "a": "Cezayir'in Fransa'ca işgali",
+  "n": "Cezayir · Fransa"
+ },
+ {
+  "k": "1831",
+  "a": "Takvîm-i Vekâyi, ilk Türkçe gazete",
+  "n": "Osmanlı · II. Mahmud"
+ },
+ {
+  "k": "1833",
+  "a": "Kütahya Antlaşması ve Hünkâr İskelesi",
+  "n": "Osmanlı · Mehmed Ali sorunu"
+ },
+ {
+  "k": "1834",
+  "a": "Mekteb-i Harbiye",
+  "n": "Osmanlı · Harp okulu"
+ },
+ {
+  "k": "1838",
+  "a": "Balta Limanı Ticaret Antlaşması",
+  "n": "Osmanlı–İngiltere"
+ },
+ {
+  "k": "1839",
+  "a": "Tanzimat Fermanı",
+  "n": "Osmanlı · Mustafa Reşid Paşa"
+ },
+ {
+  "k": "1840",
+  "a": "Londra Antlaşması (Mısır sorunu)",
+  "n": "Osmanlı · Mehmed Ali"
+ },
+ {
+  "k": "1844",
+  "a": "İlk telgraf mesajı (Mors)",
+  "n": "Bilim · Samuel Morse"
+ },
+ {
+  "k": "1846",
+  "a": "Cerrahide eter anestezisi",
+  "n": "Tıp · Boston"
+ },
+ {
+  "k": "1848",
+  "a": "Avrupa'da 1848 İhtilalleri",
+  "n": "Avrupa · Milletler Baharı"
+ },
+ {
+  "k": "1848",
+  "a": "Komünist Manifesto",
+  "n": "Siyaset · Marx–Engels"
+ },
+ {
+  "k": "1853",
+  "a": "Kırım Savaşı'nın başlaması",
+  "n": "Osmanlı–Rusya · Abdülmecid"
+ },
+ {
+  "k": "1856",
+  "a": "Islahat Fermanı",
+  "n": "Osmanlı · Abdülmecid"
+ },
+ {
+  "k": "1856",
+  "a": "Paris Antlaşması",
+  "n": "Osmanlı · Kırım Savaşı'nın sonu"
+ },
+ {
+  "k": "1856",
+  "a": "Dolmabahçe Sarayı'nın tamamlanması",
+  "n": "Osmanlı · Abdülmecid"
+ },
+ {
+  "k": "1857",
+  "a": "Sipahi Ayaklanması, Babür'ün sonu",
+  "n": "Hindistan · İngiliz hâkimiyeti"
+ },
+ {
+  "k": "1859",
+  "a": "Türlerin Kökeni",
+  "n": "Bilim · Darwin"
+ },
+ {
+  "k": "1860",
+  "a": "Tercümân-ı Ahvâl, ilk özel Türk gazetesi",
+  "n": "Osmanlı · Şinasi, Agâh Efendi"
+ },
+ {
+  "k": "1861",
+  "a": "ABD İç Savaşı'nın başlaması",
+  "n": "ABD · Lincoln"
+ },
+ {
+  "k": "1864",
+  "a": "Vilâyet Nizamnamesi",
+  "n": "Osmanlı · Midhat Paşa"
+ },
+ {
+  "k": "1865",
+  "a": "Kalıtım yasaları",
+  "n": "Bilim · Gregor Mendel"
+ },
+ {
+  "k": "1865",
+  "a": "Yeni Osmanlılar Cemiyeti",
+  "n": "Osmanlı · Namık Kemal"
+ },
+ {
+  "k": "1867",
+  "a": "Abdülaziz'in Avrupa seyahati",
+  "n": "Osmanlı · Sultan Abdülaziz"
+ },
+ {
+  "k": "1867",
+  "a": "Dinamitin patenti",
+  "n": "Bilim · Alfred Nobel"
+ },
+ {
+  "k": "1868",
+  "a": "Mekteb-i Sultânî (Galatasaray)",
+  "n": "Osmanlı · Eğitim"
+ },
+ {
+  "k": "1869",
+  "a": "Süveyş Kanalı'nın açılışı",
+  "n": "Mısır · Lesseps"
+ },
+ {
+  "k": "1869",
+  "a": "Periyodik tablo",
+  "n": "Bilim · Mendeleyev"
+ },
+ {
+  "k": "1869",
+  "a": "Maârif-i Umûmiye Nizamnamesi",
+  "n": "Osmanlı · Eğitim"
+ },
+ {
+  "k": "1871",
+  "a": "Almanya'nın birliği",
+  "n": "Almanya · Bismarck"
+ },
+ {
+  "k": "1871",
+  "a": "Paris Komünü",
+  "n": "Fransa"
+ },
+ {
+  "k": "1873",
+  "a": "Vatan yahut Silistre",
+  "n": "Edebiyat · Namık Kemal"
+ },
+ {
+  "k": "1875",
+  "a": "Ramazan Kararnamesi (moratoryum)",
+  "n": "Osmanlı · borç krizi"
+ },
+ {
+  "k": "1876",
+  "a": "I. Meşrutiyet ve Kānûn-ı Esâsî",
+  "n": "Osmanlı · Midhat Paşa"
+ },
+ {
+  "k": "1876",
+  "a": "Abdülaziz'in tahttan indirilmesi, V. Murad",
+  "n": "Osmanlı · Hal'"
+ },
+ {
+  "k": "1876",
+  "a": "II. Abdülhamid'in tahta çıkışı",
+  "n": "Osmanlı · II. Abdülhamid"
+ },
+ {
+  "k": "1876",
+  "a": "Telefonun patenti",
+  "n": "Bilim · Graham Bell"
+ },
+ {
+  "k": "1877",
+  "a": "93 Harbi (Osmanlı–Rus Savaşı)",
+  "n": "Osmanlı · Gazi Osman Paşa"
+ },
+ {
+  "k": "1877",
+  "a": "Plevne savunması",
+  "n": "Osmanlı · Gazi Osman Paşa"
+ },
+ {
+  "k": "1878",
+  "a": "Ayastefanos ve Berlin antlaşmaları",
+  "n": "Osmanlı · 93 Harbi'nin sonu"
+ },
+ {
+  "k": "1878",
+  "a": "Meclis-i Mebûsan'ın kapatılması",
+  "n": "Osmanlı · II. Abdülhamid"
+ },
+ {
+  "k": "1879",
+  "a": "Edison'un ampulü",
+  "n": "Bilim · Thomas Edison"
+ },
+ {
+  "k": "1881",
+  "a": "Mustafa Kemal Atatürk'ün doğumu",
+  "n": "Selanik · Atatürk"
+ },
+ {
+  "k": "1881",
+  "a": "Düyûn-ı Umûmiyye (Muharrem Kararnamesi)",
+  "n": "Osmanlı · borçlar"
+ },
+ {
+  "k": "1881",
+  "a": "Tunus'un Fransa'ca işgali",
+  "n": "Tunus · Fransa"
+ },
+ {
+  "k": "1882",
+  "a": "Mısır'ın İngiltere'ce işgali",
+  "n": "Mısır · İngiltere"
+ },
+ {
+  "k": "1884",
+  "a": "Berlin Konferansı, Afrika'nın paylaşımı",
+  "n": "Avrupa · sömürgecilik"
+ },
+ {
+  "k": "1885",
+  "a": "Kuduz aşısı",
+  "n": "Tıp · Louis Pasteur"
+ },
+ {
+  "k": "1886",
+  "a": "Benzinli otomobilin patenti",
+  "n": "Sanayi · Karl Benz"
+ },
+ {
+  "k": "1889",
+  "a": "İttihad-ı Osmânî (İttihat ve Terakki) Cemiyeti",
+  "n": "Osmanlı · Askerî Tıbbiye"
+ },
+ {
+  "k": "1889",
+  "a": "Eyfel Kulesi",
+  "n": "Fransa · Paris Fuarı"
+ },
+ {
+  "k": "1890",
+  "a": "Ertuğrul Fırkateyni faciası",
+  "n": "Osmanlı–Japonya · Kuşimoto"
+ },
+ {
+  "k": "1895",
+  "a": "X-ışınlarının keşfi",
+  "n": "Bilim · Röntgen"
+ },
+ {
+  "k": "1895",
+  "a": "İlk sinema gösterimi",
+  "n": "Sanat · Lumière kardeşler"
+ },
+ {
+  "k": "1896",
+  "a": "İlk modern Olimpiyat Oyunları",
+  "n": "Spor · Atina"
+ },
+ {
+  "k": "1896",
+  "a": "Radyoaktivitenin keşfi",
+  "n": "Bilim · Becquerel"
+ },
+ {
+  "k": "1897",
+  "a": "Osmanlı–Yunan Savaşı (Dömeke)",
+  "n": "Osmanlı · Edhem Paşa"
+ },
+ {
+  "k": "1897",
+  "a": "Elektronun keşfi",
+  "n": "Bilim · J. J. Thomson"
+ },
+ {
+  "k": "1897",
+  "a": "Cemâleddîn Efgânî'nin vefatı",
+  "n": "İslâm düşüncesi · İstanbul"
+ },
+ {
+  "k": "1898",
+  "a": "Polonyum ve radyumun keşfi",
+  "n": "Bilim · Marie ve Pierre Curie"
+ },
+ {
+  "k": "1900",
+  "a": "Hicaz Demiryolu inşaatının başlaması",
+  "n": "Osmanlı · II. Abdülhamid"
+ },
+ {
+  "k": "1900",
+  "a": "Dârülfünûn-ı Şâhâne'nin açılışı",
+  "n": "Osmanlı · İstanbul Üniversitesi"
+ },
+ {
+  "k": "1900",
+  "a": "Kuantum hipotezi",
+  "n": "Bilim · Max Planck"
+ },
+ {
+  "k": "1901",
+  "a": "İlk Nobel Ödülleri",
+  "n": "Bilim · Nobel"
+ },
+ {
+  "k": "1903",
+  "a": "İlk motorlu uçuş",
+  "n": "Bilim · Wright kardeşler"
+ },
+ {
+  "k": "1905",
+  "a": "Özel görelilik",
+  "n": "Bilim · Einstein"
+ },
+ {
+  "k": "1905",
+  "a": "1905 Rus Devrimi",
+  "n": "Rusya · Kanlı Pazar"
+ },
+ {
+  "k": "1905",
+  "a": "Yıldız suikastı",
+  "n": "Osmanlı · II. Abdülhamid"
+ },
+ {
+  "k": "1905",
+  "a": "Muhammed Abduh'un vefatı",
+  "n": "İslâm düşüncesi · Mısır"
+ },
+ {
+  "k": "1908",
+  "a": "II. Meşrutiyet",
+  "n": "Osmanlı · İttihat ve Terakki"
+ },
+ {
+  "k": "1908",
+  "a": "Bulgaristan'ın bağımsızlığı, Bosna-Hersek'in ilhakı",
+  "n": "Osmanlı · Balkanlar"
+ },
+ {
+  "k": "1908",
+  "a": "Hicaz Demiryolu'nun Medine'ye ulaşması",
+  "n": "Osmanlı · II. Abdülhamid"
+ },
+ {
+  "k": "1908",
+  "a": "Ford Model T",
+  "n": "Sanayi · Henry Ford"
+ },
+ {
+  "k": "1909",
+  "a": "31 Mart Vak'ası",
+  "n": "Osmanlı · Hareket Ordusu"
+ },
+ {
+  "k": "1909",
+  "a": "II. Abdülhamid'in tahttan indirilmesi, V. Mehmed Reşad",
+  "n": "Osmanlı · Hal'"
+ },
+ {
+  "k": "1911",
+  "a": "Trablusgarp Savaşı",
+  "n": "Osmanlı–İtalya · Mustafa Kemal, Enver"
+ },
+ {
+  "k": "1912",
+  "a": "Balkan Savaşları'nın başlaması",
+  "n": "Osmanlı · I. Balkan Savaşı"
+ },
+ {
+  "k": "1912",
+  "a": "Titanik'in batışı",
+  "n": "Atlantik · Titanik"
+ },
+ {
+  "k": "1913",
+  "a": "Bâbıâli Baskını",
+  "n": "Osmanlı · İttihat ve Terakki"
+ },
+ {
+  "k": "1913",
+  "a": "Edirne'nin geri alınması",
+  "n": "Osmanlı · II. Balkan Savaşı"
+ },
+ {
+  "k": "1914",
+  "a": "I. Dünya Savaşı'nın başlaması",
+  "n": "Dünya · Saraybosna suikastı"
+ },
+ {
+  "k": "1914",
+  "a": "Osmanlı'nın savaşa girişi",
+  "n": "Osmanlı · Enver Paşa"
+ },
+ {
+  "k": "1914",
+  "a": "Sarıkamış Harekâtı",
+  "n": "Osmanlı · Kafkas Cephesi"
+ },
+ {
+  "k": "1914",
+  "a": "Panama Kanalı'nın açılışı",
+  "n": "Amerika · Panama"
+ },
+ {
+  "k": "1915",
+  "a": "Çanakkale Zaferi (18 Mart)",
+  "n": "Osmanlı · Mustafa Kemal, Seyit Onbaşı"
+ },
+ {
+  "k": "1915",
+  "a": "Genel görelilik kuramı",
+  "n": "Bilim · Einstein"
+ },
+ {
+  "k": "1916",
+  "a": "Kûtü'l-Amâre Zaferi",
+  "n": "Osmanlı · Halil Kut Paşa"
+ },
+ {
+  "k": "1916",
+  "a": "Sykes-Picot Anlaşması",
+  "n": "İngiltere–Fransa · Ortadoğu"
+ },
+ {
+  "k": "1916",
+  "a": "Arap İsyanı",
+  "n": "Hicaz · Şerif Hüseyin"
+ },
+ {
+  "k": "1917",
+  "a": "Rus (Bolşevik) Devrimi",
+  "n": "Rusya · Lenin"
+ },
+ {
+  "k": "1917",
+  "a": "Bağdat ve Kudüs'ün kaybı",
+  "n": "Osmanlı · Irak ve Filistin cepheleri"
+ },
+ {
+  "k": "1917",
+  "a": "Balfour Deklarasyonu",
+  "n": "İngiltere · Filistin"
+ },
+ {
+  "k": "1918",
+  "a": "Mondros Mütarekesi",
+  "n": "Osmanlı · I. Dünya Savaşı'nın sonu"
+ },
+ {
+  "k": "1918",
+  "a": "İspanyol gribi salgını",
+  "n": "Dünya · pandemi"
+ },
+ {
+  "k": "1919",
+  "a": "İzmir'in işgali",
+  "n": "Millî Mücadele · Hasan Tahsin"
+ },
+ {
+  "k": "1919",
+  "a": "Mustafa Kemal'in Samsun'a çıkışı (19 Mayıs)",
+  "n": "Millî Mücadele · Mustafa Kemal"
+ },
+ {
+  "k": "1919",
+  "a": "Amasya Genelgesi, Erzurum ve Sivas kongreleri",
+  "n": "Millî Mücadele · Mustafa Kemal"
+ },
+ {
+  "k": "1919",
+  "a": "Versay Antlaşması",
+  "n": "Dünya · I. Dünya Savaşı"
+ },
+ {
+  "k": "1920",
+  "a": "İstanbul'un resmen işgali (16 Mart)",
+  "n": "Millî Mücadele · İtilaf Devletleri"
+ },
+ {
+  "k": "1920",
+  "a": "TBMM'nin açılışı (23 Nisan)",
+  "n": "Millî Mücadele · Ankara"
+ },
+ {
+  "k": "1920",
+  "a": "Misâk-ı Millî",
+  "n": "Millî Mücadele · son Osmanlı Meclisi"
+ },
+ {
+  "k": "1920",
+  "a": "Sevr Antlaşması",
+  "n": "Osmanlı · İtilaf Devletleri"
+ },
+ {
+  "k": "1920",
+  "a": "Gümrü Antlaşması",
+  "n": "TBMM–Ermenistan · Kâzım Karabekir"
+ },
+ {
+  "k": "1921",
+  "a": "I. ve II. İnönü Savaşları",
+  "n": "Millî Mücadele · İsmet Paşa"
+ },
+ {
+  "k": "1921",
+  "a": "İstiklâl Marşı'nın kabulü",
+  "n": "TBMM · Mehmet Âkif Ersoy"
+ },
+ {
+  "k": "1921",
+  "a": "Teşkîlât-ı Esâsiye Kanunu",
+  "n": "TBMM · ilk anayasa"
+ },
+ {
+  "k": "1921",
+  "a": "Sakarya Meydan Muharebesi",
+  "n": "Millî Mücadele · Mustafa Kemal"
+ },
+ {
+  "k": "1921",
+  "a": "Kars ve Ankara antlaşmaları",
+  "n": "TBMM · Kafkasya, Fransa"
+ },
+ {
+  "k": "1922",
+  "a": "Büyük Taarruz ve Başkomutanlık Meydan Muharebesi",
+  "n": "Millî Mücadele · 30 Ağustos"
+ },
+ {
+  "k": "1922",
+  "a": "Mudanya Mütarekesi",
+  "n": "TBMM · İtilaf Devletleri"
+ },
+ {
+  "k": "1922",
+  "a": "Saltanatın kaldırılması",
+  "n": "TBMM · VI. Mehmed Vahdeddin"
+ },
+ {
+  "k": "1922",
+  "a": "Tutankamon'un mezarının bulunması",
+  "n": "Arkeoloji · Howard Carter"
+ },
+ {
+  "k": "1923",
+  "a": "Lozan Antlaşması",
+  "n": "Türkiye · İsmet Paşa"
+ },
+ {
+  "k": "1923",
+  "a": "Ankara'nın başkent oluşu",
+  "n": "Türkiye · 13 Ekim"
+ },
+ {
+  "k": "1923",
+  "a": "Cumhuriyet'in ilanı (29 Ekim)",
+  "n": "Türkiye · Atatürk"
+ },
+ {
+  "k": "1924",
+  "a": "Hilâfetin kaldırılması",
+  "n": "Türkiye · 3 Mart"
+ },
+ {
+  "k": "1924",
+  "a": "Tevhîd-i Tedrîsât ve Diyanet İşleri Reisliği",
+  "n": "Türkiye · 3 Mart"
+ },
+ {
+  "k": "1924",
+  "a": "1924 Anayasası",
+  "n": "Türkiye · Teşkilât-ı Esasiye"
+ },
+ {
+  "k": "1924",
+  "a": "Mekke'nin Suudlarca alınması",
+  "n": "Hicaz · Abdülazîz b. Suûd"
+ },
+ {
+  "k": "1925",
+  "a": "Şeyh Said İsyanı",
+  "n": "Türkiye · Doğu"
+ },
+ {
+  "k": "1925",
+  "a": "Şapka Kanunu, tekke ve zâviyelerin kapatılması",
+  "n": "Türkiye · inkılaplar"
+ },
+ {
+  "k": "1926",
+  "a": "Türk Medenî Kanunu",
+  "n": "Türkiye · inkılaplar"
+ },
+ {
+  "k": "1926",
+  "a": "Musul meselesinde Ankara Antlaşması",
+  "n": "Türkiye–İngiltere · Musul"
+ },
+ {
+  "k": "1927",
+  "a": "Nutuk",
+  "n": "Türkiye · Atatürk"
+ },
+ {
+  "k": "1928",
+  "a": "Harf İnkılabı",
+  "n": "Türkiye · Latin alfabesi"
+ },
+ {
+  "k": "1928",
+  "a": "Penisilinin keşfi",
+  "n": "Tıp · Alexander Fleming"
+ },
+ {
+  "k": "1929",
+  "a": "Büyük Buhran",
+  "n": "Dünya · New York Borsası"
+ },
+ {
+  "k": "1929",
+  "a": "Genişleyen evren",
+  "n": "Bilim · Edwin Hubble"
+ },
+ {
+  "k": "1930",
+  "a": "Serbest Cumhuriyet Fırkası ve Menemen Olayı",
+  "n": "Türkiye · Fethi Okyar"
+ },
+ {
+  "k": "1930",
+  "a": "Kadınlara belediye seçimlerinde oy hakkı",
+  "n": "Türkiye · kadın hakları"
+ },
+ {
+  "k": "1931",
+  "a": "Türk Tarihi Tetkik Cemiyeti (TTK)",
+  "n": "Türkiye · Atatürk"
+ },
+ {
+  "k": "1932",
+  "a": "Türk Dili Tetkik Cemiyeti (TDK)",
+  "n": "Türkiye · Atatürk"
+ },
+ {
+  "k": "1932",
+  "a": "Türkiye'nin Milletler Cemiyeti'ne girişi",
+  "n": "Türkiye · dış politika"
+ },
+ {
+  "k": "1932",
+  "a": "Suudi Arabistan Krallığı'nın ilanı",
+  "n": "Arabistan · Abdülazîz b. Suûd"
+ },
+ {
+  "k": "1932",
+  "a": "Nötronun keşfi",
+  "n": "Bilim · James Chadwick"
+ },
+ {
+  "k": "1933",
+  "a": "Üniversite reformu, İstanbul Üniversitesi",
+  "n": "Türkiye · eğitim"
+ },
+ {
+  "k": "1933",
+  "a": "Hitler'in iktidara gelişi",
+  "n": "Almanya · Nazi"
+ },
+ {
+  "k": "1934",
+  "a": "Soyadı Kanunu",
+  "n": "Türkiye · Atatürk soyadı"
+ },
+ {
+  "k": "1934",
+  "a": "Kadınlara milletvekili seçme-seçilme hakkı",
+  "n": "Türkiye · kadın hakları"
+ },
+ {
+  "k": "1934",
+  "a": "Ayasofya'nın müzeye dönüştürülme kararı",
+  "n": "Türkiye · Ayasofya"
+ },
+ {
+  "k": "1936",
+  "a": "Montrö Boğazlar Sözleşmesi",
+  "n": "Türkiye · Boğazlar"
+ },
+ {
+  "k": "1936",
+  "a": "Mehmet Âkif Ersoy'un vefatı",
+  "n": "Edebiyat · İstiklâl Marşı şairi"
+ },
+ {
+  "k": "1936",
+  "a": "Turing makinesi",
+  "n": "Bilim · Alan Turing"
+ },
+ {
+  "k": "1937",
+  "a": "Laikliğin anayasaya girmesi",
+  "n": "Türkiye · anayasa"
+ },
+ {
+  "k": "1938",
+  "a": "Atatürk'ün vefatı (10 Kasım)",
+  "n": "Türkiye · Dolmabahçe"
+ },
+ {
+  "k": "1938",
+  "a": "İsmet İnönü'nün cumhurbaşkanlığı",
+  "n": "Türkiye · Millî Şef"
+ },
+ {
+  "k": "1938",
+  "a": "Nükleer fisyonun keşfi",
+  "n": "Bilim · Otto Hahn"
+ },
+ {
+  "k": "1939",
+  "a": "Hatay'ın Türkiye'ye katılması",
+  "n": "Türkiye · Hatay"
+ },
+ {
+  "k": "1939",
+  "a": "II. Dünya Savaşı'nın başlaması",
+  "n": "Dünya · Polonya'nın işgali"
+ },
+ {
+  "k": "1939",
+  "a": "Erzincan depremi",
+  "n": "Türkiye · deprem"
+ },
+ {
+  "k": "1940",
+  "a": "Köy Enstitüleri",
+  "n": "Türkiye · Hasan Âli Yücel"
+ },
+ {
+  "k": "1941",
+  "a": "Pearl Harbor baskını",
+  "n": "ABD–Japonya"
+ },
+ {
+  "k": "1942",
+  "a": "Elmalılı Muhammed Hamdi Yazır'ın vefatı",
+  "n": "Tefsir · Hak Dini Kur'an Dili"
+ },
+ {
+  "k": "1942",
+  "a": "İlk nükleer reaktör",
+  "n": "Bilim · Enrico Fermi"
+ },
+ {
+  "k": "1944",
+  "a": "Normandiya Çıkarması",
+  "n": "Dünya · II. Dünya Savaşı"
+ },
+ {
+  "k": "1945",
+  "a": "II. Dünya Savaşı'nın sona ermesi",
+  "n": "Dünya · Almanya ve Japonya teslim"
+ },
+ {
+  "k": "1945",
+  "a": "Hiroşima ve Nagazaki'ye atom bombası",
+  "n": "Japonya · ABD"
+ },
+ {
+  "k": "1945",
+  "a": "Birleşmiş Milletler'in kuruluşu",
+  "n": "Dünya · San Francisco"
+ },
+ {
+  "k": "1945",
+  "a": "Endonezya'nın bağımsızlığı",
+  "n": "Endonezya · Sukarno"
+ },
+ {
+  "k": "1946",
+  "a": "Çok partili ilk genel seçim",
+  "n": "Türkiye · Demokrat Parti"
+ },
+ {
+  "k": "1946",
+  "a": "ENIAC bilgisayarı",
+  "n": "Bilim · elektronik bilgisayar"
+ },
+ {
+  "k": "1947",
+  "a": "Hindistan ve Pakistan'ın bağımsızlığı",
+  "n": "Güney Asya · Muhammed Ali Cinnah"
+ },
+ {
+  "k": "1947",
+  "a": "Transistörün icadı",
+  "n": "Bilim · Bell Laboratuvarları"
+ },
+ {
+  "k": "1948",
+  "a": "İsrail'in kuruluşu ve Nekbe",
+  "n": "Filistin · Nekbe"
+ },
+ {
+  "k": "1948",
+  "a": "İnsan Hakları Evrensel Beyannamesi",
+  "n": "BM · insan hakları"
+ },
+ {
+  "k": "1949",
+  "a": "NATO'nun kuruluşu",
+  "n": "Dünya · Kuzey Atlantik"
+ },
+ {
+  "k": "1949",
+  "a": "Çin Halk Cumhuriyeti",
+  "n": "Çin · Mao Zedong"
+ },
+ {
+  "k": "1950",
+  "a": "Demokrat Parti iktidarı",
+  "n": "Türkiye · Adnan Menderes, Celâl Bayar"
+ },
+ {
+  "k": "1950",
+  "a": "Ezanın aslî şekliyle okunması",
+  "n": "Türkiye · Diyanet"
+ },
+ {
+  "k": "1950",
+  "a": "Kore Savaşı",
+  "n": "Kore · Türk Tugayı"
+ },
+ {
+  "k": "1952",
+  "a": "Türkiye'nin NATO üyeliği",
+  "n": "Türkiye · dış politika"
+ },
+ {
+  "k": "1952",
+  "a": "Mısır'da Hür Subaylar Devrimi",
+  "n": "Mısır · Cemal Abdünnâsır"
+ },
+ {
+  "k": "1953",
+  "a": "DNA'nın çift sarmal yapısı",
+  "n": "Bilim · Watson–Crick"
+ },
+ {
+  "k": "1953",
+  "a": "Everest'e ilk tırmanış",
+  "n": "Dağcılık · Hillary–Tenzing"
+ },
+ {
+  "k": "1955",
+  "a": "6-7 Eylül olayları",
+  "n": "Türkiye · İstanbul"
+ },
+ {
+  "k": "1955",
+  "a": "Çocuk felci aşısı",
+  "n": "Tıp · Jonas Salk"
+ },
+ {
+  "k": "1957",
+  "a": "Sputnik, ilk yapay uydu",
+  "n": "Uzay · SSCB"
+ },
+ {
+  "k": "1960",
+  "a": "27 Mayıs darbesi",
+  "n": "Türkiye · Menderes"
+ },
+ {
+  "k": "1960",
+  "a": "Bediüzzaman Said Nursî'nin vefatı",
+  "n": "Türkiye · Risale-i Nur"
+ },
+ {
+  "k": "1961",
+  "a": "İlk insanlı uzay uçuşu",
+  "n": "Uzay · Yuri Gagarin"
+ },
+ {
+  "k": "1961",
+  "a": "Berlin Duvarı'nın inşası",
+  "n": "Almanya · Soğuk Savaş"
+ },
+ {
+  "k": "1961",
+  "a": "1961 Anayasası",
+  "n": "Türkiye · anayasa"
+ },
+ {
+  "k": "1962",
+  "a": "Cezayir'in bağımsızlığı",
+  "n": "Cezayir · Fransa"
+ },
+ {
+  "k": "1962",
+  "a": "Küba Füze Krizi",
+  "n": "ABD–SSCB · Soğuk Savaş"
+ },
+ {
+  "k": "1963",
+  "a": "Ankara Antlaşması (AET ortaklığı)",
+  "n": "Türkiye · Avrupa"
+ },
+ {
+  "k": "1963",
+  "a": "Kennedy suikastı",
+  "n": "ABD · Dallas"
+ },
+ {
+  "k": "1967",
+  "a": "Altı Gün Savaşı, Doğu Kudüs'ün işgali",
+  "n": "Ortadoğu · İsrail"
+ },
+ {
+  "k": "1969",
+  "a": "Ay'a ilk insanın inişi",
+  "n": "Uzay · Apollo 11, Neil Armstrong"
+ },
+ {
+  "k": "1969",
+  "a": "Mescid-i Aksâ yangını",
+  "n": "Kudüs · Mescid-i Aksâ"
+ },
+ {
+  "k": "1969",
+  "a": "İslâm Konferansı Teşkilatı'nın kuruluşu",
+  "n": "İslâm dünyası · Rabat"
+ },
+ {
+  "k": "1969",
+  "a": "ARPANET",
+  "n": "Bilim · internetin öncüsü"
+ },
+ {
+  "k": "1971",
+  "a": "12 Mart muhtırası",
+  "n": "Türkiye · ordu"
+ },
+ {
+  "k": "1971",
+  "a": "Bangladeş'in bağımsızlığı",
+  "n": "Güney Asya · Bangladeş"
+ },
+ {
+  "k": "1971",
+  "a": "İlk mikroişlemci (Intel 4004)",
+  "n": "Bilim · bilgisayar"
+ },
+ {
+  "k": "1973",
+  "a": "Boğaziçi Köprüsü",
+  "n": "Türkiye · Cumhuriyet'in 50. yılı"
+ },
+ {
+  "k": "1973",
+  "a": "Yom Kippur Savaşı ve petrol krizi",
+  "n": "Ortadoğu · OPEC"
+ },
+ {
+  "k": "1974",
+  "a": "Kıbrıs Barış Harekâtı",
+  "n": "Türkiye · Bülent Ecevit"
+ },
+ {
+  "k": "1978",
+  "a": "İlk tüp bebek",
+  "n": "Tıp · Louise Brown"
+ },
+ {
+  "k": "1979",
+  "a": "İran İslâm Devrimi",
+  "n": "İran · Humeynî"
+ },
+ {
+  "k": "1979",
+  "a": "Sovyetlerin Afganistan'ı işgali",
+  "n": "Afganistan · SSCB"
+ },
+ {
+  "k": "1979",
+  "a": "Kâbe baskını",
+  "n": "Mekke · Cüheymân"
+ },
+ {
+  "k": "1980",
+  "a": "12 Eylül darbesi",
+  "n": "Türkiye · Kenan Evren"
+ },
+ {
+  "k": "1981",
+  "a": "IBM kişisel bilgisayarı",
+  "n": "Bilim · IBM PC"
+ },
+ {
+  "k": "1982",
+  "a": "1982 Anayasası",
+  "n": "Türkiye · anayasa"
+ },
+ {
+  "k": "1983",
+  "a": "Kuzey Kıbrıs Türk Cumhuriyeti",
+  "n": "KKTC · Rauf Denktaş"
+ },
+ {
+  "k": "1983",
+  "a": "Turgut Özal'ın ANAP iktidarı",
+  "n": "Türkiye · Turgut Özal"
+ },
+ {
+  "k": "1986",
+  "a": "Çernobil nükleer kazası",
+  "n": "SSCB · Ukrayna"
+ },
+ {
+  "k": "1987",
+  "a": "Avrupa Topluluğu'na tam üyelik başvurusu",
+  "n": "Türkiye · Avrupa"
+ },
+ {
+  "k": "1989",
+  "a": "Berlin Duvarı'nın yıkılışı",
+  "n": "Almanya · Soğuk Savaş'ın sonu"
+ },
+ {
+  "k": "1989",
+  "a": "World Wide Web önerisi",
+  "n": "Bilim · Tim Berners-Lee, CERN"
+ },
+ {
+  "k": "1989",
+  "a": "Sovyetlerin Afganistan'dan çekilmesi",
+  "n": "Afganistan · SSCB"
+ },
+ {
+  "k": "1990",
+  "a": "Irak'ın Kuveyt'i işgali",
+  "n": "Ortadoğu · Saddam Hüseyin"
+ },
+ {
+  "k": "1990",
+  "a": "Almanya'nın yeniden birleşmesi",
+  "n": "Almanya"
+ },
+ {
+  "k": "1990",
+  "a": "Hubble Uzay Teleskobu",
+  "n": "Uzay · NASA"
+ },
+ {
+  "k": "1991",
+  "a": "Sovyetler Birliği'nin dağılması",
+  "n": "SSCB · Gorbaçov"
+ },
+ {
+  "k": "1991",
+  "a": "Türk cumhuriyetlerinin bağımsızlığı",
+  "n": "Orta Asya · Azerbaycan, Kazakistan, Kırgızistan, Özbekistan, Türkmenistan"
+ },
+ {
+  "k": "1991",
+  "a": "Körfez Savaşı",
+  "n": "Irak · Çöl Fırtınası"
+ },
+ {
+  "k": "1992",
+  "a": "Bosna Savaşı'nın başlaması",
+  "n": "Bosna-Hersek · Aliya İzzetbegoviç"
+ },
+ {
+  "k": "1992",
+  "a": "Hocalı katliamı",
+  "n": "Azerbaycan · Karabağ"
+ },
+ {
+  "k": "1993",
+  "a": "Sivas Madımak olayı",
+  "n": "Türkiye · Sivas"
+ },
+ {
+  "k": "1993",
+  "a": "Uğur Mumcu suikastı",
+  "n": "Türkiye · gazetecilik"
+ },
+ {
+  "k": "1995",
+  "a": "Srebrenitsa soykırımı",
+  "n": "Bosna-Hersek · Srebrenitsa"
+ },
+ {
+  "k": "1995",
+  "a": "Dayton Antlaşması",
+  "n": "Bosna-Hersek · savaşın sonu"
+ },
+ {
+  "k": "1995",
+  "a": "AB ile Gümrük Birliği anlaşması",
+  "n": "Türkiye · Avrupa"
+ },
+ {
+  "k": "1996",
+  "a": "Klonlanmış koyun Dolly",
+  "n": "Bilim · Roslin Enstitüsü"
+ },
+ {
+  "k": "1997",
+  "a": "28 Şubat süreci",
+  "n": "Türkiye · MGK"
+ },
+ {
+  "k": "1998",
+  "a": "Google'ın kuruluşu",
+  "n": "Teknoloji · Page–Brin"
+ },
+ {
+  "k": "1999",
+  "a": "Marmara Depremi (17 Ağustos)",
+  "n": "Türkiye · Gölcük"
+ },
+ {
+  "k": "1999",
+  "a": "AB adaylığı (Helsinki Zirvesi)",
+  "n": "Türkiye · Avrupa"
+ },
+ {
+  "k": "2001",
+  "a": "11 Eylül saldırıları",
+  "n": "ABD · New York"
+ },
+ {
+  "k": "2001",
+  "a": "Türkiye'de ekonomik kriz",
+  "n": "Türkiye · Kara Çarşamba"
+ },
+ {
+  "k": "2001",
+  "a": "ABD'nin Afganistan'a müdahalesi",
+  "n": "Afganistan · ABD"
+ },
+ {
+  "k": "2002",
+  "a": "AK Parti'nin seçim zaferi",
+  "n": "Türkiye · Recep Tayyip Erdoğan"
+ },
+ {
+  "k": "2002",
+  "a": "Dünya Kupası'nda üçüncülük",
+  "n": "Türkiye · millî futbol takımı"
+ },
+ {
+  "k": "2003",
+  "a": "Irak'ın işgali",
+  "n": "Irak · ABD"
+ },
+ {
+  "k": "2003",
+  "a": "İnsan Genom Projesi'nin tamamlanması",
+  "n": "Bilim · genetik"
+ },
+ {
+  "k": "2004",
+  "a": "Facebook'un kuruluşu",
+  "n": "Teknoloji · Zuckerberg"
+ },
+ {
+  "k": "2004",
+  "a": "Hint Okyanusu depremi ve tsunamisi",
+  "n": "Asya · Sumatra"
+ },
+ {
+  "k": "2005",
+  "a": "AB ile katılım müzakereleri",
+  "n": "Türkiye · Avrupa"
+ },
+ {
+  "k": "2006",
+  "a": "Orhan Pamuk'a Nobel Edebiyat Ödülü",
+  "n": "Türkiye · edebiyat"
+ },
+ {
+  "k": "2007",
+  "a": "İlk iPhone",
+  "n": "Teknoloji · Apple"
+ },
+ {
+  "k": "2007",
+  "a": "Cumhurbaşkanının halkça seçimi referandumu",
+  "n": "Türkiye · anayasa"
+ },
+ {
+  "k": "2008",
+  "a": "Küresel finans krizi",
+  "n": "Dünya · Lehman Brothers"
+ },
+ {
+  "k": "2010",
+  "a": "Arap Baharı'nın başlaması",
+  "n": "Tunus · Bû Azîzî"
+ },
+ {
+  "k": "2010",
+  "a": "Mavi Marmara baskını",
+  "n": "Gazze · İnsani Yardım"
+ },
+ {
+  "k": "2011",
+  "a": "Suriye İç Savaşı'nın başlaması",
+  "n": "Suriye · Arap Baharı"
+ },
+ {
+  "k": "2011",
+  "a": "Van depremi",
+  "n": "Türkiye · Van"
+ },
+ {
+  "k": "2011",
+  "a": "Fukuşima nükleer kazası",
+  "n": "Japonya · deprem-tsunami"
+ },
+ {
+  "k": "2012",
+  "a": "Higgs bozonunun keşfi",
+  "n": "Bilim · CERN"
+ },
+ {
+  "k": "2013",
+  "a": "Marmaray",
+  "n": "Türkiye · İstanbul"
+ },
+ {
+  "k": "2013",
+  "a": "Mısır'da askerî darbe",
+  "n": "Mısır · Muhammed Mursî"
+ },
+ {
+  "k": "2015",
+  "a": "Kütleçekim dalgalarının ilk tespiti",
+  "n": "Bilim · LIGO"
+ },
+ {
+  "k": "2015",
+  "a": "Aziz Sancar'a Nobel Kimya Ödülü",
+  "n": "Türkiye · bilim"
+ },
+ {
+  "k": "2016",
+  "a": "15 Temmuz darbe girişimi",
+  "n": "Türkiye · FETÖ"
+ },
+ {
+  "k": "2017",
+  "a": "Cumhurbaşkanlığı hükûmet sistemi referandumu",
+  "n": "Türkiye · anayasa"
+ },
+ {
+  "k": "2019",
+  "a": "Kara deliğin ilk görüntüsü",
+  "n": "Bilim · Olay Ufku Teleskobu"
+ },
+ {
+  "k": "2019",
+  "a": "COVID-19 salgınının başlaması",
+  "n": "Çin · Wuhan"
+ },
+ {
+  "k": "2020",
+  "a": "COVID-19 pandemisi",
+  "n": "Dünya · DSÖ"
+ },
+ {
+  "k": "2020",
+  "a": "Ayasofya'nın yeniden camiye dönüşmesi",
+  "n": "Türkiye · Ayasofya"
+ },
+ {
+  "k": "2020",
+  "a": "Karabağ Zaferi",
+  "n": "Azerbaycan · Karabağ"
+ },
+ {
+  "k": "2021",
+  "a": "Taliban'ın Kâbil'i alması",
+  "n": "Afganistan · ABD çekilmesi"
+ },
+ {
+  "k": "2022",
+  "a": "ChatGPT",
+  "n": "Teknoloji · yapay zekâ"
+ },
+ {
+  "k": "2022",
+  "a": "Rusya'nın Ukrayna'yı işgali",
+  "n": "Ukrayna · Rusya"
+ },
+ {
+  "k": "2023",
+  "a": "Kahramanmaraş depremleri (6 Şubat)",
+  "n": "Türkiye · 11 il"
+ },
+ {
+  "k": "2023",
+  "a": "Cumhuriyet'in 100. yılı",
+  "n": "Türkiye · yüzüncü yıl"
+ },
+ {
+  "k": "2023",
+  "a": "Gazze savaşı (7 Ekim)",
+  "n": "Filistin · Gazze"
+ }
+]

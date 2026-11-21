@@ -1,0 +1,2840 @@
+[
+ {
+  "k": "sav",
+  "a": "sallallâhu aleyhi ve sellem",
+  "n": "kısaltma · Hz. Peygamber için",
+  "t": "kisaltma"
+ },
+ {
+  "k": "s.a.v.",
+  "a": "sallallâhu aleyhi ve sellem",
+  "n": "kısaltma · Hz. Peygamber için",
+  "t": "kisaltma"
+ },
+ {
+  "k": "s.a.s.",
+  "a": "sallallâhu aleyhi ve sellem",
+  "n": "kısaltma · Hz. Peygamber için",
+  "t": "kisaltma"
+ },
+ {
+  "k": "as",
+  "a": "aleyhisselâm",
+  "n": "kısaltma · peygamberler ve melekler için",
+  "t": "kisaltma"
+ },
+ {
+  "k": "a.s.",
+  "a": "aleyhisselâm",
+  "n": "kısaltma · peygamberler ve melekler için",
+  "t": "kisaltma"
+ },
+ {
+  "k": "ra",
+  "a": "radıyallâhu anh",
+  "n": "kısaltma · sahâbî (erkek) için",
+  "t": "kisaltma"
+ },
+ {
+  "k": "r.a.",
+  "a": "radıyallâhu anh",
+  "n": "kısaltma · sahâbî (erkek) için",
+  "t": "kisaltma"
+ },
+ {
+  "k": "r.anhâ",
+  "a": "radıyallâhu anhâ",
+  "n": "kısaltma · kadın sahâbî için",
+  "t": "kisaltma"
+ },
+ {
+  "k": "r.anhüm",
+  "a": "radıyallâhu anhüm",
+  "n": "kısaltma · birden çok sahâbî için",
+  "t": "kisaltma"
+ },
+ {
+  "k": "rh",
+  "a": "rahmetullâhi aleyh / rahimehullâh",
+  "n": "kısaltma · vefat etmiş âlimler için",
+  "t": "kisaltma"
+ },
+ {
+  "k": "rh.a.",
+  "a": "rahmetullâhi aleyh",
+  "n": "kısaltma · vefat etmiş âlimler için",
+  "t": "kisaltma"
+ },
+ {
+  "k": "ks",
+  "a": "kuddise sirruh",
+  "n": "kısaltma · vefat etmiş velîler, tasavvuf büyükleri için",
+  "t": "kisaltma"
+ },
+ {
+  "k": "k.s.",
+  "a": "kuddise sirruh",
+  "n": "kısaltma · vefat etmiş velîler, tasavvuf büyükleri için",
+  "t": "kisaltma"
+ },
+ {
+  "k": "kdds",
+  "a": "kaddesallâhu sırrahû",
+  "n": "kısaltma · velîler için; \"Allah ruhunu mukaddes kılsın\"",
+  "t": "kisaltma"
+ },
+ {
+  "k": "k.v.",
+  "a": "kerremallâhu vecheh",
+  "n": "kısaltma · Hz. Ali için",
+  "t": "kisaltma"
+ },
+ {
+  "k": "cc",
+  "a": "celle celâlühû",
+  "n": "kısaltma · Allah için; \"celâli yüce olsun\"",
+  "t": "kisaltma"
+ },
+ {
+  "k": "c.c.",
+  "a": "celle celâlühû",
+  "n": "kısaltma · Allah için",
+  "t": "kisaltma"
+ },
+ {
+  "k": "Hz.",
+  "a": "Hazreti",
+  "n": "kısaltma · saygı unvanı (TDV İA genel kısaltmalar)",
+  "t": "kisaltma"
+ },
+ {
+  "k": "H.",
+  "a": "Hicrî",
+  "n": "kısaltma · hicret takvimine göre tarih",
+  "t": "kisaltma"
+ },
+ {
+  "k": "h.",
+  "a": "Hicrî",
+  "n": "kısaltma · TDV İA yazımı",
+  "t": "kisaltma"
+ },
+ {
+  "k": "hş.",
+  "a": "Hicrî-Şemsî",
+  "n": "kısaltma · güneş yılı esaslı hicrî takvim (TDV İA)",
+  "t": "kisaltma"
+ },
+ {
+  "k": "r.",
+  "a": "Rûmî",
+  "n": "kısaltma · Rûmî (malî) takvim (TDV İA)",
+  "t": "kisaltma"
+ },
+ {
+  "k": "M.",
+  "a": "Milâdî",
+  "n": "kısaltma · milat takvimine göre tarih",
+  "t": "kisaltma"
+ },
+ {
+  "k": "m.",
+  "a": "Milâdî",
+  "n": "kısaltma · TDV İA yazımı",
+  "t": "kisaltma"
+ },
+ {
+  "k": "ö.",
+  "a": "ölümü, ölüm tarihi",
+  "n": "kısaltma · biyografik künye (TDV İA)",
+  "t": "kisaltma"
+ },
+ {
+  "k": "d.",
+  "a": "doğum, doğumu",
+  "n": "kısaltma · biyografik künye (TDV İA)",
+  "t": "kisaltma"
+ },
+ {
+  "k": "b.",
+  "a": "bin, ibn (oğlu)",
+  "n": "kısaltma · nesep zinciri (TDV İA)",
+  "t": "kisaltma"
+ },
+ {
+  "k": "vb.",
+  "a": "ve benzeri",
+  "n": "kısaltma · genel (TDV İA)",
+  "t": "kisaltma"
+ },
+ {
+  "k": "vd.",
+  "a": "ve devamı",
+  "n": "kısaltma · genel (TDV İA)",
+  "t": "kisaltma"
+ },
+ {
+  "k": "bk.",
+  "a": "bakınız",
+  "n": "kısaltma · atıf (TDV İA)",
+  "t": "kisaltma"
+ },
+ {
+  "k": "krş.",
+  "a": "karşılaştırınız",
+  "n": "kısaltma · atıf (TDV İA)",
+  "t": "kisaltma"
+ },
+ {
+  "k": "a.g.e.",
+  "a": "adı geçen eser",
+  "n": "kısaltma · kaynak gösterme (TDV İA)",
+  "t": "kisaltma"
+ },
+ {
+  "k": "a.e.",
+  "a": "aynı eser",
+  "n": "kısaltma · kaynak gösterme (TDV İA)",
+  "t": "kisaltma"
+ },
+ {
+  "k": "a.mlf.",
+  "a": "aynı müellif",
+  "n": "kısaltma · kaynak gösterme (TDV İA)",
+  "t": "kisaltma"
+ },
+ {
+  "k": "a.y.",
+  "a": "aynı yer",
+  "n": "kısaltma · kaynak gösterme (TDV İA)",
+  "t": "kisaltma"
+ },
+ {
+  "k": "nşr.",
+  "a": "neşreden (tahkik eden)",
+  "n": "kısaltma · yayın künyesi (TDV İA)",
+  "t": "kisaltma"
+ },
+ {
+  "k": "trc.",
+  "a": "tercüme, tercüme eden",
+  "n": "kısaltma · yayın künyesi (TDV İA)",
+  "t": "kisaltma"
+ },
+ {
+  "k": "ts.",
+  "a": "tarihsiz",
+  "n": "kısaltma · yayın künyesi (TDV İA)",
+  "t": "kisaltma"
+ },
+ {
+  "k": "md.",
+  "a": "madde",
+  "n": "kısaltma · ansiklopedi maddesi (TDV İA)",
+  "t": "kisaltma"
+ },
+ {
+  "k": "DİA",
+  "a": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi",
+  "n": "kısaltma · TDV İslâm Ansiklopedisi",
+  "t": "kisaltma"
+ },
+ {
+  "k": "DİB",
+  "a": "Diyanet İşleri Başkanlığı",
+  "n": "kısaltma · kurum (TDV İA)",
+  "t": "kisaltma"
+ },
+ {
+  "k": "İSAM",
+  "a": "İslâm Araştırmaları Merkezi",
+  "n": "kısaltma · kurum (TDV İA)",
+  "t": "kisaltma"
+ },
+ {
+  "k": "خ",
+  "a": "el-Câmiu's-sahîh (Sahîh-i Buhârî)",
+  "n": "Buhârî · ö. 256/870 · el-Mu'cemü'l-müfehres rumuzu",
+  "t": "hadis"
+ },
+ {
+  "k": "م",
+  "a": "el-Câmiu's-sahîh (Sahîh-i Müslim)",
+  "n": "Müslim · ö. 261/875 · el-Mu'cemü'l-müfehres rumuzu",
+  "t": "hadis"
+ },
+ {
+  "k": "د",
+  "a": "es-Sünen (Sünen-i Ebû Dâvûd)",
+  "n": "Ebû Dâvûd · ö. 275/889 · el-Mu'cemü'l-müfehres rumuzu",
+  "t": "hadis"
+ },
+ {
+  "k": "ت",
+  "a": "es-Sünen / el-Câmi' (Sünen-i Tirmizî)",
+  "n": "Tirmizî · ö. 279/892 · el-Mu'cemü'l-müfehres rumuzu",
+  "t": "hadis"
+ },
+ {
+  "k": "ن",
+  "a": "es-Sünen (Sünen-i Nesâî)",
+  "n": "Nesâî · ö. 303/915 · el-Mu'cemü'l-müfehres rumuzu",
+  "t": "hadis"
+ },
+ {
+  "k": "جه",
+  "a": "es-Sünen (Sünen-i İbn Mâce)",
+  "n": "İbn Mâce · ö. 273/887 · el-Mu'cemü'l-müfehres rumuzu (ilk 23 sayfada ق)",
+  "t": "hadis"
+ },
+ {
+  "k": "دي",
+  "a": "es-Sünen (Sünen-i Dârimî)",
+  "n": "Dârimî · ö. 255/869 · el-Mu'cemü'l-müfehres rumuzu",
+  "t": "hadis"
+ },
+ {
+  "k": "ط",
+  "a": "el-Muvatta'",
+  "n": "Mâlik b. Enes · ö. 179/795 · el-Mu'cemü'l-müfehres rumuzu",
+  "t": "hadis"
+ },
+ {
+  "k": "حم",
+  "a": "el-Müsned (Müsned-i Ahmed)",
+  "n": "Ahmed b. Hanbel · ö. 241/855 · el-Mu'cemü'l-müfehres rumuzu (ilk 23 sayfada حل)",
+  "t": "hadis"
+ },
+ {
+  "k": "B",
+  "a": "el-Câmiu's-sahîh (Sahîh-i Buhârî)",
+  "n": "Buhârî · ö. 256/870 · Latin kısa gösterim",
+  "t": "hadis"
+ },
+ {
+  "k": "M",
+  "a": "el-Câmiu's-sahîh (Sahîh-i Müslim)",
+  "n": "Müslim · ö. 261/875 · Latin kısa gösterim",
+  "t": "hadis"
+ },
+ {
+  "k": "D",
+  "a": "es-Sünen (Sünen-i Ebû Dâvûd)",
+  "n": "Ebû Dâvûd · ö. 275/889 · Latin kısa gösterim",
+  "t": "hadis"
+ },
+ {
+  "k": "T",
+  "a": "es-Sünen / el-Câmi' (Sünen-i Tirmizî)",
+  "n": "Tirmizî · ö. 279/892 · Latin kısa gösterim",
+  "t": "hadis"
+ },
+ {
+  "k": "N",
+  "a": "es-Sünen (Sünen-i Nesâî)",
+  "n": "Nesâî · ö. 303/915 · Latin kısa gösterim",
+  "t": "hadis"
+ },
+ {
+  "k": "İM",
+  "a": "es-Sünen (Sünen-i İbn Mâce)",
+  "n": "İbn Mâce · ö. 273/887 · Latin kısa gösterim",
+  "t": "hadis"
+ },
+ {
+  "k": "Hm",
+  "a": "el-Müsned (Müsned-i Ahmed)",
+  "n": "Ahmed b. Hanbel · ö. 241/855 · Latin kısa gösterim",
+  "t": "hadis"
+ },
+ {
+  "k": "Buhârî",
+  "a": "el-Câmiu's-sahîh (Sahîh-i Buhârî)",
+  "n": "Buhârî · ö. 256/870",
+  "t": "hadis"
+ },
+ {
+  "k": "Müslim",
+  "a": "el-Câmiu's-sahîh (Sahîh-i Müslim)",
+  "n": "Müslim · ö. 261/875",
+  "t": "hadis"
+ },
+ {
+  "k": "Ebû Dâvûd",
+  "a": "es-Sünen",
+  "n": "Ebû Dâvûd es-Sicistânî · ö. 275/889",
+  "t": "hadis"
+ },
+ {
+  "k": "Tirmizî",
+  "a": "es-Sünen (el-Câmiu's-sahîh)",
+  "n": "Tirmizî · ö. 279/892",
+  "t": "hadis"
+ },
+ {
+  "k": "Nesâî",
+  "a": "es-Sünen (el-Müctebâ)",
+  "n": "Nesâî · ö. 303/915",
+  "t": "hadis"
+ },
+ {
+  "k": "İbn Mâce",
+  "a": "es-Sünen",
+  "n": "İbn Mâce · ö. 273/887",
+  "t": "hadis"
+ },
+ {
+  "k": "Müsned",
+  "a": "el-Müsned (Müsned-i Ahmed)",
+  "n": "Ahmed b. Hanbel · ö. 241/855",
+  "t": "hadis"
+ },
+ {
+  "k": "Muvatta",
+  "a": "el-Muvatta'",
+  "n": "Mâlik b. Enes · ö. 179/795",
+  "t": "hadis"
+ },
+ {
+  "k": "Dârimî",
+  "a": "es-Sünen (el-Müsned)",
+  "n": "Dârimî · ö. 255/869",
+  "t": "hadis"
+ },
+ {
+  "k": "Kütüb-i Sitte",
+  "a": "altı temel hadis kitabı: Buhârî, Müslim, Ebû Dâvûd, Tirmizî, Nesâî, İbn Mâce",
+  "n": "hadis külliyatı · III./IX. yüzyıl",
+  "t": "hadis"
+ },
+ {
+  "k": "Sahîhayn",
+  "a": "Sahîh-i Buhârî ve Sahîh-i Müslim",
+  "n": "iki Sahîh · Buhârî ö. 256/870, Müslim ö. 261/875",
+  "t": "hadis"
+ },
+ {
+  "k": "Sünen-i Erbaa",
+  "a": "dört sünen: Ebû Dâvûd, Tirmizî, Nesâî, İbn Mâce",
+  "n": "hadis külliyatı",
+  "t": "hadis"
+ },
+ {
+  "k": "Dârekutnî",
+  "a": "es-Sünen",
+  "n": "Dârekutnî · ö. 385/995",
+  "t": "hadis"
+ },
+ {
+  "k": "Müstedrek",
+  "a": "el-Müstedrek ale's-Sahîhayn",
+  "n": "Hâkim en-Nîsâbûrî · ö. 405/1014",
+  "t": "hadis"
+ },
+ {
+  "k": "Beyhakî",
+  "a": "es-Sünenü'l-kübrâ",
+  "n": "Beyhakî · ö. 458/1066",
+  "t": "hadis"
+ },
+ {
+  "k": "Şuabü'l-îmân",
+  "a": "Şuabü'l-îmân",
+  "n": "Beyhakî · ö. 458/1066",
+  "t": "hadis"
+ },
+ {
+  "k": "Taberânî",
+  "a": "el-Mu'cemü'l-kebîr / el-Mu'cemü'l-evsat / el-Mu'cemü's-sağîr",
+  "n": "Taberânî · ö. 360/971",
+  "t": "hadis"
+ },
+ {
+  "k": "İbn Hibbân",
+  "a": "Sahîh-i İbn Hibbân (et-Takāsîm ve'l-envâ')",
+  "n": "İbn Hibbân · ö. 354/965",
+  "t": "hadis"
+ },
+ {
+  "k": "İbn Huzeyme",
+  "a": "Sahîh-i İbn Huzeyme",
+  "n": "İbn Huzeyme · ö. 311/924",
+  "t": "hadis"
+ },
+ {
+  "k": "Musannef (Abdürrezzâk)",
+  "a": "el-Musannef",
+  "n": "Abdürrezzâk es-San'ânî · ö. 211/826-27",
+  "t": "hadis"
+ },
+ {
+  "k": "Musannef (İbn Ebû Şeybe)",
+  "a": "el-Musannef",
+  "n": "İbn Ebû Şeybe · ö. 235/849",
+  "t": "hadis"
+ },
+ {
+  "k": "Tayâlisî",
+  "a": "el-Müsned (bilinen ilk müsnedlerden)",
+  "n": "Ebû Dâvûd et-Tayâlisî · ö. 204/819",
+  "t": "hadis"
+ },
+ {
+  "k": "Tahâvî",
+  "a": "Şerhu meâni'l-âsâr",
+  "n": "Tahâvî · ö. 321/933",
+  "t": "hadis"
+ },
+ {
+  "k": "Hilye",
+  "a": "Hilyetü'l-evliyâ",
+  "n": "Ebû Nuaym el-İsfahânî · ö. 430/1038",
+  "t": "hadis"
+ },
+ {
+  "k": "Mesâbîh",
+  "a": "Mesâbîhu's-sünne",
+  "n": "Begavî · ö. 516/1122",
+  "t": "hadis"
+ },
+ {
+  "k": "Mişkât",
+  "a": "Mişkâtü'l-mesâbîh",
+  "n": "Hatîb et-Tebrîzî · ö. 741/1340",
+  "t": "hadis"
+ },
+ {
+  "k": "Riyâzü's-sâlihîn",
+  "a": "Riyâzü's-sâlihîn",
+  "n": "Nevevî · ö. 676/1277",
+  "t": "hadis"
+ },
+ {
+  "k": "el-Câmiu's-sağîr",
+  "a": "el-Câmiu's-sağîr",
+  "n": "Süyûtî · ö. 911/1505",
+  "t": "hadis"
+ },
+ {
+  "k": "Kenzü'l-ummâl",
+  "a": "Kenzü'l-ummâl",
+  "n": "Ali el-Müttakī el-Hindî · ö. 975/1567",
+  "t": "hadis"
+ },
+ {
+  "k": "Mecmau'z-zevâid",
+  "a": "Mecmau'z-zevâid",
+  "n": "Nûreddin el-Heysemî · ö. 807/1405",
+  "t": "hadis"
+ },
+ {
+  "k": "Tecrîd-i Sarîh",
+  "a": "et-Tecrîdü's-sarîh (Buhârî muhtasarı)",
+  "n": "Zebîdî · ö. 893/1488",
+  "t": "hadis"
+ },
+ {
+  "k": "el-Edebü'l-müfred",
+  "a": "el-Edebü'l-müfred",
+  "n": "Buhârî · ö. 256/870",
+  "t": "hadis"
+ },
+ {
+  "k": "Şemâil",
+  "a": "eş-Şemâilü'l-Muhammediyye",
+  "n": "Tirmizî · ö. 279/892",
+  "t": "hadis"
+ },
+ {
+  "k": "Fethu'l-bârî",
+  "a": "Fethu'l-bârî (Buhârî şerhi)",
+  "n": "İbn Hacer el-Askalânî · ö. 852/1449",
+  "t": "hadis"
+ },
+ {
+  "k": "Umdetü'l-kārî",
+  "a": "Umdetü'l-kārî (Buhârî şerhi)",
+  "n": "Bedreddin el-Aynî · ö. 855/1451",
+  "t": "hadis"
+ },
+ {
+  "k": "el-Minhâc",
+  "a": "el-Minhâc fî şerhi Sahîhi Müslim",
+  "n": "Nevevî · ö. 676/1277",
+  "t": "hadis"
+ },
+ {
+  "k": "Mirkātü'l-mefâtîh",
+  "a": "Mirkātü'l-mefâtîh (Mişkât şerhi)",
+  "n": "Ali el-Kārî · ö. 1014/1605",
+  "t": "hadis"
+ },
+ {
+  "k": "Kırk Hadis (Nevevî)",
+  "a": "el-Erbaûn (Kırk Hadis)",
+  "n": "Nevevî · ö. 676/1277",
+  "t": "hadis"
+ },
+ {
+  "k": "Ebû Hanîfe",
+  "a": "Nu'mân b. Sâbit",
+  "n": "fıkıh · Hanefî mezhebi imamı · ö. 767",
+  "t": "alim"
+ },
+ {
+  "k": "İmam Mâlik",
+  "a": "Mâlik b. Enes el-Asbahî",
+  "n": "fıkıh, hadis · Mâlikî mezhebi imamı · ö. 795",
+  "t": "alim"
+ },
+ {
+  "k": "Şâfiî",
+  "a": "Muhammed b. İdrîs eş-Şâfiî",
+  "n": "fıkıh, usûl · Şâfiî mezhebi imamı · ö. 820",
+  "t": "alim"
+ },
+ {
+  "k": "Ahmed b. Hanbel",
+  "a": "Ahmed b. Muhammed b. Hanbel eş-Şeybânî",
+  "n": "hadis, fıkıh · Hanbelî mezhebi imamı · ö. 855",
+  "t": "alim"
+ },
+ {
+  "k": "Ebû Yûsuf",
+  "a": "Ya'kūb b. İbrâhim el-Ensârî",
+  "n": "fıkıh · Hanefî, ilk kādi'l-kudât · ö. 798",
+  "t": "alim"
+ },
+ {
+  "k": "İmam Muhammed",
+  "a": "Muhammed b. Hasan eş-Şeybânî",
+  "n": "fıkıh · Hanefî · ö. 805",
+  "t": "alim"
+ },
+ {
+  "k": "Ca'fer es-Sâdık",
+  "a": "Ca'fer b. Muhammed el-Bâkır",
+  "n": "fıkıh · Ca'ferî mezhebinin nisbet edildiği imam · ö. 765",
+  "t": "alim"
+ },
+ {
+  "k": "Dâvûd ez-Zâhirî",
+  "a": "Dâvûd b. Ali b. Halef",
+  "n": "fıkıh · Zâhirî mezhebi kurucusu · ö. 884",
+  "t": "alim"
+ },
+ {
+  "k": "İbn Hazm",
+  "a": "Ali b. Ahmed b. Saîd b. Hazm",
+  "n": "fıkıh, kelâm · Zâhirî · ö. 1064",
+  "t": "alim"
+ },
+ {
+  "k": "Evzâî",
+  "a": "Abdurrahman b. Amr el-Evzâî",
+  "n": "fıkıh · Şam fakihi · ö. 774",
+  "t": "alim"
+ },
+ {
+  "k": "Süfyân es-Sevrî",
+  "a": "Süfyân b. Saîd es-Sevrî",
+  "n": "hadis, fıkıh · Kûfe · ö. 778",
+  "t": "alim"
+ },
+ {
+  "k": "Leys b. Sa'd",
+  "a": "Leys b. Sa'd el-Fehmî",
+  "n": "fıkıh, hadis · Mısır · ö. 791",
+  "t": "alim"
+ },
+ {
+  "k": "Hasan-ı Basrî",
+  "a": "Hasan b. Ebü'l-Hasen Yesâr",
+  "n": "zühd, tefsir · tâbiîn · ö. 728",
+  "t": "alim"
+ },
+ {
+  "k": "İbn Abbas",
+  "a": "Abdullah b. Abbas",
+  "n": "tefsir · sahâbî, Tercümânü'l-Kur'ân · ö. 687/688",
+  "t": "alim"
+ },
+ {
+  "k": "Mücâhid",
+  "a": "Mücâhid b. Cebr el-Mekkî",
+  "n": "tefsir · tâbiîn · ö. 721",
+  "t": "alim"
+ },
+ {
+  "k": "Mukātil b. Süleyman",
+  "a": "Mukātil b. Süleyman el-Belhî",
+  "n": "tefsir · ö. 767",
+  "t": "alim"
+ },
+ {
+  "k": "Mâtürîdî",
+  "a": "Ebû Mansûr Muhammed b. Muhammed el-Mâtürîdî",
+  "n": "kelâm · Mâtürîdiyye kurucusu · ö. 944",
+  "t": "alim"
+ },
+ {
+  "k": "Eş'arî",
+  "a": "Ebü'l-Hasan Ali b. İsmâil el-Eş'arî",
+  "n": "kelâm · Eş'ariyye kurucusu · ö. 935-36",
+  "t": "alim"
+ },
+ {
+  "k": "Bâkıllânî",
+  "a": "Ebû Bekr Muhammed b. Tayyib el-Bâkıllânî",
+  "n": "kelâm · Eş'arî; fıkıh · Mâlikî · ö. 1013",
+  "t": "alim"
+ },
+ {
+  "k": "Cüveynî",
+  "a": "İmâmü'l-Haremeyn Abdülmelik b. Abdullah el-Cüveynî",
+  "n": "kelâm, usûl · Eş'arî-Şâfiî · ö. 1085",
+  "t": "alim"
+ },
+ {
+  "k": "Gazzâlî",
+  "a": "Ebû Hâmid Muhammed b. Muhammed el-Gazzâlî",
+  "n": "kelâm, tasavvuf, fıkıh · Huccetü'l-İslâm · ö. 1111",
+  "t": "alim"
+ },
+ {
+  "k": "Fahreddin Râzî",
+  "a": "Muhammed b. Ömer er-Râzî",
+  "n": "tefsir, kelâm · Mefâtîhu'l-gayb · ö. 1210",
+  "t": "alim"
+ },
+ {
+  "k": "Taberî",
+  "a": "Ebû Ca'fer Muhammed b. Cerîr et-Taberî",
+  "n": "tefsir, tarih · Câmiu'l-beyân · ö. 923",
+  "t": "alim"
+ },
+ {
+  "k": "Zemahşerî",
+  "a": "Ebü'l-Kāsım Mahmûd b. Ömer ez-Zemahşerî",
+  "n": "tefsir, dil · el-Keşşâf (Mu'tezilî) · ö. 1144",
+  "t": "alim"
+ },
+ {
+  "k": "Beyzâvî",
+  "a": "Nâsırüddin Abdullah b. Ömer el-Beyzâvî",
+  "n": "tefsir · Envârü't-tenzîl · ö. 1286",
+  "t": "alim"
+ },
+ {
+  "k": "İbn Kesîr",
+  "a": "İmâdüddin İsmâil b. Ömer b. Kesîr",
+  "n": "tefsir, tarih · el-Bidâye ve'n-nihâye · ö. 1373",
+  "t": "alim"
+ },
+ {
+  "k": "Kurtubî",
+  "a": "Ebû Abdillâh Muhammed b. Ahmed el-Kurtubî",
+  "n": "tefsir · el-Câmi' li-ahkâmi'l-Kur'ân · ö. 1273",
+  "t": "alim"
+ },
+ {
+  "k": "Begavî",
+  "a": "Hüseyin b. Mes'ûd el-Begavî",
+  "n": "tefsir, hadis · Meâlimü't-tenzîl · ö. 1122",
+  "t": "alim"
+ },
+ {
+  "k": "Vâhidî",
+  "a": "Ali b. Ahmed el-Vâhidî",
+  "n": "tefsir · Esbâbü'n-nüzûl · ö. 1076",
+  "t": "alim"
+ },
+ {
+  "k": "Ebû Hayyân",
+  "a": "Ebû Hayyân Muhammed b. Yûsuf el-Endelüsî",
+  "n": "tefsir, nahiv · el-Bahru'l-muhît · ö. 1344",
+  "t": "alim"
+ },
+ {
+  "k": "Âlûsî",
+  "a": "Şehâbeddin Mahmûd el-Âlûsî",
+  "n": "tefsir · Rûhu'l-meânî · ö. 1854",
+  "t": "alim"
+ },
+ {
+  "k": "Ebüssuûd Efendi",
+  "a": "Mehmed b. Muhyiddin (Ebüssuûd)",
+  "n": "tefsir, fıkıh · şeyhülislâm, İrşâdü'l-akli's-selîm · ö. 1574",
+  "t": "alim"
+ },
+ {
+  "k": "İsmâil Hakkı Bursevî",
+  "a": "İsmâil Hakkı Bursevî",
+  "n": "tefsir, tasavvuf · Rûhu'l-beyân · ö. 1725",
+  "t": "alim"
+ },
+ {
+  "k": "Elmalılı",
+  "a": "Muhammed Hamdi Yazır",
+  "n": "tefsir · Hak Dini Kur'an Dili · ö. 1942",
+  "t": "alim"
+ },
+ {
+  "k": "Buhârî",
+  "a": "Muhammed b. İsmâil el-Buhârî",
+  "n": "hadis · el-Câmiu's-sahîh · ö. 870",
+  "t": "alim"
+ },
+ {
+  "k": "Müslim",
+  "a": "Müslim b. Haccâc el-Kuşeyrî",
+  "n": "hadis · el-Câmiu's-sahîh · ö. 875",
+  "t": "alim"
+ },
+ {
+  "k": "Ebû Dâvûd",
+  "a": "Süleyman b. Eş'as es-Sicistânî",
+  "n": "hadis · es-Sünen · ö. 889",
+  "t": "alim"
+ },
+ {
+  "k": "Tirmizî",
+  "a": "Muhammed b. Îsâ et-Tirmizî",
+  "n": "hadis · es-Sünen · ö. 892",
+  "t": "alim"
+ },
+ {
+  "k": "Nesâî",
+  "a": "Ahmed b. Şuayb en-Nesâî",
+  "n": "hadis · es-Sünen · ö. 915",
+  "t": "alim"
+ },
+ {
+  "k": "İbn Mâce",
+  "a": "Muhammed b. Yezîd el-Kazvînî",
+  "n": "hadis · es-Sünen · ö. 887",
+  "t": "alim"
+ },
+ {
+  "k": "Dârimî",
+  "a": "Abdullah b. Abdurrahman ed-Dârimî",
+  "n": "hadis · es-Sünen · ö. 869",
+  "t": "alim"
+ },
+ {
+  "k": "Dârekutnî",
+  "a": "Ali b. Ömer ed-Dârekutnî",
+  "n": "hadis · es-Sünen, el-İlel · ö. 995",
+  "t": "alim"
+ },
+ {
+  "k": "Hâkim",
+  "a": "Hâkim en-Nîsâbûrî, Muhammed b. Abdullah",
+  "n": "hadis · el-Müstedrek · ö. 1014",
+  "t": "alim"
+ },
+ {
+  "k": "Beyhakî",
+  "a": "Ahmed b. Hüseyin el-Beyhakî",
+  "n": "hadis · es-Sünenü'l-kübrâ · ö. 1066",
+  "t": "alim"
+ },
+ {
+  "k": "Taberânî",
+  "a": "Süleyman b. Ahmed et-Taberânî",
+  "n": "hadis · el-Mu'cemler · ö. 971",
+  "t": "alim"
+ },
+ {
+  "k": "Hatîb el-Bağdâdî",
+  "a": "Ahmed b. Ali el-Hatîb el-Bağdâdî",
+  "n": "hadis, tarih · Târîhu Bağdâd · ö. 1071",
+  "t": "alim"
+ },
+ {
+  "k": "İbnü's-Salâh",
+  "a": "Osman b. Abdurrahman eş-Şehrezûrî",
+  "n": "hadis usulü · Mukaddime (Ulûmü'l-hadîs) · ö. 1245",
+  "t": "alim"
+ },
+ {
+  "k": "Nevevî",
+  "a": "Muhyiddin Yahyâ b. Şeref en-Nevevî",
+  "n": "hadis, fıkıh · Şâfiî, Riyâzü's-sâlihîn · ö. 1277",
+  "t": "alim"
+ },
+ {
+  "k": "Mizzî",
+  "a": "Yûsuf b. Abdurrahman el-Mizzî",
+  "n": "hadis, ricâl · Tehzîbü'l-Kemâl · ö. 1341",
+  "t": "alim"
+ },
+ {
+  "k": "Zehebî",
+  "a": "Şemseddin Muhammed b. Ahmed ez-Zehebî",
+  "n": "hadis, tarih · Siyerü a'lâmi'n-nübelâ · ö. 1348",
+  "t": "alim"
+ },
+ {
+  "k": "İbn Hacer",
+  "a": "İbn Hacer el-Askalânî, Şehâbeddin Ahmed b. Ali",
+  "n": "hadis · Fethu'l-bârî · ö. 1449",
+  "t": "alim"
+ },
+ {
+  "k": "Aynî",
+  "a": "Bedreddin Mahmûd b. Ahmed el-Aynî",
+  "n": "hadis, fıkıh · Hanefî, Umdetü'l-kārî · ö. 1451",
+  "t": "alim"
+ },
+ {
+  "k": "Süyûtî",
+  "a": "Celâleddin Abdurrahman b. Ebû Bekir es-Süyûtî",
+  "n": "tefsir, hadis · çok yönlü müellif · ö. 1505",
+  "t": "alim"
+ },
+ {
+  "k": "Ali el-Kārî",
+  "a": "Ali b. Sultan Muhammed el-Kārî",
+  "n": "hadis, fıkıh · Hanefî · ö. 1605",
+  "t": "alim"
+ },
+ {
+  "k": "Kādî İyâz",
+  "a": "İyâz b. Mûsâ el-Yahsubî",
+  "n": "hadis, fıkıh · Mâlikî, eş-Şifâ · ö. 1149",
+  "t": "alim"
+ },
+ {
+  "k": "İbnü'l-Cevzî",
+  "a": "Ebü'l-Ferec Abdurrahman b. Ali",
+  "n": "hadis, vaaz · Hanbelî · ö. 1201",
+  "t": "alim"
+ },
+ {
+  "k": "İbn Teymiyye",
+  "a": "Takıyyüddin Ahmed b. Abdülhalîm b. Teymiyye",
+  "n": "fıkıh, kelâm · Hanbelî · ö. 1328",
+  "t": "alim"
+ },
+ {
+  "k": "İbnü'l-Kayyim",
+  "a": "İbn Kayyim el-Cevziyye, Muhammed b. Ebû Bekir",
+  "n": "fıkıh · Hanbelî · ö. 1350",
+  "t": "alim"
+ },
+ {
+  "k": "İbn Kudâme",
+  "a": "Muvaffakuddin Abdullah b. Ahmed b. Kudâme",
+  "n": "fıkıh · Hanbelî, el-Muğnî · ö. 1223",
+  "t": "alim"
+ },
+ {
+  "k": "Tahâvî",
+  "a": "Ebû Ca'fer Ahmed b. Muhammed et-Tahâvî",
+  "n": "fıkıh, hadis, akaid · Hanefî · ö. 933",
+  "t": "alim"
+ },
+ {
+  "k": "Cessâs",
+  "a": "Ebû Bekir Ahmed b. Ali er-Râzî el-Cessâs",
+  "n": "fıkıh, tefsir · Hanefî, Ahkâmü'l-Kur'ân · ö. 981",
+  "t": "alim"
+ },
+ {
+  "k": "Debûsî",
+  "a": "Ebû Zeyd Abdullah b. Ömer ed-Debûsî",
+  "n": "usûl-i fıkıh · Hanefî · ö. 1039",
+  "t": "alim"
+ },
+ {
+  "k": "Serahsî",
+  "a": "Şemsüleimme Muhammed b. Ahmed es-Serahsî",
+  "n": "fıkıh · Hanefî, el-Mebsût · ö. 1090?",
+  "t": "alim"
+ },
+ {
+  "k": "Pezdevî",
+  "a": "Fahrülislâm Ali b. Muhammed el-Pezdevî",
+  "n": "usûl-i fıkıh · Hanefî · ö. 1089",
+  "t": "alim"
+ },
+ {
+  "k": "Kâsânî",
+  "a": "Alâeddin Ebû Bekir b. Mes'ûd el-Kâsânî",
+  "n": "fıkıh · Hanefî, Bedâiu's-sanâi' · ö. 1191",
+  "t": "alim"
+ },
+ {
+  "k": "Merğînânî",
+  "a": "Burhâneddin Ali b. Ebû Bekir el-Merğînânî",
+  "n": "fıkıh · Hanefî, el-Hidâye · ö. 1197",
+  "t": "alim"
+ },
+ {
+  "k": "İbnü'l-Hümâm",
+  "a": "Kemâleddin Muhammed b. Abdülvâhid",
+  "n": "fıkıh · Hanefî, Fethu'l-kadîr · ö. 1457",
+  "t": "alim"
+ },
+ {
+  "k": "Molla Hüsrev",
+  "a": "Mehmed b. Ferâmerz (Molla Hüsrev)",
+  "n": "fıkıh, usûl · Hanefî, Dürerü'l-hükkâm · ö. 1480",
+  "t": "alim"
+ },
+ {
+  "k": "İbn Nüceym",
+  "a": "Zeynüddin b. İbrâhim b. Nüceym",
+  "n": "fıkıh · Hanefî, el-Eşbâh ve'n-nezâir · ö. 1563",
+  "t": "alim"
+ },
+ {
+  "k": "İbrâhim Halebî",
+  "a": "İbrâhim b. Muhammed el-Halebî",
+  "n": "fıkıh · Hanefî, Mülteka'l-ebhur · ö. 1549",
+  "t": "alim"
+ },
+ {
+  "k": "İbn Âbidîn",
+  "a": "Muhammed Emîn b. Ömer (İbn Âbidîn)",
+  "n": "fıkıh · Hanefî, Reddü'l-muhtâr · ö. 1836",
+  "t": "alim"
+ },
+ {
+  "k": "Ahmed Cevdet Paşa",
+  "a": "Ahmed Cevdet Paşa",
+  "n": "hukuk, tarih · Mecelle heyeti başkanı · ö. 1895",
+  "t": "alim"
+ },
+ {
+  "k": "Ömer Nasûhi Bilmen",
+  "a": "Ömer Nasûhi Bilmen",
+  "n": "fıkıh · Diyanet İşleri Reisi · ö. 1971",
+  "t": "alim"
+ },
+ {
+  "k": "Mâverdî",
+  "a": "Ali b. Muhammed el-Mâverdî",
+  "n": "fıkıh, siyaset · Şâfiî, el-Ahkâmü's-sultâniyye · ö. 1058",
+  "t": "alim"
+ },
+ {
+  "k": "Ebû İshak eş-Şîrâzî",
+  "a": "İbrâhim b. Ali eş-Şîrâzî",
+  "n": "fıkıh, usûl · Şâfiî · ö. 1083",
+  "t": "alim"
+ },
+ {
+  "k": "İzz b. Abdüsselâm",
+  "a": "İzzeddin Abdülazîz b. Abdüsselâm",
+  "n": "fıkıh · Şâfiî, Sultânü'l-ulemâ · ö. 1262",
+  "t": "alim"
+ },
+ {
+  "k": "Karâfî",
+  "a": "Şehâbeddin Ahmed b. İdrîs el-Karâfî",
+  "n": "usûl, fıkıh · Mâlikî · ö. 1285",
+  "t": "alim"
+ },
+ {
+  "k": "Şâtıbî",
+  "a": "İbrâhim b. Mûsâ eş-Şâtıbî",
+  "n": "usûl · Mâlikî, el-Muvâfakāt · ö. 1388",
+  "t": "alim"
+ },
+ {
+  "k": "Ebü'l-Leys es-Semerkandî",
+  "a": "Nasr b. Muhammed es-Semerkandî",
+  "n": "fıkıh, tefsir · Hanefî, İmâmü'l-hüdâ · ö. 983",
+  "t": "alim"
+ },
+ {
+  "k": "Ebü'l-Muîn en-Nesefî",
+  "a": "Meymûn b. Muhammed en-Nesefî",
+  "n": "kelâm · Mâtürîdî, Tebsıratü'l-edille · ö. 1115",
+  "t": "alim"
+ },
+ {
+  "k": "Necmeddin en-Nesefî",
+  "a": "Ebû Hafs Ömer b. Muhammed en-Nesefî",
+  "n": "kelâm · el-Akāid · ö. 1142",
+  "t": "alim"
+ },
+ {
+  "k": "Ebü'l-Berekât en-Nesefî",
+  "a": "Abdullah b. Ahmed en-Nesefî",
+  "n": "tefsir, fıkıh · Medârikü't-tenzîl, Kenzü'd-dekāik · ö. 1310",
+  "t": "alim"
+ },
+ {
+  "k": "Teftâzânî",
+  "a": "Sa'deddin Mes'ûd b. Ömer et-Teftâzânî",
+  "n": "kelâm, belâgat · Şerhu'l-Akāid · ö. 1390",
+  "t": "alim"
+ },
+ {
+  "k": "Seyyid Şerîf Cürcânî",
+  "a": "Ali b. Muhammed el-Cürcânî",
+  "n": "kelâm, dil · et-Ta'rîfât · ö. 1413",
+  "t": "alim"
+ },
+ {
+  "k": "Molla Fenârî",
+  "a": "Şemseddin Muhammed b. Hamza el-Fenârî",
+  "n": "kelâm, tasavvuf · ilk Osmanlı şeyhülislâmı · ö. 1431",
+  "t": "alim"
+ },
+ {
+  "k": "Kemalpaşazâde",
+  "a": "Şemseddin Ahmed b. Süleyman",
+  "n": "fıkıh, tarih · şeyhülislâm · ö. 1534",
+  "t": "alim"
+ },
+ {
+  "k": "Kādî Abdülcebbâr",
+  "a": "Abdülcebbâr b. Ahmed el-Hemedânî",
+  "n": "kelâm · Mu'tezilî, el-Muğnî · ö. 1025",
+  "t": "alim"
+ },
+ {
+  "k": "Vâsıl b. Atâ",
+  "a": "Vâsıl b. Atâ el-Gazzâl",
+  "n": "kelâm · Mu'tezile kurucusu · ö. 748",
+  "t": "alim"
+ },
+ {
+  "k": "Şâh Veliyyullah",
+  "a": "Şâh Veliyyullah ed-Dihlevî",
+  "n": "hadis, kelâm · Huccetullâhi'l-bâliga · ö. 1762",
+  "t": "alim"
+ },
+ {
+  "k": "Muhammed Abduh",
+  "a": "Muhammed Abduh",
+  "n": "tefsir, ıslah · Mısır · ö. 1905",
+  "t": "alim"
+ },
+ {
+  "k": "Reşîd Rızâ",
+  "a": "Muhammed Reşîd Rızâ",
+  "n": "tefsir · el-Menâr · ö. 1935",
+  "t": "alim"
+ },
+ {
+  "k": "Hamîdullah",
+  "a": "Muhammed Hamîdullah",
+  "n": "siyer, hukuk · İslâm Peygamberi · ö. 2002",
+  "t": "alim"
+ },
+ {
+  "k": "Sîbeveyhi",
+  "a": "Amr b. Osman b. Kanber",
+  "n": "nahiv · el-Kitâb · ö. 796",
+  "t": "alim"
+ },
+ {
+  "k": "Halîl b. Ahmed",
+  "a": "Halîl b. Ahmed el-Ferâhîdî",
+  "n": "dil, aruz · Kitâbü'l-Ayn · ö. 791?",
+  "t": "alim"
+ },
+ {
+  "k": "İbn Mâlik",
+  "a": "Cemâleddin Muhammed b. Abdullah et-Tâî",
+  "n": "nahiv · el-Elfiyye · ö. 1274",
+  "t": "alim"
+ },
+ {
+  "k": "Âsım",
+  "a": "Âsım b. Behdele",
+  "n": "kıraat · yedi imamdan · ö. 745",
+  "t": "alim"
+ },
+ {
+  "k": "Hafs",
+  "a": "Hafs b. Süleyman",
+  "n": "kıraat · Âsım'ın râvisi · ö. 796",
+  "t": "alim"
+ },
+ {
+  "k": "İbnü'l-Cezerî",
+  "a": "Muhammed b. Muhammed el-Cezerî",
+  "n": "kıraat · en-Neşr · ö. 1429",
+  "t": "alim"
+ },
+ {
+  "k": "İbn Haldûn",
+  "a": "Abdurrahman b. Muhammed b. Haldûn",
+  "n": "tarih, toplum · Mukaddime · ö. 1406",
+  "t": "alim"
+ },
+ {
+  "k": "Kâtib Çelebi",
+  "a": "Mustafa b. Abdullah (Kâtib Çelebi)",
+  "n": "bibliyografya · Keşfü'z-zunûn · ö. 1657",
+  "t": "alim"
+ },
+ {
+  "k": "Taşköprizâde",
+  "a": "Ahmed b. Mustafa (Taşköprizâde)",
+  "n": "tabakat · eş-Şekāiku'n-nu'mâniyye · ö. 1561",
+  "t": "alim"
+ },
+ {
+  "k": "Kindî",
+  "a": "Ya'kūb b. İshak el-Kindî",
+  "n": "felsefe · ilk İslâm filozofu · ö. 866?",
+  "t": "alim"
+ },
+ {
+  "k": "Fârâbî",
+  "a": "Ebû Nasr Muhammed b. Muhammed el-Fârâbî",
+  "n": "felsefe, mantık, mûsiki · Muallim-i sânî · ö. 950",
+  "t": "alim"
+ },
+ {
+  "k": "İbn Sînâ",
+  "a": "Ebû Ali Hüseyin b. Abdullah",
+  "n": "felsefe, tıp · eş-Şifâ, el-Kānûn · ö. 1037",
+  "t": "alim"
+ },
+ {
+  "k": "İbn Rüşd",
+  "a": "Ebü'l-Velîd Muhammed b. Ahmed",
+  "n": "felsefe, fıkıh · Mâlikî, Bidâyetü'l-müctehid · ö. 1198",
+  "t": "alim"
+ },
+ {
+  "k": "Ebû Bekir er-Râzî",
+  "a": "Muhammed b. Zekeriyyâ er-Râzî",
+  "n": "tıp, felsefe · el-Hâvî · ö. 925",
+  "t": "alim"
+ },
+ {
+  "k": "Hârizmî",
+  "a": "Muhammed b. Mûsâ el-Hârizmî",
+  "n": "matematik, astronomi · cebir · ö. 847'den sonra",
+  "t": "alim"
+ },
+ {
+  "k": "Bîrûnî",
+  "a": "Ebü'r-Reyhân Muhammed b. Ahmed",
+  "n": "astronomi, tarih · Tahkīku mâ li'l-Hind · ö. 1061?",
+  "t": "alim"
+ },
+ {
+  "k": "Mevlânâ",
+  "a": "Celâleddîn-i Rûmî (Muhammed)",
+  "n": "tasavvuf · Mesnevî · ö. 1273",
+  "t": "alim"
+ },
+ {
+  "k": "Sultan Veled",
+  "a": "Bahâeddin Muhammed (Sultan Veled)",
+  "n": "tasavvuf · Mevlevîliğin teşkilatçısı · ö. 1312",
+  "t": "alim"
+ },
+ {
+  "k": "İbn Arabî",
+  "a": "Muhyiddin Muhammed b. Ali (Şeyh-i Ekber)",
+  "n": "tasavvuf · Fusûsü'l-hikem, el-Fütûhât · ö. 1240",
+  "t": "alim"
+ },
+ {
+  "k": "Sadreddin Konevî",
+  "a": "Muhammed b. İshak el-Konevî",
+  "n": "tasavvuf · İbn Arabî'nin talebesi · ö. 1274",
+  "t": "alim"
+ },
+ {
+  "k": "Dâvûd-ı Kayserî",
+  "a": "Dâvûd b. Mahmûd el-Kayserî",
+  "n": "tasavvuf · ilk Osmanlı müderrisi · ö. 1350",
+  "t": "alim"
+ },
+ {
+  "k": "Yûnus Emre",
+  "a": "Yûnus Emre",
+  "n": "tasavvuf, şiir · ö. 1320?",
+  "t": "alim"
+ },
+ {
+  "k": "Hacı Bektâş-ı Velî",
+  "a": "Hacı Bektâş-ı Velî",
+  "n": "tasavvuf · Bektaşîliğin nisbet edildiği velî · ö. 1271?",
+  "t": "alim"
+ },
+ {
+  "k": "Ahmed Yesevî",
+  "a": "Hoca Ahmed Yesevî",
+  "n": "tasavvuf · Dîvân-ı Hikmet · ö. 1166",
+  "t": "alim"
+ },
+ {
+  "k": "Abdülkādir-i Geylânî",
+  "a": "Abdülkādir-i Geylânî",
+  "n": "tasavvuf · Kādiriyye pîri · ö. 1166",
+  "t": "alim"
+ },
+ {
+  "k": "Ahmed er-Rifâî",
+  "a": "Ahmed b. Ali er-Rifâî",
+  "n": "tasavvuf · Rifâiyye pîri · ö. 1182",
+  "t": "alim"
+ },
+ {
+  "k": "Bahâeddin Nakşibend",
+  "a": "Muhammed b. Muhammed el-Buhârî",
+  "n": "tasavvuf · Nakşibendiyye pîri · ö. 1389",
+  "t": "alim"
+ },
+ {
+  "k": "İmâm-ı Rabbânî",
+  "a": "Ahmed-i Sirhindî (Müceddid-i elf-i sânî)",
+  "n": "tasavvuf · Mektûbât · ö. 1624",
+  "t": "alim"
+ },
+ {
+  "k": "Mevlânâ Hâlid",
+  "a": "Hâlid el-Bağdâdî",
+  "n": "tasavvuf · Nakşibendiyye-Hâlidiyye · ö. 1827",
+  "t": "alim"
+ },
+ {
+  "k": "Hacı Bayrâm-ı Velî",
+  "a": "Hacı Bayrâm-ı Velî (Numan b. Ahmed)",
+  "n": "tasavvuf · Bayramiyye pîri · ö. 1430",
+  "t": "alim"
+ },
+ {
+  "k": "Aziz Mahmud Hüdâyî",
+  "a": "Aziz Mahmud Hüdâyî",
+  "n": "tasavvuf · Celvetiyye pîri · ö. 1628",
+  "t": "alim"
+ },
+ {
+  "k": "Cüneyd-i Bağdâdî",
+  "a": "Ebü'l-Kāsım Cüneyd b. Muhammed",
+  "n": "tasavvuf · Seyyidü't-tâife · ö. 909",
+  "t": "alim"
+ },
+ {
+  "k": "Bâyezîd-i Bistâmî",
+  "a": "Ebû Yezîd Tayfûr b. Îsâ",
+  "n": "tasavvuf · ö. 848? / 875",
+  "t": "alim"
+ },
+ {
+  "k": "Hallâc-ı Mansûr",
+  "a": "Hüseyin b. Mansûr el-Hallâc",
+  "n": "tasavvuf · ö. 922",
+  "t": "alim"
+ },
+ {
+  "k": "Muhâsibî",
+  "a": "Hâris b. Esed el-Muhâsibî",
+  "n": "tasavvuf · er-Riâye · ö. 857",
+  "t": "alim"
+ },
+ {
+  "k": "Zünnûn el-Mısrî",
+  "a": "Zünnûn el-Mısrî (Sevbân b. İbrâhim)",
+  "n": "tasavvuf · marifet anlayışı · ö. 859?",
+  "t": "alim"
+ },
+ {
+  "k": "Râbia el-Adeviyye",
+  "a": "Râbia el-Adeviyye",
+  "n": "tasavvuf · ilâhî aşk · ö. 801?",
+  "t": "alim"
+ },
+ {
+  "k": "Kuşeyrî",
+  "a": "Abdülkerîm b. Hevâzin el-Kuşeyrî",
+  "n": "tasavvuf · er-Risâle · ö. 1072",
+  "t": "alim"
+ },
+ {
+  "k": "Sühreverdî",
+  "a": "Ebû Hafs Şehâbeddin Ömer es-Sühreverdî",
+  "n": "tasavvuf · Avârifü'l-maârif · ö. 1234",
+  "t": "alim"
+ },
+ {
+  "k": "Attâr",
+  "a": "Ferîdüddin Attâr",
+  "n": "tasavvuf, şiir · Mantıku't-tayr · ö. 1221",
+  "t": "alim"
+ },
+ {
+  "k": "Necmeddîn-i Kübrâ",
+  "a": "Ahmed b. Ömer el-Hîvekî",
+  "n": "tasavvuf · Kübreviyye pîri · ö. 1221",
+  "t": "alim"
+ },
+ {
+  "k": "Şâzelî",
+  "a": "Ebü'l-Hasan Ali b. Abdullah eş-Şâzelî",
+  "n": "tasavvuf · Şâzeliyye pîri · ö. 1258",
+  "t": "alim"
+ },
+ {
+  "k": "Câmî",
+  "a": "Abdurrahman-ı Câmî",
+  "n": "tasavvuf, şiir · Nefehâtü'l-üns · ö. 1492",
+  "t": "alim"
+ },
+ {
+  "k": "Said Nursî",
+  "a": "Bediüzzaman Said Nursî",
+  "n": "kelâm, tefsir · Risâle-i Nur · ö. 1960",
+  "t": "alim"
+ },
+ {
+  "k": "Muhammed İkbâl",
+  "a": "Muhammed İkbâl",
+  "n": "felsefe, şiir · Hindistan · ö. 1938",
+  "t": "alim"
+ },
+ {
+  "k": "farz",
+  "a": "Allah'ın kesin delille yapılmasını kesin olarak istediği hüküm",
+  "n": "fıkıh",
+  "t": "terim"
+ },
+ {
+  "k": "farz-ı ayn",
+  "a": "her mükellefin bizzat yapması gereken farz (namaz, oruç)",
+  "n": "fıkıh",
+  "t": "terim"
+ },
+ {
+  "k": "farz-ı kifâye",
+  "a": "bir kısım müslümanın yapmasıyla diğerlerinden düşen farz (cenaze namazı)",
+  "n": "fıkıh",
+  "t": "terim"
+ },
+ {
+  "k": "vâcib",
+  "a": "Hanefîlere göre zannî delille sabit, kesin istenen hüküm; diğer mezheplerde farzla eş anlamlı",
+  "n": "fıkıh",
+  "t": "terim"
+ },
+ {
+  "k": "sünnet",
+  "a": "Hz. Peygamber'in söz, fiil ve onaylarına dayanan, yapılması istenen ama farz olmayan davranış",
+  "n": "fıkıh",
+  "t": "terim"
+ },
+ {
+  "k": "sünnet-i müekkede",
+  "a": "Hz. Peygamber'in çoğunlukla devam ettiği, terki kınanan sünnet",
+  "n": "fıkıh",
+  "t": "terim"
+ },
+ {
+  "k": "sünnet-i gayr-i müekkede",
+  "a": "Hz. Peygamber'in bazen yapıp bazen terk ettiği sünnet",
+  "n": "fıkıh",
+  "t": "terim"
+ },
+ {
+  "k": "müstehap",
+  "a": "yapılması sevaplı, terki günah olmayan, sevilen davranış",
+  "n": "fıkıh",
+  "t": "terim"
+ },
+ {
+  "k": "mendup",
+  "a": "yapılması tavsiye edilen davranış; Şâfiîlerde sünnet ve müstehapla eş anlamlı",
+  "n": "fıkıh",
+  "t": "terim"
+ },
+ {
+  "k": "mubah",
+  "a": "yapılıp yapılmaması serbest bırakılan davranış",
+  "n": "fıkıh",
+  "t": "terim"
+ },
+ {
+  "k": "mekruh",
+  "a": "yapılmaması istenen, haram derecesinde olmayan davranış",
+  "n": "fıkıh",
+  "t": "terim"
+ },
+ {
+  "k": "tahrîmen mekruh",
+  "a": "Hanefîlere göre zannî delille yasaklanan, harama yakın mekruh",
+  "n": "fıkıh",
+  "t": "terim"
+ },
+ {
+  "k": "tenzîhen mekruh",
+  "a": "yapılmaması daha iyi olan, helâle yakın mekruh",
+  "n": "fıkıh",
+  "t": "terim"
+ },
+ {
+  "k": "haram",
+  "a": "Allah'ın kesin olarak yasakladığı davranış",
+  "n": "fıkıh",
+  "t": "terim"
+ },
+ {
+  "k": "helâl",
+  "a": "dinen yapılması ya da kullanılması serbest olan",
+  "n": "fıkıh",
+  "t": "terim"
+ },
+ {
+  "k": "bâtıl",
+  "a": "rükün veya şartı eksik olup hiçbir hüküm doğurmayan işlem",
+  "n": "fıkıh",
+  "t": "terim"
+ },
+ {
+  "k": "fâsid",
+  "a": "aslı meşrû olup vasfında kusur bulunan işlem (Hanefî ayrımı)",
+  "n": "fıkıh",
+  "t": "terim"
+ },
+ {
+  "k": "sahih (fıkıh)",
+  "a": "rükün ve şartlarına uygun yapılıp sonucunu doğuran işlem veya ibadet",
+  "n": "fıkıh",
+  "t": "terim"
+ },
+ {
+  "k": "edâ",
+  "a": "ibadetin belirlenen vakti içinde yapılması",
+  "n": "fıkıh",
+  "t": "terim"
+ },
+ {
+  "k": "kazâ",
+  "a": "vaktinde yapılamayan ibadetin sonradan yapılması",
+  "n": "fıkıh",
+  "t": "terim"
+ },
+ {
+  "k": "azîmet",
+  "a": "zorlayıcı bir sebebe bağlı olmayan asıl hüküm",
+  "n": "usûl-i fıkıh",
+  "t": "terim"
+ },
+ {
+  "k": "ruhsat",
+  "a": "zorluk sebebiyle tanınan kolaylık hükmü (yolculukta orucu ertelemek)",
+  "n": "usûl-i fıkıh",
+  "t": "terim"
+ },
+ {
+  "k": "edille-i şer'iyye",
+  "a": "dinî hükümlerin kaynakları: Kitap, sünnet, icmâ, kıyas",
+  "n": "usûl-i fıkıh",
+  "t": "terim"
+ },
+ {
+  "k": "icmâ",
+  "a": "bir dönemdeki müctehidlerin dinî bir hükümde görüş birliği",
+  "n": "usûl-i fıkıh",
+  "t": "terim"
+ },
+ {
+  "k": "kıyas",
+  "a": "hakkında nas bulunmayan meseleye ortak illet sebebiyle nastaki hükmü uygulamak",
+  "n": "usûl-i fıkıh",
+  "t": "terim"
+ },
+ {
+  "k": "içtihat",
+  "a": "müctehidin şer'î delillerden hüküm çıkarmak için bütün gücünü harcaması",
+  "n": "usûl-i fıkıh",
+  "t": "terim"
+ },
+ {
+  "k": "müctehid",
+  "a": "delillerden hüküm çıkarma yeterliğine sahip âlim",
+  "n": "usûl-i fıkıh",
+  "t": "terim"
+ },
+ {
+  "k": "taklid",
+  "a": "delilini bilmeden bir müctehidin görüşüne uymak",
+  "n": "usûl-i fıkıh",
+  "t": "terim"
+ },
+ {
+  "k": "istihsan",
+  "a": "kıyasın gereğinden daha güçlü bir delil sebebiyle ayrılmak",
+  "n": "usûl-i fıkıh",
+  "t": "terim"
+ },
+ {
+  "k": "istislâh",
+  "a": "nasla desteklenmeyen ya da reddedilmeyen kamu yararına (mesâlih-i mürsele) göre hüküm vermek",
+  "n": "usûl-i fıkıh",
+  "t": "terim"
+ },
+ {
+  "k": "örf",
+  "a": "toplumca benimsenmiş, dine aykırı olmayan âdet; hüküm kaynağı sayılır",
+  "n": "usûl-i fıkıh",
+  "t": "terim"
+ },
+ {
+  "k": "sedd-i zerâi",
+  "a": "harama götüren meşrû yolların önceden kapatılması",
+  "n": "usûl-i fıkıh",
+  "t": "terim"
+ },
+ {
+  "k": "illet",
+  "a": "hükmün bağlandığı, kıyasa esas olan vasıf",
+  "n": "usûl-i fıkıh",
+  "t": "terim"
+ },
+ {
+  "k": "nas",
+  "a": "Kur'an ve sünnetin hüküm bildiren metni",
+  "n": "usûl-i fıkıh",
+  "t": "terim"
+ },
+ {
+  "k": "nesh",
+  "a": "bir şer'î hükmün sonra gelen bir şer'î delille kaldırılması",
+  "n": "usûl-i fıkıh, tefsir",
+  "t": "terim"
+ },
+ {
+  "k": "makāsıdü'ş-şerîa",
+  "a": "dinin korumayı amaçladığı temel değerler: din, can, akıl, nesil, mal",
+  "n": "usûl-i fıkıh",
+  "t": "terim"
+ },
+ {
+  "k": "zarûret",
+  "a": "yasak olanı geçici olarak mubah kılan zorunlu durum",
+  "n": "usûl-i fıkıh",
+  "t": "terim"
+ },
+ {
+  "k": "fetva",
+  "a": "dinî bir soruya yetkili kişinin verdiği cevap",
+  "n": "fıkıh",
+  "t": "terim"
+ },
+ {
+  "k": "müftü",
+  "a": "fetva vermeye yetkili âlim",
+  "n": "fıkıh",
+  "t": "terim"
+ },
+ {
+  "k": "kādı",
+  "a": "İslâm hukukuna göre hüküm veren hâkim",
+  "n": "fıkıh",
+  "t": "terim"
+ },
+ {
+  "k": "ibâdât",
+  "a": "fıkhın ibadetlerle ilgili bölümü",
+  "n": "fıkıh",
+  "t": "terim"
+ },
+ {
+  "k": "muâmelât",
+  "a": "fıkhın insanlar arası hukukî ilişkilerle ilgili bölümü",
+  "n": "fıkıh",
+  "t": "terim"
+ },
+ {
+  "k": "had",
+  "a": "miktarı Kur'an ve sünnetle belirlenmiş ceza",
+  "n": "fıkıh",
+  "t": "terim"
+ },
+ {
+  "k": "kısas",
+  "a": "kasten öldürme ve yaralamada failin aynı şekilde cezalandırılması",
+  "n": "fıkıh",
+  "t": "terim"
+ },
+ {
+  "k": "diyet",
+  "a": "öldürme veya yaralamada ödenen malî tazminat",
+  "n": "fıkıh",
+  "t": "terim"
+ },
+ {
+  "k": "ta'zîr",
+  "a": "miktarı belirlenmemiş, hâkimin takdirine bırakılan ceza",
+  "n": "fıkıh",
+  "t": "terim"
+ },
+ {
+  "k": "zekât",
+  "a": "nisaba ulaşan maldan belirli oranın hak sahiplerine verilmesi; malî farz ibadet",
+  "n": "fıkıh",
+  "t": "terim"
+ },
+ {
+  "k": "nisap",
+  "a": "zekât ve fıtır sadakası için gereken asgarî zenginlik ölçüsü",
+  "n": "fıkıh",
+  "t": "terim"
+ },
+ {
+  "k": "fıtır sadakası",
+  "a": "Ramazan bayramından önce verilen, Hanefîlere göre vâcib sadaka",
+  "n": "fıkıh",
+  "t": "terim"
+ },
+ {
+  "k": "tahâret",
+  "a": "maddî ve hükmî kirlerden temizlik",
+  "n": "fıkıh",
+  "t": "terim"
+ },
+ {
+  "k": "abdest",
+  "a": "namaz için yüz, kollar, baş ve ayakların belirli şekilde yıkanıp meshedilmesi",
+  "n": "fıkıh",
+  "t": "terim"
+ },
+ {
+  "k": "gusül",
+  "a": "bütün bedenin yıkanmasıyla yapılan temizlik",
+  "n": "fıkıh",
+  "t": "terim"
+ },
+ {
+  "k": "teyemmüm",
+  "a": "su bulunmadığında ya da kullanılamadığında temiz toprakla yapılan temizlik",
+  "n": "fıkıh",
+  "t": "terim"
+ },
+ {
+  "k": "mükellef",
+  "a": "akıllı ve ergen olup dinî hükümlerle sorumlu tutulan kişi",
+  "n": "fıkıh",
+  "t": "terim"
+ },
+ {
+  "k": "niyet",
+  "a": "bir işi Allah için yapmaya kalben karar vermek",
+  "n": "fıkıh",
+  "t": "terim"
+ },
+ {
+  "k": "tevhid",
+  "a": "Allah'ın zâtında, sıfatlarında ve fiillerinde bir ve eşsiz olduğuna inanmak",
+  "n": "kelâm",
+  "t": "terim"
+ },
+ {
+  "k": "nübüvvet",
+  "a": "Allah'ın seçtiği insanlara vahiy göndererek onları peygamber kılması",
+  "n": "kelâm",
+  "t": "terim"
+ },
+ {
+  "k": "risâlet",
+  "a": "peygamberin ilâhî mesajı tebliğ görevi",
+  "n": "kelâm",
+  "t": "terim"
+ },
+ {
+  "k": "âhiret",
+  "a": "ölümden sonra başlayan ebedî hayat",
+  "n": "kelâm",
+  "t": "terim"
+ },
+ {
+  "k": "kader",
+  "a": "Allah'ın olacak her şeyi ezelde bilip takdir etmesi",
+  "n": "kelâm",
+  "t": "terim"
+ },
+ {
+  "k": "kazâ (kelâm)",
+  "a": "Allah'ın ezelde takdir ettiklerini zamanı gelince yaratması",
+  "n": "kelâm",
+  "t": "terim"
+ },
+ {
+  "k": "cüz'î irade",
+  "a": "insanın tercih ve seçme gücü",
+  "n": "kelâm",
+  "t": "terim"
+ },
+ {
+  "k": "kesb",
+  "a": "Eş'arîlere göre insanın, Allah'ın yarattığı fiili irade ederek kazanması",
+  "n": "kelâm",
+  "t": "terim"
+ },
+ {
+  "k": "zâtî sıfatlar",
+  "a": "yalnız Allah'a ait sıfatlar: vücûd, kıdem, bekā, vahdâniyyet, muhâlefetün li'l-havâdis, kıyâm bi-nefsihî",
+  "n": "kelâm",
+  "t": "terim"
+ },
+ {
+  "k": "sübûtî sıfatlar",
+  "a": "Allah'ın kemâl sıfatları: hayat, ilim, semi', basar, irade, kudret, kelâm, tekvîn (son sıfat Mâtürîdîlerde)",
+  "n": "kelâm",
+  "t": "terim"
+ },
+ {
+  "k": "tenzih",
+  "a": "Allah'ı yaratılmışlara benzemekten ve eksiklikten uzak tutmak",
+  "n": "kelâm",
+  "t": "terim"
+ },
+ {
+  "k": "teşbih",
+  "a": "Allah'ı yaratılmışlara benzetmek",
+  "n": "kelâm",
+  "t": "terim"
+ },
+ {
+  "k": "te'vil",
+  "a": "ifadeyi zahirî anlamından delile dayanarak başka bir anlama yorumlamak",
+  "n": "kelâm, tefsir",
+  "t": "terim"
+ },
+ {
+  "k": "mûcize",
+  "a": "peygamberin elinde, peygamberliğini ispat için meydana gelen olağanüstü olay",
+  "n": "kelâm",
+  "t": "terim"
+ },
+ {
+  "k": "kerâmet",
+  "a": "velî kulun elinde Allah'ın izniyle meydana gelen olağanüstü hal",
+  "n": "kelâm, tasavvuf",
+  "t": "terim"
+ },
+ {
+  "k": "ismet",
+  "a": "peygamberlerin günah işlemekten korunmuş olması",
+  "n": "kelâm",
+  "t": "terim"
+ },
+ {
+  "k": "şefaat",
+  "a": "âhirette peygamber ve sâlihlerin Allah'ın izniyle günahkârlar için af dilemesi",
+  "n": "kelâm",
+  "t": "terim"
+ },
+ {
+  "k": "büyük günah",
+  "a": "dinin şiddetle yasakladığı, ceza veya tehdit bildirilen günah (kebîre)",
+  "n": "kelâm",
+  "t": "terim"
+ },
+ {
+  "k": "şirk",
+  "a": "Allah'a ortak koşmak",
+  "n": "kelâm",
+  "t": "terim"
+ },
+ {
+  "k": "küfür",
+  "a": "inanılması gerekenleri inkâr etmek",
+  "n": "kelâm",
+  "t": "terim"
+ },
+ {
+  "k": "nifak",
+  "a": "inanmadığı halde inanmış görünmek",
+  "n": "kelâm",
+  "t": "terim"
+ },
+ {
+  "k": "îman",
+  "a": "Hz. Peygamber'in Allah'tan getirdiklerini kalben tasdik etmek",
+  "n": "kelâm",
+  "t": "terim"
+ },
+ {
+  "k": "ihsân",
+  "a": "Allah'ı görüyormuş gibi kulluk etmek",
+  "n": "kelâm, tasavvuf",
+  "t": "terim"
+ },
+ {
+  "k": "gayb",
+  "a": "duyularla ve akılla bilinemeyen, ancak vahiyle bilinen âlem",
+  "n": "kelâm",
+  "t": "terim"
+ },
+ {
+  "k": "berzah",
+  "a": "ölümle kıyamet arasındaki âlem; kabir hayatı",
+  "n": "kelâm",
+  "t": "terim"
+ },
+ {
+  "k": "ba's",
+  "a": "ölülerin kıyamette diriltilmesi",
+  "n": "kelâm",
+  "t": "terim"
+ },
+ {
+  "k": "haşir",
+  "a": "diriltilenlerin hesap için toplanması",
+  "n": "kelâm",
+  "t": "terim"
+ },
+ {
+  "k": "mîzan",
+  "a": "âhirette amellerin tartılması",
+  "n": "kelâm",
+  "t": "terim"
+ },
+ {
+  "k": "sırat",
+  "a": "cehennem üzerine kurulan ve herkesin geçeceği yol",
+  "n": "kelâm",
+  "t": "terim"
+ },
+ {
+  "k": "rü'yetullah",
+  "a": "müminlerin âhirette Allah'ı görmesi",
+  "n": "kelâm",
+  "t": "terim"
+ },
+ {
+  "k": "halku'l-Kur'ân",
+  "a": "Kur'an'ın yaratılmış olup olmadığı tartışması (Mihne dönemi)",
+  "n": "kelâm",
+  "t": "terim"
+ },
+ {
+  "k": "el-menzile beyne'l-menzileteyn",
+  "a": "Mu'tezile'ye göre büyük günah işleyen mümin ile kâfir arası bir konumdadır",
+  "n": "kelâm",
+  "t": "terim"
+ },
+ {
+  "k": "hüsün ve kubuh",
+  "a": "fiillerin iyilik ve kötülüğünün akılla bilinip bilinemeyeceği meselesi",
+  "n": "kelâm",
+  "t": "terim"
+ },
+ {
+  "k": "ehl-i sünnet",
+  "a": "sünnete ve sahâbe yoluna bağlı ana akım; kelâmda Mâtürîdiyye ve Eş'ariyye",
+  "n": "kelâm",
+  "t": "terim"
+ },
+ {
+  "k": "bid'at",
+  "a": "dinde aslı olmayan sonradan çıkarılmış inanç veya uygulama",
+  "n": "kelâm, fıkıh",
+  "t": "terim"
+ },
+ {
+  "k": "tefsir",
+  "a": "Kur'an âyetlerinin anlamını açıklayan ilim",
+  "n": "tefsir",
+  "t": "terim"
+ },
+ {
+  "k": "rivâyet tefsiri",
+  "a": "Kur'an'ı âyetler, hadisler ve sahâbe-tâbiîn sözleriyle açıklayan tefsir",
+  "n": "tefsir",
+  "t": "terim"
+ },
+ {
+  "k": "dirâyet tefsiri",
+  "a": "dil, akıl ve içtihatla yapılan tefsir (re'y tefsiri)",
+  "n": "tefsir",
+  "t": "terim"
+ },
+ {
+  "k": "işârî tefsir",
+  "a": "âyetlerdeki gizli anlamlara sûfîlerin yaptığı yorum",
+  "n": "tefsir",
+  "t": "terim"
+ },
+ {
+  "k": "esbâb-ı nüzûl",
+  "a": "âyetlerin inmesine sebep olan olay veya sorular",
+  "n": "tefsir",
+  "t": "terim"
+ },
+ {
+  "k": "Mekkî",
+  "a": "hicretten önce inen âyet ve sûreler",
+  "n": "tefsir",
+  "t": "terim"
+ },
+ {
+  "k": "Medenî",
+  "a": "hicretten sonra inen âyet ve sûreler",
+  "n": "tefsir",
+  "t": "terim"
+ },
+ {
+  "k": "muhkem",
+  "a": "anlamı açık, tek anlama gelen âyet",
+  "n": "tefsir",
+  "t": "terim"
+ },
+ {
+  "k": "müteşâbih",
+  "a": "birden fazla anlama ihtimali olan ya da anlamı kapalı âyet",
+  "n": "tefsir",
+  "t": "terim"
+ },
+ {
+  "k": "nâsih-mensûh",
+  "a": "hükmü kaldıran ve hükmü kaldırılan âyetleri inceleyen ilim",
+  "n": "tefsir",
+  "t": "terim"
+ },
+ {
+  "k": "i'câzü'l-Kur'ân",
+  "a": "Kur'an'ın benzerinin getirilemeyişi, mûcizeliği",
+  "n": "tefsir",
+  "t": "terim"
+ },
+ {
+  "k": "vahiy",
+  "a": "Allah'ın peygamberlerine bildirdiği ilâhî mesaj",
+  "n": "Kur'an ilimleri",
+  "t": "terim"
+ },
+ {
+  "k": "âyet",
+  "a": "Kur'an'ın sûreleri oluşturan en küçük bölümü",
+  "n": "Kur'an ilimleri",
+  "t": "terim"
+ },
+ {
+  "k": "sûre",
+  "a": "başı ve sonu belli, âyetlerden oluşan Kur'an bölümü; 114 sûre",
+  "n": "Kur'an ilimleri",
+  "t": "terim"
+ },
+ {
+  "k": "cüz",
+  "a": "Kur'an'ın otuz eşit bölümünden her biri",
+  "n": "Kur'an ilimleri",
+  "t": "terim"
+ },
+ {
+  "k": "hizb",
+  "a": "cüzün dörtte biri",
+  "n": "Kur'an ilimleri",
+  "t": "terim"
+ },
+ {
+  "k": "mushaf",
+  "a": "Kur'an'ın iki kapak arasında toplanmış yazılı nüshası",
+  "n": "Kur'an ilimleri",
+  "t": "terim"
+ },
+ {
+  "k": "kırâat",
+  "a": "Kur'an'ı okuma vecihleri ve bunları inceleyen ilim",
+  "n": "Kur'an ilimleri",
+  "t": "terim"
+ },
+ {
+  "k": "kırâat-ı seb'a",
+  "a": "İbn Mücâhid'in belirlediği yedi meşhur kıraat",
+  "n": "Kur'an ilimleri",
+  "t": "terim"
+ },
+ {
+  "k": "tecvid",
+  "a": "Kur'an harflerini mahreç ve sıfatlarına uygun okuma kuralları",
+  "n": "Kur'an ilimleri",
+  "t": "terim"
+ },
+ {
+  "k": "tertîl",
+  "a": "Kur'an'ı ağır ağır, tecvide uygun okumak",
+  "n": "Kur'an ilimleri",
+  "t": "terim"
+ },
+ {
+  "k": "hatim",
+  "a": "Kur'an'ı baştan sona okumak",
+  "n": "Kur'an ilimleri",
+  "t": "terim"
+ },
+ {
+  "k": "meâl",
+  "a": "Kur'an'ın başka dile yaklaşık anlam olarak çevirisi",
+  "n": "Kur'an ilimleri",
+  "t": "terim"
+ },
+ {
+  "k": "hadis",
+  "a": "Hz. Peygamber'in söz, fiil ve takrirleri",
+  "n": "hadis",
+  "t": "terim"
+ },
+ {
+  "k": "kudsî hadis",
+  "a": "anlamı Allah'a, ifadesi Hz. Peygamber'e ait hadis",
+  "n": "hadis",
+  "t": "terim"
+ },
+ {
+  "k": "isnad",
+  "a": "hadisi nakleden râviler zinciri; sened",
+  "n": "hadis",
+  "t": "terim"
+ },
+ {
+  "k": "metin",
+  "a": "senedin ulaştığı hadis sözü",
+  "n": "hadis",
+  "t": "terim"
+ },
+ {
+  "k": "râvi",
+  "a": "hadisi rivayet eden kişi",
+  "n": "hadis",
+  "t": "terim"
+ },
+ {
+  "k": "mütevâtir",
+  "a": "yalan üzerinde birleşmeleri imkânsız sayıda kişinin rivayet ettiği haber",
+  "n": "hadis",
+  "t": "terim"
+ },
+ {
+  "k": "âhâd",
+  "a": "mütevâtir derecesine ulaşmayan haber",
+  "n": "hadis",
+  "t": "terim"
+ },
+ {
+  "k": "meşhur",
+  "a": "her tabakada en az üç râvinin rivayet ettiği, mütevâtire ulaşmayan hadis",
+  "n": "hadis",
+  "t": "terim"
+ },
+ {
+  "k": "azîz",
+  "a": "her tabakada en az iki râvinin rivayet ettiği hadis",
+  "n": "hadis",
+  "t": "terim"
+ },
+ {
+  "k": "garîb",
+  "a": "senedinin bir yerinde tek râvinin rivayet ettiği hadis",
+  "n": "hadis",
+  "t": "terim"
+ },
+ {
+  "k": "sahih",
+  "a": "adâlet ve zabt sahibi râvilerin muttasıl senedle, şâz ve illetsiz rivayeti",
+  "n": "hadis",
+  "t": "terim"
+ },
+ {
+  "k": "hasen",
+  "a": "sahihin şartlarını taşıyıp râvisinin zabtı biraz zayıf olan hadis",
+  "n": "hadis",
+  "t": "terim"
+ },
+ {
+  "k": "zayıf",
+  "a": "sahih ve hasenin şartlarını taşımayan hadis",
+  "n": "hadis",
+  "t": "terim"
+ },
+ {
+  "k": "mevzû",
+  "a": "Hz. Peygamber'e yalan olarak isnat edilen uydurma söz",
+  "n": "hadis",
+  "t": "terim"
+ },
+ {
+  "k": "merfû",
+  "a": "Hz. Peygamber'e nisbet edilen rivayet",
+  "n": "hadis",
+  "t": "terim"
+ },
+ {
+  "k": "mevkuf",
+  "a": "sahâbîye nisbet edilen söz veya fiil",
+  "n": "hadis",
+  "t": "terim"
+ },
+ {
+  "k": "maktû",
+  "a": "tâbiîye nisbet edilen söz veya fiil",
+  "n": "hadis",
+  "t": "terim"
+ },
+ {
+  "k": "muttasıl",
+  "a": "senedinde kopukluk olmayan rivayet",
+  "n": "hadis",
+  "t": "terim"
+ },
+ {
+  "k": "mürsel",
+  "a": "tâbiînin sahâbîyi anmadan doğrudan Hz. Peygamber'den naklettiği hadis",
+  "n": "hadis",
+  "t": "terim"
+ },
+ {
+  "k": "munkatı",
+  "a": "senedinden bir veya ardışık olmayan birkaç râvi düşen hadis",
+  "n": "hadis",
+  "t": "terim"
+ },
+ {
+  "k": "mu'dal",
+  "a": "senedinden art arda iki veya daha fazla râvi düşen hadis",
+  "n": "hadis",
+  "t": "terim"
+ },
+ {
+  "k": "muallak",
+  "a": "senedin baş tarafından bir veya daha fazla râvisi hazfedilen hadis",
+  "n": "hadis",
+  "t": "terim"
+ },
+ {
+  "k": "müdelles",
+  "a": "senedindeki kusuru gizlenerek rivayet edilen hadis",
+  "n": "hadis",
+  "t": "terim"
+ },
+ {
+  "k": "şâz",
+  "a": "güvenilir râvinin kendisinden daha güvenilire aykırı rivayeti",
+  "n": "hadis",
+  "t": "terim"
+ },
+ {
+  "k": "münker",
+  "a": "zayıf râvinin güvenilir râvilere aykırı rivayeti",
+  "n": "hadis",
+  "t": "terim"
+ },
+ {
+  "k": "metrûk",
+  "a": "yalancılıkla itham edilen râvinin rivayeti",
+  "n": "hadis",
+  "t": "terim"
+ },
+ {
+  "k": "muttefekun aleyh",
+  "a": "Buhârî ve Müslim'in birlikte rivayet ettiği hadis",
+  "n": "hadis",
+  "t": "terim"
+ },
+ {
+  "k": "cerh ve ta'dîl",
+  "a": "râvilerin kusurlarını ve güvenilirliğini inceleyen ilim",
+  "n": "hadis",
+  "t": "terim"
+ },
+ {
+  "k": "sika",
+  "a": "adâlet ve zabt sahibi, güvenilir râvi",
+  "n": "hadis",
+  "t": "terim"
+ },
+ {
+  "k": "ricâl",
+  "a": "hadis râvilerinin hal tercümelerini inceleyen ilim",
+  "n": "hadis",
+  "t": "terim"
+ },
+ {
+  "k": "sahâbî",
+  "a": "Hz. Peygamber'i mümin olarak görüp mümin olarak ölen kişi",
+  "n": "hadis",
+  "t": "terim"
+ },
+ {
+  "k": "tâbiî",
+  "a": "bir sahâbîyi mümin olarak görüp mümin olarak ölen kişi",
+  "n": "hadis",
+  "t": "terim"
+ },
+ {
+  "k": "müsned",
+  "a": "hadislerin sahâbî râvilerine göre sıralandığı eser türü",
+  "n": "hadis",
+  "t": "terim"
+ },
+ {
+  "k": "sünen",
+  "a": "hadislerin fıkıh konularına göre sıralandığı eser türü",
+  "n": "hadis",
+  "t": "terim"
+ },
+ {
+  "k": "tasavvuf",
+  "a": "nefsi arındırıp ahlâkı güzelleştirerek Allah'a yakınlaşmayı amaçlayan yol",
+  "n": "tasavvuf",
+  "t": "terim"
+ },
+ {
+  "k": "tarikat",
+  "a": "bir mürşidin rehberliğinde izlenen tasavvufî yol ve teşkilat",
+  "n": "tasavvuf",
+  "t": "terim"
+ },
+ {
+  "k": "mürşid",
+  "a": "mürîdleri terbiye eden tasavvuf rehberi; şeyh",
+  "n": "tasavvuf",
+  "t": "terim"
+ },
+ {
+  "k": "mürîd",
+  "a": "bir mürşide bağlanarak yola giren kişi",
+  "n": "tasavvuf",
+  "t": "terim"
+ },
+ {
+  "k": "seyr ü sülûk",
+  "a": "mânevî yolculuk; nefsin terbiye edilerek mertebelerin aşılması",
+  "n": "tasavvuf",
+  "t": "terim"
+ },
+ {
+  "k": "zikir",
+  "a": "Allah'ı anmak; belirli isim ve kelimeleri tekrar etmek",
+  "n": "tasavvuf",
+  "t": "terim"
+ },
+ {
+  "k": "vird",
+  "a": "her gün düzenli okunan dua ve zikir",
+  "n": "tasavvuf",
+  "t": "terim"
+ },
+ {
+  "k": "halvet",
+  "a": "zikir ve tefekkür için yalnızlığa çekilmek",
+  "n": "tasavvuf",
+  "t": "terim"
+ },
+ {
+  "k": "çile",
+  "a": "kırk gün süren riyâzet ve halvet",
+  "n": "tasavvuf",
+  "t": "terim"
+ },
+ {
+  "k": "tevekkül",
+  "a": "gereken sebeplere başvurup sonucu Allah'a bırakmak",
+  "n": "tasavvuf, ahlâk",
+  "t": "terim"
+ },
+ {
+  "k": "ihlâs",
+  "a": "amelleri yalnızca Allah rızası için yapmak",
+  "n": "tasavvuf, ahlâk",
+  "t": "terim"
+ },
+ {
+  "k": "zühd",
+  "a": "kalbi dünyaya bağlamamak",
+  "n": "tasavvuf",
+  "t": "terim"
+ },
+ {
+  "k": "takvâ",
+  "a": "Allah'a saygıyla emirlerine uyup yasaklarından sakınmak",
+  "n": "tasavvuf, ahlâk",
+  "t": "terim"
+ },
+ {
+  "k": "mârifet",
+  "a": "Allah'ı zevk ve keşf yoluyla tanımak",
+  "n": "tasavvuf",
+  "t": "terim"
+ },
+ {
+  "k": "fenâ",
+  "a": "kulun kendi vasıflarından geçip Hak'ta yok olması",
+  "n": "tasavvuf",
+  "t": "terim"
+ },
+ {
+  "k": "bekā",
+  "a": "fenâdan sonra Hak ile var olma hali",
+  "n": "tasavvuf",
+  "t": "terim"
+ },
+ {
+  "k": "hâl",
+  "a": "kalbe Allah'tan gelen geçici mânevî durum",
+  "n": "tasavvuf",
+  "t": "terim"
+ },
+ {
+  "k": "makām",
+  "a": "çabayla kazanılan, kalıcı mânevî mertebe",
+  "n": "tasavvuf",
+  "t": "terim"
+ },
+ {
+  "k": "kabz",
+  "a": "kalbin daralma ve sıkıntı hali",
+  "n": "tasavvuf",
+  "t": "terim"
+ },
+ {
+  "k": "bast",
+  "a": "kalbin açılma ve ferahlık hali",
+  "n": "tasavvuf",
+  "t": "terim"
+ },
+ {
+  "k": "sekr",
+  "a": "ilâhî tecellî karşısında kendinden geçme hali",
+  "n": "tasavvuf",
+  "t": "terim"
+ },
+ {
+  "k": "sahv",
+  "a": "sekr halinden sonra ayılma, kendine gelme",
+  "n": "tasavvuf",
+  "t": "terim"
+ },
+ {
+  "k": "vecd",
+  "a": "kalbe gelen ilâhî coşku",
+  "n": "tasavvuf",
+  "t": "terim"
+ },
+ {
+  "k": "keşf",
+  "a": "perde ardındaki hakikatlerin kalbe açılması",
+  "n": "tasavvuf",
+  "t": "terim"
+ },
+ {
+  "k": "tecellî",
+  "a": "ilâhî isim ve sıfatların görünmesi, yansıması",
+  "n": "tasavvuf",
+  "t": "terim"
+ },
+ {
+  "k": "vahdet-i vücûd",
+  "a": "gerçek varlığın yalnız Allah olduğu, diğer varlıkların O'nun tecellîsi olduğu görüşü",
+  "n": "tasavvuf",
+  "t": "terim"
+ },
+ {
+  "k": "vahdet-i şühûd",
+  "a": "birliğin varlıkta değil sûfînin müşâhedesinde olduğu görüşü (İmâm-ı Rabbânî)",
+  "n": "tasavvuf",
+  "t": "terim"
+ },
+ {
+  "k": "nefs-i emmâre",
+  "a": "kötülüğü emreden nefis",
+  "n": "tasavvuf",
+  "t": "terim"
+ },
+ {
+  "k": "nefs-i levvâme",
+  "a": "kötülük yapınca kendini kınayan nefis",
+  "n": "tasavvuf",
+  "t": "terim"
+ },
+ {
+  "k": "nefs-i mutmainne",
+  "a": "Allah'ı anarak huzura ermiş nefis",
+  "n": "tasavvuf",
+  "t": "terim"
+ },
+ {
+  "k": "tövbe",
+  "a": "günahtan pişman olup Allah'a dönmek",
+  "n": "tasavvuf, ahlâk",
+  "t": "terim"
+ },
+ {
+  "k": "sabır",
+  "a": "sıkıntıya katlanıp Allah'ın rızasına uygun davranmak",
+  "n": "tasavvuf, ahlâk",
+  "t": "terim"
+ },
+ {
+  "k": "şükür",
+  "a": "nimeti verenin Allah olduğunu bilip O'na kalp, dil ve amelle teşekkür etmek",
+  "n": "tasavvuf, ahlâk",
+  "t": "terim"
+ },
+ {
+  "k": "rızâ",
+  "a": "Allah'ın takdirine kalben hoşnut olmak",
+  "n": "tasavvuf",
+  "t": "terim"
+ },
+ {
+  "k": "havf",
+  "a": "Allah'ın azabından korkmak",
+  "n": "tasavvuf",
+  "t": "terim"
+ },
+ {
+  "k": "recâ",
+  "a": "Allah'ın rahmetini ummak",
+  "n": "tasavvuf",
+  "t": "terim"
+ },
+ {
+  "k": "murâkabe",
+  "a": "Allah'ın her an kendisini gözettiğinin bilinciyle yaşamak",
+  "n": "tasavvuf",
+  "t": "terim"
+ },
+ {
+  "k": "muhâsebe",
+  "a": "kişinin kendini hesaba çekmesi",
+  "n": "tasavvuf",
+  "t": "terim"
+ },
+ {
+  "k": "mücâhede",
+  "a": "nefse karşı mücadele",
+  "n": "tasavvuf",
+  "t": "terim"
+ },
+ {
+  "k": "insân-ı kâmil",
+  "a": "Allah'ın isim ve sıfatlarının en mükemmel şekilde tecellî ettiği insan",
+  "n": "tasavvuf",
+  "t": "terim"
+ },
+ {
+  "k": "velî",
+  "a": "Allah'a yakınlaşmış, O'nun dostu kul",
+  "n": "tasavvuf",
+  "t": "terim"
+ },
+ {
+  "k": "silsile",
+  "a": "tarikat şeyhlerinin Hz. Peygamber'e uzanan manevî zinciri",
+  "n": "tasavvuf",
+  "t": "terim"
+ },
+ {
+  "k": "hırka",
+  "a": "şeyhin icazet ve intisap alameti olarak giydirdiği elbise",
+  "n": "tasavvuf",
+  "t": "terim"
+ },
+ {
+  "k": "semâ",
+  "a": "mûsiki ve zikir eşliğinde vecd hali; Mevlevîlerde ayin",
+  "n": "tasavvuf",
+  "t": "terim"
+ },
+ {
+  "k": "tekke",
+  "a": "tarikat mensuplarının toplandığı mekân; dergâh, zâviye",
+  "n": "tasavvuf",
+  "t": "terim"
+ },
+ {
+  "k": "Hanefî",
+  "a": "Hanefî mezhebi",
+  "n": "fıkıh mezhebi · Ebû Hanîfe (ö. 150/767)",
+  "t": "mezhep"
+ },
+ {
+  "k": "Mâlikî",
+  "a": "Mâlikî mezhebi",
+  "n": "fıkıh mezhebi · Mâlik b. Enes (ö. 179/795)",
+  "t": "mezhep"
+ },
+ {
+  "k": "Şâfiî",
+  "a": "Şâfiî mezhebi",
+  "n": "fıkıh mezhebi · Muhammed b. İdrîs eş-Şâfiî (ö. 204/820)",
+  "t": "mezhep"
+ },
+ {
+  "k": "Hanbelî",
+  "a": "Hanbelî mezhebi",
+  "n": "fıkıh mezhebi · Ahmed b. Hanbel (ö. 241/855)",
+  "t": "mezhep"
+ },
+ {
+  "k": "Ca'ferî",
+  "a": "Ca'ferî mezhebi (İmâmiyye fıkhı)",
+  "n": "fıkıh mezhebi · Ca'fer es-Sâdık'a nisbet (ö. 148/765)",
+  "t": "mezhep"
+ },
+ {
+  "k": "Zâhirî",
+  "a": "Zâhiriyye",
+  "n": "fıkıh mezhebi · Dâvûd b. Ali ez-Zâhirî (ö. 270/884)",
+  "t": "mezhep"
+ },
+ {
+  "k": "Zeydiyye",
+  "a": "Zeydiyye",
+  "n": "Şiî fıkıh ve itikad mezhebi · Zeyd b. Ali'ye nisbet (ö. 122/740)",
+  "t": "mezhep"
+ },
+ {
+  "k": "İbâzıyye",
+  "a": "İbâzıyye",
+  "n": "Haricî kökenli mezhep · Abdullah b. İbâz'a nisbet (ölüm tarihi bilinmiyor); fıkhî temeli Câbir b. Zeyd",
+  "t": "mezhep"
+ },
+ {
+  "k": "Evzâiyye",
+  "a": "Evzâî mezhebi (soyu tükenmiş)",
+  "n": "fıkıh mezhebi · Evzâî (ö. 157/774)",
+  "t": "mezhep"
+ },
+ {
+  "k": "Sevriyye",
+  "a": "Sevrî mezhebi (soyu tükenmiş)",
+  "n": "fıkıh mezhebi · Süfyân es-Sevrî (ö. 161/778)",
+  "t": "mezhep"
+ },
+ {
+  "k": "Taberiyye",
+  "a": "Cerîriyye (soyu tükenmiş)",
+  "n": "fıkıh mezhebi · Muhammed b. Cerîr et-Taberî (ö. 310/923)",
+  "t": "mezhep"
+ },
+ {
+  "k": "Mâtürîdiyye",
+  "a": "Mâtürîdiyye",
+  "n": "kelâm mezhebi (Ehl-i sünnet) · Ebû Mansûr el-Mâtürîdî (ö. 333/944)",
+  "t": "mezhep"
+ },
+ {
+  "k": "Eş'ariyye",
+  "a": "Eş'ariyye",
+  "n": "kelâm mezhebi (Ehl-i sünnet) · Ebü'l-Hasan el-Eş'arî (ö. 324/935-36)",
+  "t": "mezhep"
+ },
+ {
+  "k": "Mu'tezile",
+  "a": "Mu'tezile",
+  "n": "kelâm mezhebi · Vâsıl b. Atâ (ö. 131/748)",
+  "t": "mezhep"
+ },
+ {
+  "k": "Selefiyye",
+  "a": "Selefiyye (Ehl-i hadis)",
+  "n": "itikadî yaklaşım · Ahmed b. Hanbel çizgisi; İbn Teymiyye (ö. 728/1328) ile sistemleşti",
+  "t": "mezhep"
+ },
+ {
+  "k": "Mürcie",
+  "a": "Mürcie",
+  "n": "itikadî fırka · amelin imandan ayrı olduğunu savunan erken dönem akım",
+  "t": "mezhep"
+ },
+ {
+  "k": "Hâricîler",
+  "a": "Havâric",
+  "n": "itikadî-siyasî fırka · Sıffîn sonrası (37/657) Hz. Ali'den ayrılanlar",
+  "t": "mezhep"
+ },
+ {
+  "k": "Şîa",
+  "a": "Şîa",
+  "n": "itikadî-siyasî fırka · Hz. Ali ve soyunun imametini esas alır",
+  "t": "mezhep"
+ },
+ {
+  "k": "İmâmiyye",
+  "a": "İsnâaşeriyye (On İki İmâm Şîası)",
+  "n": "Şiî fırka · on iki imam inancı",
+  "t": "mezhep"
+ },
+ {
+  "k": "İsmâiliyye",
+  "a": "İsmâiliyye",
+  "n": "Şiî fırka · İsmâil b. Ca'fer'in imametini kabul eden",
+  "t": "mezhep"
+ },
+ {
+  "k": "Kaderiyye",
+  "a": "Kaderiyye",
+  "n": "itikadî fırka · Ma'bed el-Cühenî (ö. 80/699), Gaylân ed-Dımaşkī; kaderi inkâr eden erken akım",
+  "t": "mezhep"
+ },
+ {
+  "k": "Cehmiyye",
+  "a": "Cehmiyye (Cebriyye)",
+  "n": "itikadî fırka · Cehm b. Safvân (ö. 128/745-46)",
+  "t": "mezhep"
+ },
+ {
+  "k": "Kerrâmiyye",
+  "a": "Kerrâmiyye",
+  "n": "itikadî fırka · Muhammed b. Kerrâm (ö. 255/869)",
+  "t": "mezhep"
+ },
+ {
+  "k": "Vehhâbîlik",
+  "a": "Vehhâbiyye",
+  "n": "itikadî hareket · Muhammed b. Abdülvehhâb (ö. 1206/1792)",
+  "t": "mezhep"
+ },
+ {
+  "k": "Kādiriyye",
+  "a": "Kādiriyye",
+  "n": "tarikat · Abdülkādir-i Geylânî (ö. 561/1166)",
+  "t": "mezhep"
+ },
+ {
+  "k": "Rifâiyye",
+  "a": "Rifâiyye",
+  "n": "tarikat · Ahmed er-Rifâî (ö. 578/1182)",
+  "t": "mezhep"
+ },
+ {
+  "k": "Yeseviyye",
+  "a": "Yeseviyye",
+  "n": "tarikat · Ahmed Yesevî (ö. 562/1166)",
+  "t": "mezhep"
+ },
+ {
+  "k": "Sa'diyye",
+  "a": "Sa'diyye",
+  "n": "tarikat · Sa'deddin el-Cebâvî (ö. 575/1180)",
+  "t": "mezhep"
+ },
+ {
+  "k": "Kübreviyye",
+  "a": "Kübreviyye",
+  "n": "tarikat · Necmeddîn-i Kübrâ (ö. 618/1221)",
+  "t": "mezhep"
+ },
+ {
+  "k": "Sühreverdiyye",
+  "a": "Sühreverdiyye",
+  "n": "tarikat · Şehâbeddin Ömer es-Sühreverdî (ö. 632/1234)",
+  "t": "mezhep"
+ },
+ {
+  "k": "Çiştiyye",
+  "a": "Çiştiyye",
+  "n": "tarikat · Muînüddin Çiştî (ö. 633/1236)",
+  "t": "mezhep"
+ },
+ {
+  "k": "Şâzeliyye",
+  "a": "Şâzeliyye",
+  "n": "tarikat · Ebü'l-Hasan eş-Şâzelî (ö. 656/1258)",
+  "t": "mezhep"
+ },
+ {
+  "k": "Bedeviyye",
+  "a": "Bedeviyye (Ahmediyye)",
+  "n": "tarikat (Şâzeliyye kolu sayılır) · Ahmed el-Bedevî (ö. 675/1276)",
+  "t": "mezhep"
+ },
+ {
+  "k": "Desûkıyye",
+  "a": "Desûkıyye (Burhâniyye)",
+  "n": "tarikat · İbrâhim ed-Desûkī (ö. 676/1277)",
+  "t": "mezhep"
+ },
+ {
+  "k": "Mevleviyye",
+  "a": "Mevleviyye",
+  "n": "tarikat · Mevlânâ'ya nisbet (ö. 672/1273); teşkilatçısı Sultan Veled (ö. 712/1312)",
+  "t": "mezhep"
+ },
+ {
+  "k": "Bektaşîlik",
+  "a": "Bektaşiyye",
+  "n": "tarikat · Hacı Bektâş-ı Velî'ye nisbet (ö. 669/1271?)",
+  "t": "mezhep"
+ },
+ {
+  "k": "Nakşibendiyye",
+  "a": "Nakşibendiyye",
+  "n": "tarikat · Bahâeddin Nakşibend (ö. 791/1389)",
+  "t": "mezhep"
+ },
+ {
+  "k": "Müceddidiyye",
+  "a": "Nakşibendiyye-Müceddidiyye",
+  "n": "Nakşibendî kolu · İmâm-ı Rabbânî (ö. 1034/1624)",
+  "t": "mezhep"
+ },
+ {
+  "k": "Hâlidiyye",
+  "a": "Nakşibendiyye-Hâlidiyye",
+  "n": "Nakşibendî kolu · Mevlânâ Hâlid-i Bağdâdî (ö. 1242/1827)",
+  "t": "mezhep"
+ },
+ {
+  "k": "Halvetiyye",
+  "a": "Halvetiyye",
+  "n": "tarikat · Ömer el-Halvetî (ö. 800/1397?); ikinci pîri Yahyâ-yı Şirvânî",
+  "t": "mezhep"
+ },
+ {
+  "k": "Bayramiyye",
+  "a": "Bayramiyye",
+  "n": "tarikat · Hacı Bayrâm-ı Velî (ö. 833/1430)",
+  "t": "mezhep"
+ },
+ {
+  "k": "Celvetiyye",
+  "a": "Celvetiyye",
+  "n": "tarikat (Bayramiyye şubesi) · Aziz Mahmud Hüdâyî (ö. 1038/1628)",
+  "t": "mezhep"
+ },
+ {
+  "k": "Gülşeniyye",
+  "a": "Gülşeniyye",
+  "n": "Halvetiyye kolu · İbrâhim Gülşenî (ö. 940/1534)",
+  "t": "mezhep"
+ },
+ {
+  "k": "Sünbüliyye",
+  "a": "Sünbüliyye",
+  "n": "Halvetiyye kolu · Sünbül Sinan (ö. 936/1529)",
+  "t": "mezhep"
+ },
+ {
+  "k": "Şâbâniyye",
+  "a": "Şâbâniyye",
+  "n": "Halvetiyye kolu · Şâbân-ı Velî (ö. 976/1569)",
+  "t": "mezhep"
+ },
+ {
+  "k": "Uşşâkıyye",
+  "a": "Uşşâkıyye",
+  "n": "Halvetiyye kolu · Hasan Hüsâmeddin Uşşâkī (ö. 1001/1593)",
+  "t": "mezhep"
+ },
+ {
+  "k": "Cerrâhiyye",
+  "a": "Cerrâhiyye",
+  "n": "Halvetiyye kolu · Nûreddin Cerrâhî (ö. 1133/1721)",
+  "t": "mezhep"
+ },
+ {
+  "k": "Ticâniyye",
+  "a": "Ticâniyye",
+  "n": "tarikat · Ahmed et-Ticânî (ö. 1230/1815)",
+  "t": "mezhep"
+ }
+]
