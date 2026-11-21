@@ -146,7 +146,7 @@ Kısaltma araştırması: 3 alt ajan alfabeyi bölüşür (A–H, I–P, R–Z).
 - [x] Sınandı (headless, sahte el noktalarıyla `kameraBesle`): bölgeye atlama, adımlama, + Metin tık, çift çimdik → kutu, sınırda titreme mod değiştirmiyor, el kaybı. Gerçek kamerayla kullanıcı denemedi.
 - Bekleyen (kullanıcı 2026-11-21: "kamerayla kontrole ilerde devam edeceğiz"): gerçek kamerayla deneme, ardından ince ayar. Sonra (dokümandaki sıradaki adımlar, istenirse): eşikleri ince ayar, Photoshop gibi başka programlar için yerel macOS uygulaması, iPhone ikinci kamera.
 
-- 12. tur (2026-11-21): Ctrl+G, seçili kutunun metnini (ya da içindeki seçili kısmı) sağdaki tek pencerede ("km-google") Google'da arar (js/kolaylik.js `googleAra`). fn tuşu tarayıcıya ulaşmadığı için Ctrl seçildi. Ctrl+H: aynısı anlam için (tek kelime + "anlamı", öbek + "nedir").
+- 12. tur (2026-11-21): Google araması, seçili kutunun metni (ya da içindeki seçili kısım) sağdaki tek pencerede ("km-google"), js/kolaylik.js `googleAra`. ⌥F düz · ⌥D anlam (tek kelime + "anlamı", öbek + "nedir") · ⌥S hepsi tırnakla · ⌥⇧S AROUND(10). Terim: çok satırlıysa satır, değilse kelime. (Önce Ctrl+G/H idi, kullanıcı ⌥'ye taşıttı; fn tarayıcıya ulaşmıyor.)
 
 ## Sonra yapılabilir
 - 5'ten az geçen 809 kök (ham sayılar: research/kok-sayilari-tum.json)
