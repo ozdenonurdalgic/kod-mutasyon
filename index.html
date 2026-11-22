@@ -177,9 +177,9 @@
     background:transparent; color:var(--fg); border:1px solid transparent; border-radius:6px; cursor:pointer; font:inherit; }
   .tools button:hover:not(:disabled) { background:var(--card); border-color:var(--line); }
   .tools button:active:not(:disabled) { background:var(--acc); color:var(--bg); }
-  .tools button:disabled { opacity:.35; cursor:default; }
+  .tools button:disabled { opacity:.65; cursor:default; }
   .tools .ico { font:600 11px/1.15 ui-monospace, Menlo, monospace; max-width:100%; overflow:hidden; white-space:nowrap; text-overflow:clip; }
-  .tools .lbl { font-size:8px; line-height:1.1; letter-spacing:-.02em; color:var(--muted); text-align:center; max-width:100%; overflow:hidden; white-space:nowrap; text-overflow:ellipsis; }
+  .tools .lbl { font-size:8px; line-height:1.1; letter-spacing:-.02em; color:color-mix(in srgb, var(--fg) 70%, var(--muted)); text-align:center; max-width:100%; overflow:hidden; white-space:nowrap; text-overflow:ellipsis; }
   .tools button:active:not(:disabled) .lbl { color:inherit; }
 
   .stage { display:flex; flex-direction:column; min-width:0; min-height:0; }
