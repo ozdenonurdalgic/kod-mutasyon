@@ -184,27 +184,7 @@ addEventListener("keydown", e => {
   }
 });
 
-// ---- Sol çubukta grup başlığına tık: grubu daralt / aç (tercih tarayıcıda saklanır) ----
-const KAPALI = "kod-mutasyon.kapali";
-let kapali = [];
-try { kapali = JSON.parse(localStorage.getItem(KAPALI) || "[]"); } catch {}
-function grupUyesi(g) {       // başlıktan sonraki, bir sonraki ayraca kadar olan öğeler
-  const out = [];
-  for (let n = g.nextElementSibling; n && n.tagName !== "HR"; n = n.nextElementSibling) out.push(n);
-  return out;
-}
-for (const g of document.querySelectorAll("#tools .grp")) {
-  const set = k => { g.classList.toggle("kapali", k); grupUyesi(g).forEach(n => n.style.display = k ? "none" : ""); };
-  set(kapali.includes(g.textContent));
-  g.title = "Tıkla: grubu daralt / aç";
-  g.addEventListener("mousedown", e => e.preventDefault());
-  g.onclick = () => {
-    const k = !g.classList.contains("kapali");
-    set(k);
-    kapali = k ? [...new Set([...kapali, g.textContent])] : kapali.filter(x => x !== g.textContent);
-    try { localStorage.setItem(KAPALI, JSON.stringify(kapali)); } catch {}
-  };
-}
+// (Grup başlığına tıkla daralt / aç: js/duzen.js)
 
 // ---- Mini harita: sağ altta bütün kutular ve görünür alan; tık / sürükle o bölgeye gider ----
 const mini = document.createElement("canvas");
