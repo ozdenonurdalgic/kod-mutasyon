@@ -149,6 +149,7 @@ Kısaltma araştırması: 3 alt ajan alfabeyi bölüşür (A–H, I–P, R–Z).
 - 12. tur (2026-11-21): Google araması, seçili kutunun metni (ya da içindeki seçili kısım) sağdaki tek pencerede ("km-google"), js/kolaylik.js `googleAra`. ⌥F düz · ⌥D anlam (tek kelime + "anlamı", öbek + "nedir") · ⌥S hepsi tırnakla · ⌥⇧S AROUND(10). Terim: çok satırlıysa satır, değilse kelime. (Önce Ctrl+G/H idi, kullanıcı ⌥'ye taşıttı; fn tarayıcıya ulaşmıyor.)
 
 ## Sonra yapılabilir
+- **Kayıtları diske taşı** (kullanıcı 2026-11-22: "bir ara dediğin şekilde yapacağız"). Şu an her şey localStorage'da (js/proje.js `STORE`, kartlar `store.kartlar`, tema, kanvas `KAPALI`): tarayıcı verisi silinince gider, ~5 MB kota, yedek yok, file:// altında tüm yerel sayfalarla aynı depo. Plan: File System Access API (`showDirectoryPicker`), ilk açılışta bir kez klasör seçilir (ör. ~/kod-mutasyon/kayit/), tutamak IndexedDB'de saklanır. Her `save()` → `projeler.json` (yazma seyreltilerek), ayrıca günlük yedek `projeler-YYYY-MM-DD.json` (son N gün). localStorage önbellek olarak kalır, açılışta hangisi yeniyse o yüklenir. Arayüzde klasörün bağlı olduğunu gösteren küçük bir işaret. İzin yeniden istenirse "her ziyarette izin ver". Elenenler: yerel Python sunucusu (her açılışta başlatmak gerekir), yalnız `navigator.storage.persist()` (elle silmeye karşı korumaz). Kayıt klasörü .gitignore'a girmeli mi, kullanıcıya sorulacak.
 - 5'ten az geçen 809 kök (ham sayılar: research/kok-sayilari-tum.json)
 - Kaynağı bulunamayan 26 makamın (çoğu temel makam) kontrolü
 
